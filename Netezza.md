@@ -90,11 +90,10 @@ Failed queries:
 | query34 | query35.tpl  | ERROR:  column "lochierarchy" does not exist LINIA 25:   ,case when lochierarchy = 0 then i_category end
 | query72 | query35.tpl | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
 
-
 Test results
 
-| Query number | Template | Result | Test match | Number of lines |
-| ------------- |:-------------:| -----:|
+| Query number | Template | Result | Result match | Number of lines in result |
+| ------------- |:-------------:| -----:| -----:| -----:|
 query00 | query1.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
 query01 | query2.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
 query02 | query3.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
@@ -194,7 +193,3 @@ query95 | query96.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
 query96 | query97.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
 query97 | query98.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
 query98 | query99.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
-
-
-
-
