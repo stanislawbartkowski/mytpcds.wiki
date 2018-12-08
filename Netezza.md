@@ -1,6 +1,6 @@
 # Netezza
 
-##Database installation
+##Netezza server installation
 
 The test was conducted against Netezza Emulator, not real Netezza appliance. The Netezza Emulator and client software can be found http://www-01.ibm.com/support/docview.wss?uid=swg21674147.
 
@@ -13,7 +13,7 @@ http://dwgeek.com/install-vmware-player-netezza-emulator.html/
 
 ### Netezza client software
 
-Install the Netezza client, after standard installation the directory structure should be like:
+Install the Netezza client, after a standard installation, the directory structure should be like:
 ```
 ll /usr/local/nz
 
@@ -25,7 +25,7 @@ drwxr-xr-x. 3 root  root  4096 12-05 14:05 licenses
 drwxr-xr-x. 4 10507 12009 4096 2014-09-20  sys
 drwxr-xr-x. 2 10507 12009 4096 2014-09-20  tmp
 ```
-For data loading and test running, nzsql and nzload commands are used. The simplest way to make a soft links in /usr/local/bin directory.
+For data loading and test running, nzsql and nzload commands are used. The simplest way to have them accesible is to a   make soft links in /usr/local/bin directory.
 ```
 lrwxrwxrwx.   1 root root       24 12-05 16:09 nzload -> /usr/local/nz/bin/nzload
 lrwxrwxrwx.   1 root root       23 12-05 14:44 nzsql -> /usr/local/nz/bin/nzsql
@@ -64,4 +64,5 @@ PERFDB.ADMIN(PERF)=> select * from x;
 PERFDB.ADMIN(PERF)=> drop table x;
 DROP TABLE
 ```
-
+## Test configuration.
+![aaa](mytpcds/env/netezza.rc)
