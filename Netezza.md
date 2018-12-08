@@ -78,6 +78,21 @@ DBPASSWORD | Netezza user password | secret
 DBHOST | Netezza Emulator host name | netezza
 DBTYPE | netezza |
 
+## Query generator for QUALIFY
+
+Prepare netazza.tpl file
+```
+define __LIMITA = "";
+define __LIMITB = "";
+define __LIMITC = " limit %d";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+Command:
+```bash
+./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/netezzaqueries -DIALECT netezza -QUALIFY Y
+```
+
 ## QUALIFY
 
 Only 3 queries failed to execute. Query coverage is 95%.
