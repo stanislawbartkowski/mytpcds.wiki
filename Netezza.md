@@ -75,6 +75,8 @@ TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2
 DBNAME | Netezza database name | perfdb
 DBUSER | Netezza database user | perf
 DBPASSWORD | Netezza user password | secret
-DBHOST | Netezza host name | netezza
+DBHOST | Netezza emulator host name | netezza
 DBTYPE | netezza |
+
+## 
 
