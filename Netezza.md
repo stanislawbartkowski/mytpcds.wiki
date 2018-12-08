@@ -88,7 +88,7 @@ Failed queries:
 | ------------- |:-------------:| -----:|
 | query09 | query10.tpl  | ERROR:  column "lochierarchy" does not exist LINIA 25:   ,case when lochierarchy = 0 then i_category end
 | query34 | query35.tpl  | ERROR:  column "lochierarchy" does not exist LINIA 25:   ,case when lochierarchy = 0 then i_category end
-| query72 | query35.tpl | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
+| query72 | query73.tpl | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
 
 Test results
 
