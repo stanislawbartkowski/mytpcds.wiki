@@ -65,4 +65,16 @@ PERFDB.ADMIN(PERF)=> drop table x;
 DROP TABLE
 ```
 ## Test configuration.
-![aaa](mytpcds/env/netezza.rc)
+https://github.com/stanislawbartkowski/mytpcds/blob/master/env/netezza.rc
+
+Parameter | Description | Default value
+| ------------- |:-------------:| -----:|
+TMPQ | Temporary directory to keep queries before running | /tmp/mytpcds/netezzaqueries
+LOGDIR | Directory for log file | /tmp/mytpcds/netezzalog
+TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2.10.0rc2
+DBNAME | Netezza database name | perfdb
+DBUSER | Netezza database user | perf
+DBPASSWORD | Netezza user password | secret
+DBHOST | Netezza host name | netezza
+DBTYPE | netezza |
+
