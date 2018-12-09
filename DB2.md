@@ -20,7 +20,10 @@ Catalog remote node and database. Example assuming, host:thinkde, port:50000, us
 
 >db2 catalog database perfdb at node thinkde
 
-On node where DB2 is installed create a user perf. The standard db2inst1 user can be used as well.
+On node where DB2 is installed create a user perf. The user should have LOAD authority on database.
+> db2 "GRANT LOAD ON DATABASE TO USER  PERF"
+
+The standard db2inst1 user can be used as well. 
 
 Verify connection
 
