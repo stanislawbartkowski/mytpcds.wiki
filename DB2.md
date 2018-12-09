@@ -52,7 +52,7 @@ TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2
 DBNAME | Cataloged database name | perfdb
 DBUSER | Database user name | perf
 DBPASSWORD | Database user password | secret
-DBHOST | Not used here | X
+CLIENT | Qualifier for LOAD command. If set to client then data is loaded from the client host | client
 DBTYPE | db2 |
 
 ### Query generator for QUALIFY
