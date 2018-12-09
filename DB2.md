@@ -10,16 +10,17 @@ https://github.com/stanislawbartkowski/javahotel/tree/dockerdb2
 
 http://www-01.ibm.com/support/docview.wss?uid=swg21385217
 
-### Create database and user
+### Create a database and user
 
 Prepare a separate database and user authorized to run a test.
 
 Catalog remote node and database. Example assuming, host:thinkde, port:50000, user:db2inst1, password:db2inst1
 
 >db2 catalog tcpip node thinkde remote thinkde server 50000
+
 >db2 catalog database perfdb at node thinkde
 
-On node where DB2 is installed create a user perf. Standard db2inst1 user can be used as well.
+On node where DB2 is installed create a user perf. The standard db2inst1 user can be used as well.
 
 Verify connection
 
