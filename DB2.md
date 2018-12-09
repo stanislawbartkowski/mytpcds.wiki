@@ -1,1 +1,40 @@
-a
+### DB2 server installation
+
+https://www.ibm.com/analytics/us/en/db2/trials/
+
+It is also quite easy to install private Docker version od DB2.
+
+https://github.com/stanislawbartkowski/javahotel/tree/dockerdb2
+
+### DB2 client software installation
+
+http://www-01.ibm.com/support/docview.wss?uid=swg21385217
+
+### Create database and user
+
+Prepare a separate database and user authorized to run a test.
+
+Catalog remote node and database. Example assuming, host:thinkde, port:50000, user:db2inst1, password:db2inst1
+
+>db2 catalog tcpip node thinkde remote thinkde server 50000
+>db2 catalog database perfdb at node thinkde
+
+On node where DB2 is installed create a user perf. Standard db2inst1 user can be used as well.
+
+Verify connection
+
+```bash
+db2 connect to perfdb user perf
+Enter current password for perf: 
+
+   Database Connection Information
+
+ Database server        = DB2/LINUXX8664 11.1.0
+ SQL authorization ID   = PERF
+ Local database alias   = PERFDB
+
+db2 "create table x (x int)"
+DB20000I  The SQL command completed successfully.
+db2 "drop table x"
+DB20000I  The SQL command completed successfully.
+```
