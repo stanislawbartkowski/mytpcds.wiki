@@ -89,9 +89,8 @@ define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " usi
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
 Command:
-```bash
-./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/netezzaqueries -DIALECT netezza -QUALIFY Y
-```
+
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/netezzaqueries -DIALECT netezza -QUALIFY Y
 
 ## QUALIFY
 
