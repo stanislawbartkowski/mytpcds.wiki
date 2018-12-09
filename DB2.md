@@ -54,3 +54,17 @@ DBUSER | Database user name | perf
 DBPASSWORD | Database user password | secret
 DBHOST | Not used here | X
 DBTYPE | db2 |
+
+### Query generator for QUALIFY
+
+Prepare db2.tpl file
+```
+define __LIMITA = "";
+define __LIMITB = "";
+define __LIMITC = " fetch first %d rows only";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+
+Generate query
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/db2queries -DIALECT db2 -QUALIFY Y
