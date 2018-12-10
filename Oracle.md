@@ -1,4 +1,4 @@
-### Oracle server installation
+### Oracle server installationdocker-images/OracleDatabase/SingleInstance/dockerfiles
 
 It is possible to utilize Docker version of Oracle.
 
@@ -6,4 +6,16 @@ Download Oracle zip image. For Oracle 18.3 **LINUX.X64_180000_db_home.zip** file
 
 https://www.oracle.com/technetwork/database/enterprise-edition/downloads/oracle18c-linux-180000-5022980.html
 
-Next step is to clone 
+Next step is to clone the repository.
+
+>  wget https://github.com/oracle/docker-images/blob/master/OracleDatabase/SingleInstance/dockerfiles/buildDockerImage.sh
+
+> cd docker-images/OracleDatabase/SingleInstance/dockerfiles
+
+Next step is to copy LINUX.X64_180000_db_home.zip to 18.3.0 directory.
+
+Run the build command:
+
+>
+
+
