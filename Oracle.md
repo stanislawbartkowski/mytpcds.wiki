@@ -15,7 +15,7 @@ Next step is to clone the repository.
 
 > cd docker-images/OracleDatabase/SingleInstance/dockerfiles
 
-Next step is to copy LINUX.X64_180000_db_home.zip to 18.3.0 directory.
+Copy **LINUX.X64_180000_db_home.zip** to **18.3.0** directory.
 
 Run the build command:
 
