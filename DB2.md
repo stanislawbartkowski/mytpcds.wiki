@@ -6,6 +6,10 @@ It is also quite easy to install private Docker version od DB2.
 
 https://github.com/stanislawbartkowski/javahotel/tree/dockerdb2
 
+Look also, it is IBM officially supported DB2 docker method.
+
+https://github.com/IMC3ofC/db2express-c.docker
+
 ### DB2 client software installation
 
 http://www-01.ibm.com/support/docview.wss?uid=swg21385217
