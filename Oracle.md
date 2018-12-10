@@ -42,4 +42,40 @@ ALTER SYSTEM SET local_listener='' SCOPE=BOTH;
    ALTER PLUGGABLE DATABASE ORCLPDB1 SAVE STATE
 Completed:    ALTER PLUGGABLE DATABASE ORCLPDB1 SAVE STATE
 ```
+### Oracle client software
 
+https://www.oracle.com/technetwork/database/database-technologies/instant-client/downloads/index.html
+
+Make sure that connection is working, assuming that thinkde hostname and password **oracle**
+
+>sqlplus sys/oracle@//thinkde:1521/ORCLCDB as sysdba
+
+### Prepare performance database/schema
+
+>create user c##perf identified by secret;
+
+> GRANT ALL PRIVILEGES TO c##perf;
+
+Check that user **perf** can connect and execute queries.
+
+>sqlplus c##perf/secret@//thinkde:1521/ORCLCDB
+
+```sql
+SQL> create table x (x int);
+
+Table created.
+
+SQL> insert into x values(1);
+
+1 row created.
+
+SQL> select * from x;
+
+	 X
+----------
+	 1
+
+SQL> drop table x;
+
+Table dropped.
+```
