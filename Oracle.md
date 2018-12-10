@@ -1,4 +1,4 @@
-### Oracle server installationdocker-images/OracleDatabase/SingleInstance/dockerfiles
+### Oracle server installation
 
 It is possible to utilize Docker version of Oracle.
 
