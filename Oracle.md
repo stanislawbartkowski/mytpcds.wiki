@@ -6,6 +6,9 @@ Download Oracle zip image. For Oracle 18.3 **LINUX.X64_180000_db_home.zip** file
 
 https://www.oracle.com/technetwork/database/enterprise-edition/downloads/oracle18c-linux-180000-5022980.html
 
+Read the description
+https://github.com/oracle/docker-images/tree/master/OracleDatabase/SingleInstance
+
 Next step is to clone the repository.
 
 >  wget https://github.com/oracle/docker-images/blob/master/OracleDatabase/SingleInstance/dockerfiles/buildDockerImage.sh
@@ -16,6 +19,7 @@ Next step is to copy LINUX.X64_180000_db_home.zip to 18.3.0 directory.
 
 Run the build command:
 
->
+> ./buildDockerImage.sh -e
+
 
 
