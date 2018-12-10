@@ -93,3 +93,16 @@ DBUSER | Not used | XX
 DBPASSWORD | Not used | XXX
 URL | Connection string for sqlplus | URL="c##perf/secret@//thinkde:1521/ORCLCDB"
 DBTYPE | oracle
+
+### Query generator for QUALIFY
+
+Prepare oracle.tpl file
+```
+define __LIMITA = "select * from (";
+define __LIMITB = "";
+define __LIMITC = " ) where rownum <= %d";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+Generate queries
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/oraclequeries -DIALECT oracle -QUALIFY Y
