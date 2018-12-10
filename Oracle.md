@@ -21,5 +21,8 @@ Run the build command:
 
 > ./buildDockerImage.sh -e
 
+Start the container and wait until the database is ready.
+
+> docker run --name oracle -e ORACLE_PWD=oracle  -p 1521:1521 -p 5500:5500 oracle/database:18.3.0-ee
 
 
