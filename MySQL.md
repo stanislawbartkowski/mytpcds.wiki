@@ -4,6 +4,17 @@ Install MySQL or MariaDB.
 
 MariaDB - install the latest, 10.3 version. This version implements INTERSECT clause.
 
+```bash
+cd /etc/yum.repos.d
+vi mariadb.repo 
+
+[mariadb10]
+name = MariaDB
+baseurl = http://yum.mariadb.org/10.3/rhel7-amd64
+gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
+gpgcheck=1
+```
+
 Docker MariaDB
 
 > docker run --name mariadb -p 3306:3306 -e MYSQL_ROOT_PASSWORD=secret -d mariadb
