@@ -6,7 +6,7 @@ MariaDB - install the latest, 10.3 version. This version implements INTERSECT cl
 
 Docker MariaDB
 
-> docker run --name mymariadb -p 3306:3306 -e MYSQL_ROOT_PASSWORD=secret -d mariadb
+> docker run --name mariadb -p 3306:3306 -e MYSQL_ROOT_PASSWORD=secret -d mariadb
 
 Docker MySQL
 >docker run --name mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=secret -d mysql --default-authentication-plugin=mysql_native_password --local-infile=1
