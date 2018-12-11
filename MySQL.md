@@ -22,3 +22,34 @@ create database perfdb;
 CREATE USER 'perf'@'%' IDENTIFIED BY 'secret';
 GRANT ALL PRIVILEGES ON perfdb.* TO 'perf'@'%';
 ```
+Verify connection and user
+```
+mysql -P 3306 -h thinkde -p -u perf perfdb
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 12
+Server version: 8.0.13 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [perfdb]> create table x (x int);
+Query OK, 0 rows affected (0.11 sec)
+
+MySQL [perfdb]> insert into x values(1);
+Query OK, 1 row affected (0.08 sec)
+
+MySQL [perfdb]> select * from x;
++------+
+| x    |
++------+
+|    1 |
++------+
+1 row in set (0.00 sec)
+
+MySQL [perfdb]> drop table x;
+Query OK, 0 rows affected (0.01 sec)
+
+MySQL [perfdb]> 
+```
