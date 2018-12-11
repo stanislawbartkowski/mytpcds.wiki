@@ -53,3 +53,29 @@ Query OK, 0 rows affected (0.01 sec)
 
 MySQL [perfdb]> 
 ```
+### Test configuration
+
+https://github.com/stanislawbartkowski/mytpcds/blob/master/env/mysql.rc
+
+Parameter | Description | Default value
+| ------------- |:-------------:| -----:|
+TMPQ | Temporary directory to keep queries before running | /tmp/mytpcds/mysqlqueries
+LOGDIR | Directory for log file | /tmp/mytpcds/mysqllog
+TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2.10.0rc2
+DBNAME | Database name| perfdb
+DBUSER | Database user | perf
+DBPASSWORD | Database user password | secret
+DBTYPE | mysql
+
+### Query generator for QUALIFY
+
+Prepare mysql.tpl file
+```
+define __LIMITA = "";
+define __LIMITB = "";
+define __LIMITC = " limit %d";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+Generate queries
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/mysqlqueries -DIALECT mysql -QUALIFY Y
