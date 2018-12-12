@@ -85,12 +85,7 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/oracle.rc
 
 Parameter | Description | Default value
 | ------------- |:-------------:| -----:|
-TMPQ | Temporary directory to keep queries before running | /tmp/mytpcds/oraclequeries
-LOGDIR | Directory for log file | /tmp/mytpcds/oraclelog
-TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2.10.0rc2
 DBNAME | Not used | XX
-DBUSER | Not used | XX
-DBPASSWORD | Not used | XXX
 URL | Connection string for sqlplus | URL="c##perf/secret@//thinkde:1521/ORCLCDB"
 DBTYPE | oracle
 
