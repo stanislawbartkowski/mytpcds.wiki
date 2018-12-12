@@ -55,9 +55,6 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/db2.rc
 
 Parameter | Description | Default value
 | ------------- |:-------------:| -----:|
-TMPQ | Temporary directory to keep queries before running | /tmp/mytpcds/db2queries
-LOGDIR | Directory for log file | /tmp/mytpcds/db2log
-TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2.10.0rc2
 DBNAME | Cataloged database name | perfdb
 DBUSER | Database user name | perf
 DBPASSWORD | Database user password | secret
