@@ -76,9 +76,6 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/mysql.rc
 
 Parameter | Description | Default value
 | ------------- |:-------------:| -----:|
-TMPQ | Temporary directory to keep queries before running | /tmp/mytpcds/mysqlqueries
-LOGDIR | Directory for log file | /tmp/mytpcds/mysqllog
-TCPROOT | Root directory for unpacked TPC-DS package | /home/sbartkowski/work/v2.10.0rc2
 DBNAME | Database name| perfdb
 DBUSER | Database user | perf
 DBPASSWORD | Database user password | secret
