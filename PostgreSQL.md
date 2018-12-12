@@ -10,7 +10,7 @@ Docker installation
 Standard PostgreSQL client
 
 Check remote connection (server host name is thinkde)
-> psql -h thinkde -U admin
+> psql -h thinkde -U postgres
 
 ### Prepare performance database and user
 
