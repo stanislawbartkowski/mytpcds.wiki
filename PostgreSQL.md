@@ -54,13 +54,12 @@ Generate queries
 
 ### QUALIFY Test
 
-Number of failed queries: 4. Test coverage: 96% (95/97)
+Number of failed queries: 3. Test coverage: 97% (96/97)
 
 Failed queries
 
 | Query number | Template | Result | Problem |
 | ------------- |:-------------:|:-------------:| -----:| 
-| query03 | query4.tpl | FAILED | 
 |  query35 | query36.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 25:   ,case when lochierarchy = 0 then i_category end
 | query69 | query70.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
 | query85 | query86.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 21:    case when lochierarchy = 0 then i_category end,
@@ -72,7 +71,7 @@ Qualify Test Result
 query00 | query1.tpl | PASSED  | DIFFER | NUMBER OF LINES DIFFERS
 query01 | query2.tpl | PASSED  | DIFFER | NUMBER OF LINES MATCHES
 query02 | query3.tpl | PASSED  | MATCH | NUMBER OF LINES MATCHES
-query03 | query4.tpl | FAILED
+query03 | query4.tpl | TIMEOUT
 query04 | query5.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
 query05 | query6.tpl | PASSED | DIFFER | NUMBER OF LINES DIFFERS
 query06 | query7.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
