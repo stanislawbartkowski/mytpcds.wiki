@@ -52,6 +52,21 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 Generate queries
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/psqlqueries -DIALECT postgresql -QUALIFY Y
 
+### QUALIFY Test
+
+Number of failed queries: 4. Test coverage: 96% (95/97)
+
+Failed queries
+
+| Query number | Template | Result | Problem |
+| ------------- |:-------------:|:-------------:| -----:| 
+| query03 | query4.tpl | FAILED | 
+|  query35 | query36.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 25:   ,case when lochierarchy = 0 then i_category end
+| query69 | query70.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
+| query85 | query86.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 21:    case when lochierarchy = 0 then i_category end,
+
+Qualify Test Result
+
 | Query number | Template | Result | Result match | Number of lines in result |
 | ------------- |:-------------:| -----:| -----:| -----:|
 query00 | query1.tpl | PASSED  | DIFFER | NUMBER OF LINES DIFFERS
