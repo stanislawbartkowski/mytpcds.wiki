@@ -17,7 +17,7 @@ Check remote connection (server host name is thinkde)
 > CREATE DATABASE perfdb;
 > CREATE USER perf WITH PASSWORD 'secret';
 
-Make sure that user perf can connect and create tables.
+Make sure that the user **perf** can connect and create tables.
 
 > psql -h thinkde -U perf perfdb
 ```sql
