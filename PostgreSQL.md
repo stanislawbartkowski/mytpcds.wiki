@@ -43,7 +43,7 @@ KILLINTERVAL | Time interval to kill threads owning out of time queries | "5 min
 
 ### Query generator for QUALIFY
 
-Prepare mysql.tpl file
+Prepare postgresql.tpl file
 ```
 define __LIMITA = "";
 define __LIMITB = "";
@@ -52,4 +52,4 @@ define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " usi
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
 Generate queries
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/mysqlqueries -DIALECT mysql -QUALIFY Y
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/psqlqueries -DIALECT postgresql -QUALIFY Y
