@@ -36,3 +36,16 @@ DBTYPE | hive |
 | HDFSPATH | Temporary space in HDFS used during data loading | /tmp/data
 | REPLACEPIPES | Replace pipes, string concatenation, with CONCAT function. Pipes are implemented in Hive 2.2 | X
 
+### Query generator for QUALIFY
+
+Prepare hive.tpl file
+```
+define __LIMITA = "";
+define __LIMITB = "";
+define __LIMITC = " limit %d";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+
+Generate query
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -QUALIFY Y
