@@ -10,7 +10,7 @@ To run the test **beeline** command line should be configured. Example.
 
 ## Create database and user
 
-Create two databases, **perfte** is used load data in csv format and the **perfdb** is used to store target tables in Parquet or ORC format. User used to run the test should have the full authority on both databases.
+Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet or ORC format. User used to run the test should have the full authority on both databases.
 
 > create database perfdb;
 
@@ -21,3 +21,18 @@ Prepare a temporary space for csv files.
 hdfs dfs -mkdir /tmp/data
 hdfs dfs -chmod 777 /tmp/data
 ```
+
+### Test configuration
+
+https://github.com/stanislawbartkowski/mytpcds/blob/master/env/hive.rc
+
+Parameter | Description | Default value
+| ------------- |:-------------:| -----:|
+DBNAME | Database to run the test | perfdb
+TENAME | Staging database | perfte
+DBUSER | Database user name | sb
+HIVEURL | -u parameter for beeline command. XX-XX is the placeholder for database name | 
+DBTYPE | hive | 
+| HDFSPATH | Temporary space in HDFS used during data loading | /tmp/data
+| REPLACEPIPES | Replace pipes, string concatenation, with CONCAT function. Pipes are implemented in Hive 2.2 | X
+
