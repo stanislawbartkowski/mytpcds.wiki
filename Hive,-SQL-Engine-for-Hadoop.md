@@ -10,7 +10,12 @@ To run the test **beeline** command line should be configured. Example.
 
 ## Create database and user
 
-Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet or ORC format. User used to run the test should have the full authority on both databases.
+Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. User used to run the test should have the full authority on both databases.
+
+Steps to load data
+* Copy the csv file to HDFS /tmp/data 
+* Create external table in **perfte** database
+* Create target table in **perfdb** in Parquet format using Hive command: CREATE TABLE .. AS PARQUET AS SELECT .. 
 
 > create database perfdb;
 
