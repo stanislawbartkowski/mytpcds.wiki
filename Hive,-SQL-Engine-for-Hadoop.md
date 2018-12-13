@@ -119,7 +119,7 @@ Failed queries:
 ###QALIFY Test Result
 
 | Query number | Template | Result | Result match | Number of lines in result |
-| ------------- |:-------------:| -----:| -----:| -----:|
+| ------------- | ------------- | ----- | ----- | ----- |
 query00 | query1.tpl | FAILED
 query01 | query2.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
 query02 | query3.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
