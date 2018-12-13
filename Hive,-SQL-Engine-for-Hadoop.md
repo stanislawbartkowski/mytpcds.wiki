@@ -32,7 +32,7 @@ hdfs dfs -chmod 777 /tmp/data
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env/hive.rc
 
 Parameter | Description | Default value
-| ------------- |:-------------:| -----:|
+| ------------- | ------------- | ----- |
 DBNAME | Database to run the test | perfdb
 TENAME | Staging database | perfte
 DBUSER | Database user name | sb
@@ -54,3 +54,168 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 
 Generate query
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -QUALIFY Y
+
+### QUALIFY Test
+
+Number of failed queries: 50. Test coverage: 49% (49/99)
+
+Failed queries:
+
+| Query number | Template | Result | Problem | More |
+| ------------- | ------------- | ------------- | ----- |  ----- | 
+| query00 | query1.tpl |  FAILED | Error: Error while compiling statement: FAILED: ParseException line 15:31 cannot recognize input near 'select' 'avg' '(' in expression specification (state=42000,code=40000) : Subqueries support four logical operators in query predicates: IN, NOT IN, EXISTS, and NOT EXISTS.
+| query01 | query2.tpl | FAILED | ParseException line 10:27 cannot recognize input near ')' ',' 'wswscs' in subquery source (state=42000,code=40000). Hive does not support nested subqueries in WITH clause
+| query04 | query5.tpl | FAILED | ParseException line 122:17 cannot recognize input near 'rollup' '(' 'channel' in expression specification, GROUP BY ROLLUP not supported
+| query05 | query6.tpl | FAILED | Look query01
+| query07 | query9.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 91:5 missing ) at 'intersect' near ')' in subquery source (state=42000,code=40000) | INTERSECT not supported
+| query08 | query9.tpl | FAILED | | Look query01
+| query09 | query10.tpl| FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 28:4 Unsupported SubQuery Expression '3': Only 1 SubQuery expression is supported. (state=42000,code=10249) 
+| query13 | query14.tpl | FAILED | | Look query07
+| query15 | query16.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 24:8 Unsupported SubQuery Expression 'cr_order_number': Only 1 SubQuery expression is supported. (state=42000,code=10249) |
+| query17 | query18.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 24:8 Unsupported SubQuery Expression 'cr_order_number': Only 1 SubQuery expression is supported. (state=42000,code=10249)
+| query21 | query22.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 12:22 cannot recognize input near 'rollup' '(' 'i_product_name' in expression specification (state=42000,code=40000)
+| query22 | query23.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 20:31 cannot recognize input near ')' ',' 'best_ss_customer' in subquery source (state=42000,code=40000) | Look query01
+| query23 | query24.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 47:23 cannot recognize input near 'select' '0.05' '*' in expression specification | Look query00
+| query26 | query27.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 2:25 cannot recognize input near 'grouping' '(' 's_state' in expression specification (state=42000,code=40000 | Look query04
+| query29 | query30.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 19:32 cannot recognize input near 'select' 'avg' '(' in expression specification (state=42000,code=40000) | Look query00
+| query31 | query32.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 14:9 cannot recognize input near 'select' '1.3' '*' in expression specification (state=42000,code=40000) | Look query00
+| query32 | query33.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 14:6 Unsupported SubQuery Expression 'i_category': SubQuery cannot use the table alias: item; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference
+| query34 | query35.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 31:4 Unsupported SubQuery Expression '4': Only 1 SubQuery expression is supported. (state=42000,code=10249)
+| query35 | query36.tpl | FAILED |  ParseException line 5:12 cannot recognize input near 'grouping' '(' 'i_category' in expression specification | Look query04
+| query37 | query38.tpl | FAILED | ParseException line 7:2 missing ) at 'intersect' near '11' in subquery source (state=42000,code=40000) 
+| query40 | query41.tpl | FAILED |  FAILED: ParseException line 4:8 cannot recognize input near '(' 'select' 'count' in expression specification | Look query00
+| query41 | query42.tpl | FAILED | SemanticException [Error 10004]: Line 16:20 Invalid table alias or column reference 'ss_ext_sales_price': (possible column names are: dt.d_year, item.i_category_id, item.i_category, _c3) | Something strabge
+| query43 | query42.tpl | FAILED | ParseException line 8:50 cannot recognize input near 'select' 'avg' '(' in expression specification  | Look query00
+| query44 | query45.tpl | FAILED |  SemanticException [Error 10249]: Line 8:18 Unsupported SubQuery Expression 'i_item_id': Only SubQuery expressions that are top level conjuncts are allowed
+| query48 | query49.tpl | FAILED | ParseException line 125:1 Failed to recognize predicate 'order'. Failed rule: 'identifier' in subquery source
+| query50 | query51.tpl | FAILED |  SemanticException Failed to breakup Windowing invocations into Groups. At least 1 group must only depend on input columns. Also check for circular dependencies. Underlying error: org.apache.hadoop.hive.ql.parse.SemanticException: Line 4:6 Expression not in GROUP BY key 'ws_sales_price' 
+| query53 | query54.tpl | FAILED |  ParseException line 39:33 cannot recognize input near 'select' 'distinct' 'd_month_seq' in expression specification | Look query00
+| query55 | query56.tpl | FAILED | Unsupported SubQuery Expression 'i_color': SubQuery cannot use the table alias: item; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference 
+| query57 | query58.tpl | FAILED | cannot recognize input near 'select' 'd_week_seq' 'from' in expression specification  | Look query00
+| query59 | query60.tpl | FAILED |  Unsupported SubQuery Expression 'i_category': SubQuery cannot use the table alias: item; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference
+| query61 | query62.tpl | FAILED | Invalid table alias or column reference 'w_warehouse_name': (possible column names are: _c0, sm_type, web_name, 30_days, 31_60_days, 61_90_days, 91_120_days, 120_days)
+| query63 | query64.tpl | FAILED | Line 117:12 Invalid column reference 's1'
+| query66 | query67.tpl | FAILED |  ParseException line 29:23 cannot recognize input near 'rollup' '(' 'i_category' in expression specification | Look query04
+| query68 | query69.tpl | FAILED | Line 22:8 Unsupported SubQuery Expression '2': Only 1 SubQuery expression is supported. 
+| query69 | query70.tpl | FAILED | ParseException line 5:12 cannot recognize input near 'grouping' '(' 's_state' in expression specification | Look query94
+| query71 | query72.tpl | FAILED | Line 20:18 Wrong arguments '5': No matching method for class org.apache.hadoop.hive.ql.udf.generic.GenericUDFOPDTIPlus with (date, int)
+| query76 | query77.tpl | FAILED |  cannot recognize input near 'rollup' '(' 'channel' in expression specification  | Look query04
+| query77 | query78.tpl | FAILED | SemanticException [Error 10004]: Line 50:2 Invalid table alias or column reference 'ss_qty': (possible column names are: ss_customer_sk, ratio, store_qty, store_wholesale_cost, store_sales_price, other_chan_qty, other_chan_wholesale_cost, other_chan_sales_price) 
+| query78 | query79.tpl | FAILED | Error while compiling statement: FAILED: SemanticException [Error 10004]: Line 19:42 Invalid table alias or column reference 's_city': (possible column names are: c_last_name, c_first_name, _c2, ss_ticket_number, amt, profit) 
+| query79 | query80.tpl | FAILED | ParseException line 90:17 cannot recognize input near 'rollup' '(' 'channel' in expression specification | Look query04
+| query80 | query81.tpl | FAILED |  ParseException line 19:32 cannot recognize input near 'select' 'avg' '(' in expression specification  | Look query00
+| query82 | query83.tpl | FAILED |  SemanticException [Error 10249]: Line 12:10 Unsupported SubQuery Expression 'd_week_seq': SubQuery cannot use the table alias: date_dim; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference
+| query83 | query84.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10004]: Line 17:10 Invalid table alias or column reference 'c_customer_id': (possible column names are: customer_id, customername)
+| query84 | query85.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10004]: Line 17:10 Invalid table alias or column reference 'c_customer_id': (possible column names are: customer_id, customername) 
+| query85 | query86.tpl | FAILED |  ParseException line 5:12 cannot recognize input near 'grouping' '(' 'i_category' in expression specification | Look query04
+| query86 | query87.tpl | FAILED |  FAILED: ParseException line 8:6 mismatched input '(' expecting ) near 'except' in from source  | Hive does not support EXCEPT clause
+| query90 | query91.tpl | FAILED |  Line 28:13 Invalid table alias or column reference 'cr_net_loss': (possible column names are: call_center, call_center_name, manager, returns_loss)
+| query91 | query92.tpl | FAILED | ParseException line 15:9 cannot recognize input near 'SELECT' '1.3' '*' in expression specification | Look query00
+| query93 | query94.tpl | FAILED |  Line 22:8 Unsupported SubQuery Expression 'wr_order_number': Only 1 SubQuery expression is supported. 
+| query94 | query95.tpl | FAILED |  SemanticException [Error 10249]: Line 25:24 Unsupported SubQuery Expression 'ws_order_number': Only 1 SubQuery expression is supported.
+| query95 | query96.tpl | FAILED | SemanticException [Error 10128]: Line 12:9 Not yet supported place for UDAF 'count'
+| query98 | query99.tpl | FAILED | FAILED: SemanticException [Error 10004]: Line 29:16 Invalid table alias or column reference 'w_warehouse_name': 
+
+###QALIFY Test Result
+
+| Query number | Template | Result | Result match | Number of lines in result |
+| ------------- |:-------------:| -----:| -----:| -----:|
+query00 | query1.tpl | FAILED
+query01 | query2.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query02 | query3.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query03 | query4.tpl | PASSED  | DIFFER | NUMBER OF LINES MATCHES
+query04 | query5.tpl | FAILED
+query05 | query6.tpl | FAILED
+query06 | query7.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query07 | query8.tpl | FAILED
+query08 | query9.tpl | FAILED
+query09 | query10.tpl | FAILED
+query10 | query11.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query11 | query12.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query12 | query13.tpl | TIMEOUT
+query13 | query14.tpl | FAILED
+query14 | query15.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query15 | query16.tpl | FAILED
+query16 | query17.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query17 | query18.tpl | FAILED
+query18 | query19.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query19 | query20.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query20 | query21.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query21 | query22.tpl | FAILED
+query22 | query23.tpl | FAILED
+query23 | query24.tpl | FAILED
+query24 | query25.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query25 | query26.tpl | PASSED | DIFFER | NUMBER OF LINES DIFFERS
+query26 | query27.tpl | FAILED
+query27 | query28.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query28 | query29.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query29 | query30.tpl | FAILED
+query30 | query31.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query31 | query32.tpl | FAILED
+query32 | query33.tpl | FAILED
+query33 | query34.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query34 | query35.tpl | FAILED
+query35 | query36.tpl | FAILED
+query36 | query37.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query37 | query38.tpl | FAILED
+query38 | query39.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query39 | query40.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query40 | query41.tpl | FAILED
+query41 | query42.tpl | FAILED
+query42 | query43.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query43 | query44.tpl | FAILED
+query44 | query45.tpl | FAILED
+query45 | query46.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query46 | query47.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query47 | query48.tpl | TIMEOU
+query48 | query49.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query49 | query50.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query50 | query51.tpl | FAILED
+query51 | query52.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query52 | query53.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query53 | query54.tpl | FAILED
+query54 | query55.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query55 | query56.tpl | FAILED
+query56 | query57.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query57 | query58.tpl | FAILED
+query58 | query59.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query59 | query60.tpl | FAILED
+query60 | query61.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query61 | query62.tpl | FAILED
+query62 | query63.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query63 | query64.tpl | FAILED
+query64 | query65.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query65 | query66.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query66 | query67.tpl | FAILED
+query67 | query68.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query68 | query69.tpl | FAILED
+query69 | query70.tpl | FAILED
+query70 | query71.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query71 | query72.tpl | FAILED
+query72 | query73.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query73 | query74.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query74 | query75.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query75 | query76.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query76 | query77.tpl | FAILED
+query77 | query78.tpl | FAILED
+query78 | query79.tpl | FAILED
+query79 | query80.tpl | FAILED
+query80 | query81.tpl | FAILED
+query81 | query82.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query82 | query83.tpl | FAILED
+query83 | query84.tpl | FAILED
+query84 | query85.tpl | FAILED
+query85 | query86.tpl | FAILED
+query86 | query87.tpl | FAILED
+query87 | query88.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query88 | query89.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query89 | query90.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query90 | query91.tpl | FAILED
+query91 | query92.tpl | FAILED
+query92 | query93.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query93 | query94.tpl | FAILED
+query94 | query95.tpl | FAILED
+query95 | query96.tpl | FAILED
+query96 | query97.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
+query97 | query98.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
+query98 | query99.tpl | FAILED
