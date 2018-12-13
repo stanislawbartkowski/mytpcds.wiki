@@ -6,6 +6,8 @@ SparkSQL test is running on the top of Hive tables. The data should be loaded us
 
 https://github.com/stanislawbartkowski/mytpcds/wiki/Hive
 
+Do not run **./tpc.sh createtables**, **./tpc.sh loaddata** phase. Start with **./tpc.sh verifyload** directly.
+
 ### Client installation.
 
 To run the test, the Spark Thrift Server should be up and running. Configure **beeline** client to connect to Spark Thrift Server.
@@ -36,20 +38,6 @@ Beeline version 1.2.1000.2.6.5.0-292 by Apache Hive
 10 rows selected (1,11 seconds)
 0: jdbc:hive2://myhdp1.fyre.ibm.com:10016> 
 ```
-### Test configuration
-
-https://github.com/stanislawbartkowski/mytpcds/blob/master/env/hive.rc
-
-Parameter | Description | Default value
-| ------------- | ------------- | ----- |
-DBNAME | Database to run the test | perfdb
-TENAME | Staging database | perfte
-DBUSER | Database user name | sb
-HIVEURL | -u parameter for beeline command. XX-XX is the placeholder for database name | 
-DBTYPE | hive | 
-| HDFSPATH | Temporary space in HDFS used during data loading | /tmp/data
-| REPLACEPIPES | Replace pipes, string concatenation, with CONCAT function. Pipes are implemented in Hive 2.2 | X
-
 ### Test configuration
 
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env/thrive.rc
