@@ -54,7 +54,7 @@ Generate queries
 
 ### QUALIFY Test
 
-Number of failed queries: 3. Test coverage: 97% (96/97)
+Number of failed queries: 3. Test coverage: 97% (96/99)
 
 Failed queries
 
@@ -64,7 +64,7 @@ Failed queries
 | query69 | query70.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
 | query85 | query86.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 21:    case when lochierarchy = 0 then i_category end,
 
-Qualify Test Result
+### Qualify Test Result
 
 | Query number | Template | Result | Result match | Number of lines in result |
 | ------------- |:-------------:| -----:| -----:| -----:|
