@@ -8,9 +8,9 @@ To run the test **beeline** command should be configured. Example.
 
 > beeline -u "jdbc:hive2://myhdp1.fyre.ibm.com:2181,myhdp3.fyre.ibm.com:2181,myhdp2.fyre.ibm.com:2181/;serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2"
 
-## Create database and user
+## Create a database and user
 
-Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. User used to run the test should have the full authority on both databases.
+Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. User running the test should have the full authority on both databases.
 
 Steps to load data
 * Copy the csv file to HDFS /tmp/data 
