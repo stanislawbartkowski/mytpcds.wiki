@@ -80,7 +80,7 @@ Generate query
 In DB2 all queries are executable. Test coverage is 100%
 
 | Query number | Template | Result | Result match | Number of lines in result |
-| ------------- |:-------------:| -----:| -----:| -----:|
+| ------------- | ------------- | ----- | ----- | ----- |
 query00 | query1.tpl | PASSED |MATCH | NUMBER OF LINES MATCHES
 query01 | query2.tpl | PASSED | DIFFER | NUMBER OF LINES MATCHES
 query02 | query3.tpl | PASSED | MATCH | NUMBER OF LINES MATCHES
