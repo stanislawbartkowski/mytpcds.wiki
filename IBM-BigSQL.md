@@ -17,7 +17,7 @@ Assuming IBM BigSQL Head node on myhdp1 host and listening on port 32501.
 > db2 catalog tcpip node bigsqlnode remote myhdp1 server 32051
 > db2 catalog database bigsql at node bigsqlnode
 
-Make sure the connection is enabled.
+Make sure the connection is working.
 
 > db2 connect to bigsql user sb
 
@@ -77,3 +77,11 @@ DBUSER | Database username | sb (Empty for local connection)
 DBPASSWORD | Database user password | secret123? (Empty for local connection)
 SCHEMA | Schema corresponding to Hive database | perfdb
 DBTYPE | db2 |
+
+### Query generator for QUALIFY
+
+Use the db2.tpl 
+https://github.com/stanislawbartkowski/mytpcds/wiki/DB2#query-generator-for-qualify
+
+Generate query
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/bigsqlqueries -DIALECT db2 -QUALIFY Y
