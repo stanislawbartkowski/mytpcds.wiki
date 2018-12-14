@@ -56,7 +56,7 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/db2.rc
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
 DBNAME | Cataloged database name | perfdb
-DBUSER | Database user name | perf
+DBUSER | Database username | perf
 DBPASSWORD | Database user password | secret
 CLIENT | Qualifier for LOAD command. If set to client then data is loaded from the client host, not server | client
 DBTYPE | db2 |
