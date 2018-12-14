@@ -93,13 +93,9 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/sparksql.rc
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
 DBNAME | Database to run the test | perfdb
-TENAME | Staging database | perfte
-DBUSER | Database user name | sb
-HIVEURL | -u parameter for beeline command. XX-XX is the placeholder for database name | 
-DBTYPE | hive | 
-| HDFSPATH | Temporary space in HDFS used during data loading | /tmp/data
-| REPLACEPIPES | Replace pipes, string concatenation, with CONCAT function. Pipes are implemented in Hive 2.2 | X
-
+DBUSER | Database username | sb
+SPARKSQLPARAM | Command line parameters for spark-sql | --master yarn --num-executors 2 -S
+DBTYPE | sparksql | 
 
 ### QUALIFY Test
 
