@@ -54,7 +54,7 @@ DB20000I  The SQL command completed successfully.
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env/db2.rc
 
 Parameter | Description | Default value
-| ------------- |:-------------:| -----:|
+| ------------- | ------------- | ----- |
 DBNAME | Cataloged database name | perfdb
 DBUSER | Database user name | perf
 DBPASSWORD | Database user password | secret
