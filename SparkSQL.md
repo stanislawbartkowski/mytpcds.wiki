@@ -8,6 +8,13 @@ https://github.com/stanislawbartkowski/mytpcds/wiki/Hive
 
 Do not run **./tpc.sh createtables**, **./tpc.sh loaddata** phase. Start with **./tpc.sh verifyload** directly.
 
+The test can fail with the exception
+```
+spark-hive-org.apache.spark.sql.hive.thriftserver.HiveThriftServer2-1-myhdp1.fyre.ibm.com.out.1:Exception in thread "HiveServer2-Handler-Pool: Thread-865" java.lang.OutOfMemoryError: Java heap space
+```
+To resolve the issue, the SPARK_DAEMON_MEMORY parameter should be increased. 
+
+
 ### Client installation.
 
 To run the test, the Spark Thrift Server should be up and running. Configure **beeline** client to connect to Spark Thrift Server.
