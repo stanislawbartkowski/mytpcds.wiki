@@ -14,8 +14,9 @@ spark-hive-org.apache.spark.sql.hive.thriftserver.HiveThriftServer2-1-myhdp1.fyr
 ```
 To resolve the issue, the SPARK_DAEMON_MEMORY parameter should be increased. 
 
+### Client installation
 
-### Client installation.
+## Spark Thrift Server
 
 To run the test, the Spark Thrift Server should be up and running. Configure **beeline** client to connect to Spark Thrift Server.
 
@@ -45,7 +46,41 @@ Beeline version 1.2.1000.2.6.5.0-292 by Apache Hive
 10 rows selected (1,11 seconds)
 0: jdbc:hive2://myhdp1.fyre.ibm.com:10016> 
 ```
+## spark-sql
+
+The test can be executed using spark-sql command line tool. In this case, Spark Thrift Server is not necessary. Before running the test, make sure that spark-sql command is ready to use. While using spark-sql command, there is a time penalty to start and stop spark environment.
+
+```bash
+[sb@myhdp1 mytpcds]$ export SPARK_MAJOR_VERSION=2
+[sb@myhdp1 mytpcds]$ spark-sql --master yarn --num-executors 2 -S 
+SPARK_MAJOR_VERSION is set to 2, using Spark2
+18/12/14 16:39:39 INFO metastore: Trying to connect to metastore with URI thrift://myhdp3.fyre.ibm.com:9083
+18/12/14 16:39:39 INFO metastore: Connected to metastore.
+18/12/14 16:39:40 INFO SessionState: Created local directory: /tmp/d5c21f1f-7647-4c02-8985-6a67f77ee26d_resources
+18/12/14 16:39:41 INFO SessionState: Created HDFS directory: /tmp/hive/sb/d5c21f1f-7647-4c02-8985-6a67f77ee26d
+18/12/14 16:39:41 INFO SessionState: Created local directory: /tmp/sb/d5c21f1f-7647-4c02-8985-6a67f77ee26d
+18/12/14 16:39:41 INFO SessionState: Created HDFS directory: /tmp/hive/sb/d5c21f1f-7647-4c02-8985-6a67f77ee26d/_tmp_space.db
+18/12/14 16:39:42 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+18/12/14 16:39:42 WARN Utils: Service 'SparkUI' could not bind on port 4041. Attempting port 4042.
+18/12/14 16:39:42 WARN Utils: Service 'SparkUI' could not bind on port 4042. Attempting port 4043.
+spark-sql> show databases
+         > ;
+bigsql
+default
+monit
+perfdb
+perfte
+sb
+sysibm
+testdb
+testdb1
+testdb3
+spark-sql> 
+```
+
 ### Test configuration
+
+## Spark Thrift Server
 
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env/thrive.rc
 
