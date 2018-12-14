@@ -81,8 +81,4 @@ DBTYPE | db2 |
 
 ### Query generator for QUALIFY
 
-Use the db2.tpl 
 https://github.com/stanislawbartkowski/mytpcds/wiki/DB2#query-generator-for-qualify
-
-Generate query
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/bigsqlqueries -DIALECT db2 -QUALIFY Y
