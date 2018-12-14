@@ -35,7 +35,7 @@ Parameter | Description | Default value
 | ------------- | ------------- | ----- |
 DBNAME | Database to run the test | perfdb
 DBUSER | Database username | sb
-SPARKSQLPARAM | spark-sql parameters | --master yarn --num-executors 2 -S"
+SPARKSQLPARAM | spark-sql parameters | --master yarn --num-executors 2 -S
 DBTYPE | sparksql | 
 
 ### Query generator for QUALIFY
