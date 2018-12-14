@@ -15,6 +15,7 @@ This step is not required for local connection.
 Assuming IBM BigSQL Head node on myhdp1 host and listening on port 32501.
 
 > db2 catalog tcpip node bigsqlnode remote myhdp1 server 32051
+
 > db2 catalog database bigsql at node bigsqlnode
 
 Make sure the connection is working.
