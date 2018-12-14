@@ -59,7 +59,7 @@ Number of failed queries: 3. Test coverage: 97% (96/99)
 Failed queries
 
 | Query number | Template | Result | Problem |
-| ------------- |:-------------:|:-------------:| -----:| 
+| ------------- | ------------- | ------------- | ----- | 
 |  query35 | query36.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 25:   ,case when lochierarchy = 0 then i_category end
 | query69 | query70.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 33:   ,case wen lochierarchy = 0 then s_state end
 | query85 | query86.tpl | FAILED | ERROR:  column "lochierarchy" does not exist LINIA 21:    case when lochierarchy = 0 then i_category end,
@@ -67,7 +67,7 @@ Failed queries
 ### Qualify Test Result
 
 | Query number | Template | Result | Result match | Number of lines in result |
-| ------------- |:-------------:| -----:| -----:| -----:|
+| ------------- | ------------- | ----- | ----- | -----|
 query00 | query1.tpl | PASSED  | DIFFER | NUMBER OF LINES DIFFERS
 query01 | query2.tpl | PASSED  | DIFFER | NUMBER OF LINES MATCHES
 query02 | query3.tpl | PASSED  | MATCH | NUMBER OF LINES MATCHES
