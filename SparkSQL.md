@@ -86,6 +86,21 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/thrive.rc
 
 The property file is exactly the same as for Hive. The only difference is URL parameter which should be set accordingly. Also ./dsqgen query generator is the same for SparkSQL and can reuse Hive related queries.
 
+## spark-sql
+
+https://github.com/stanislawbartkowski/mytpcds/blob/master/env/sparksql.rc
+
+Parameter | Description | Default value
+| ------------- | ------------- | ----- |
+DBNAME | Database to run the test | perfdb
+TENAME | Staging database | perfte
+DBUSER | Database user name | sb
+HIVEURL | -u parameter for beeline command. XX-XX is the placeholder for database name | 
+DBTYPE | hive | 
+| HDFSPATH | Temporary space in HDFS used during data loading | /tmp/data
+| REPLACEPIPES | Replace pipes, string concatenation, with CONCAT function. Pipes are implemented in Hive 2.2 | X
+
+
 ### QUALIFY Test
 
 ## Test coverage
