@@ -27,7 +27,7 @@ The test data should be loaded using Hive.
 
 https://github.com/stanislawbartkowski/mytpcds/wiki/Hive
 
-After data is loaded, the data should be synchronized and tables are visible in IBM BigSQL in the **perfdb* schema.
+After data is loaded, the data should be synchronized and tables are visible in IBM BigSQL in the **perfdb** schema.
 
 Make sure that tables are synchronized.
 
