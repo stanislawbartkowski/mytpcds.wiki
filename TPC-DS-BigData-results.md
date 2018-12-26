@@ -1,5 +1,7 @@
 | Query no | Query template | Hive result | Hive time | SparkSQL result | SparkSQL time | BigSQL result | BigSQL time
+
 | ---- | ----- | ---- | ---- | ---- | ---- | ---- | ---- | ----- | ---- |
+
 query00 | query1.tpl | FAILED |      | PASSED | 51      | PASSED | 28     
 query01 | query2.tpl | PASSED | 1216 | PASSED | 31      | PASSED | 113
 query02 | query3.tpl | PASSED | 102  | PASSED | 14      | PASSED | 84
