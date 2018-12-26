@@ -23,8 +23,7 @@ One remark: Some BigSQL queries failed. The reason is not unsupported syntax but
 Probably the next run would provide a different result. But I decided to keep that as it is to give all engines fair chance.
 ***
 
-Parquet files, not partitioned.
-
+Parquet files, not partitioned.<br/>
 Time out: 59m 
 
 | Query no | Query template | Hive result | Hive time | SparkSQL result | SparkSQL time | BigSQL result | BigSQL time
