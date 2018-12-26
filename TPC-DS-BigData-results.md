@@ -1,3 +1,33 @@
+## Environment description
+
+HDP 2.6.5 and IBM BigSQL 5.3
+
+3 management nodes and 3 data nodes
+RedHat 5.6
+16 GB memory
+8 cores
+
+## Power Test
+
+Parquet files, not partitioned.
+
+Time out: 59m 
+
+Data set : 200 GB 
+* ./dsdgen -dir ../work/data -sc 200
+
+One remark: Some BigSQL queries failed. The reason is not unsupported syntax but the unstable environment. 
+```
+/tmp/mytpcds/bigsqlqueries/query91 started ...
+** CLI error in fetching next query result row:
+(-5199): [IBM][CLI Driver][DB2/LINUXX8664] SQL5199N  The statement failed because a connection to a Hadoop I/O component could not be established or maintained.  Hadoop I/O component name: "Java DFSIO". Reason code: "2". Database partition number: "2".  SQLSTATE=57067
+```
+Probably the next run would provide a different result. But I decided to keep that as it is to give all engines fair chance.
+
+Parquet files, not partitioned.
+
+Time out: 59m 
+
 | Query no | Query template | Hive result | Hive time | SparkSQL result | SparkSQL time | BigSQL result | BigSQL time
 | ---- | ----- | ---- | ----:| ---- | ----:| ---- | ----:|
 query00 | query1.tpl | FAILED |      | PASSED | 51      | PASSED | 28     
