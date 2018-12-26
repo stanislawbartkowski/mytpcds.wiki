@@ -3,8 +3,11 @@
 HDP 2.6.5 and IBM BigSQL 5.3
 
 3 management nodes and 3 data nodes
+
 RedHat 5.6
+
 16 GB memory
+
 8 cores
 
 ## Power Test
@@ -23,6 +26,8 @@ One remark: Some BigSQL queries failed. The reason is not unsupported syntax but
 (-5199): [IBM][CLI Driver][DB2/LINUXX8664] SQL5199N  The statement failed because a connection to a Hadoop I/O component could not be established or maintained.  Hadoop I/O component name: "Java DFSIO". Reason code: "2". Database partition number: "2".  SQLSTATE=57067
 ```
 Probably the next run would provide a different result. But I decided to keep that as it is to give all engines fair chance.
+
+***
 
 Parquet files, not partitioned.
 
