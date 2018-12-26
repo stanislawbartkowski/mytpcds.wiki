@@ -1,7 +1,5 @@
 | Query no | Query template | Hive result | Hive time | SparkSQL result | SparkSQL time | BigSQL result | BigSQL time
-
-| ---- | ----- | ---- | ---- | ---- | ---- | ---- | ---- | ----- | ---- |
-
+| ---- | ----- | ---- | ----:| ---- | ----:| ---- | ----:|
 query00 | query1.tpl | FAILED |      | PASSED | 51      | PASSED | 28     
 query01 | query2.tpl | PASSED | 1216 | PASSED | 31      | PASSED | 113
 query02 | query3.tpl | PASSED | 102  | PASSED | 14      | PASSED | 84
@@ -29,7 +27,7 @@ query23 | query24.tpl | FAILED |      | PASSED | 625     | PASSED | 226
 query24 | query25.tpl | PASSED | 1358 | PASSED | 306     | PASSED | 140
 query25 | query26.tpl | PASSED | 94   | PASSED | 17      | PASSED | 45
 query26 | query27.tpl | FAILED |      | PASSED | 26      | PASSED | 225
-query27 | query28.tpl | PASSED | 438  | FAILED | |       | PASSED | 1266
+query27 | query28.tpl | PASSED | 438  | FAILED |        | PASSED | 1266
 query28 | query29.tpl | PASSED | 1098 | PASSED | 268     | PASSED | 106
 query29 | query30.tpl | FAILED |      | PASSED | 17      | PASSED | 11
 query30 | query31.tpl | PASSED | 305  | PASSED | 47      | PASSED | 116
