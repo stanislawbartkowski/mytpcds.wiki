@@ -10,7 +10,7 @@ To run the test **beeline** command should be configured. Example.
 
 ## Create a database and user
 
-Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. User running the test should have the full authority on both databases.
+Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. A user running the test should have the full authority on both databases.
 
 Steps to load data
 * Copy the csv file to HDFS /tmp/data 
@@ -37,6 +37,17 @@ DBNAME | Database to run the test | perfdb
 DBUSER | Database username | sb
 SPARKSQLPARAM | spark-sql parameters | --master yarn --num-executors 2 -S
 DBTYPE | sparksql | 
+QUEUE1/2/3 | Allows assigning a stream to yarn queue | queue1/2/3  (look below)
+
+### Explanation for QUEUE{N} parameter
+This parameter corresponds to STREAMNO variable. Allows assignment of the execution of a particular STREAMNO to Yarn queue. The value of STREAMNO variable is added to 'QUEUE' and matches the QUEUE{N} environment variable. If found then Hive is executed in corresponding Yarn queue (tez.queue.name property). If QUEUE{N} variable does not exist or STREAMNO is not specified then Hive is executed in default queue. This parameter should be set for TPC-DS Throughput Test. If not set then all streams are executed in a single queue reducing the parallelism level.
+
+Example:
+* export QUEUE3=queue3
+* export STREAMNO=3
+* The Hive is executed in 'queue1' Yarn queue, value of QUEUE3 variable
+
+
 
 ### Query generator for QUALIFY
 
