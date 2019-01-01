@@ -45,7 +45,7 @@ This parameter corresponds to STREAMNO variable. Allows assignment of the execut
 Example:
 * export QUEUE3=queue3
 * export STREAMNO=3
-* The Hive is executed in 'queue1' Yarn queue, value of QUEUE3 variable
+* The Hive is executed in 'queue3' Yarn queue, value of QUEUE3 variable
 
 
 
