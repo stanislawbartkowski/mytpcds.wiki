@@ -61,7 +61,7 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 ```
 
 Generate query
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -QUALIFY Y
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -QUALIFY Y -sc 100
 
 ### QUALIFY Test
 
