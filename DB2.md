@@ -22,7 +22,7 @@ Prepare a separate database and user authorized to run a test.
 
 >db2 create database perfdb
 
-Catalog remote node and database. Example assuming *host:thinkde* and *port:50000
+Catalog remote node and database. Example assuming *host:thinkde* and *port:50000*
 
 >db2 catalog tcpip node thinkde remote thinkde server 50000
 
