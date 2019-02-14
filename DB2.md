@@ -77,6 +77,10 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 Generate query
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/db2queries -DIALECT db2 -QUALIFY Y -sc 100
 
+### Queries for Througput test
+
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/db2queries -DIALECT db2 -STREAMS 4 -sc 200<br>
+
 ### QUALIFY
 
 In DB2 all queries are executable. Test coverage is 100%
