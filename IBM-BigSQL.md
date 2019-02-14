@@ -79,6 +79,18 @@ DBPASSWORD | Database user password | secret123? (Empty for local connection)
 SCHEMA | Schema corresponding to Hive database | perfdb
 DBTYPE | db2 |
 
+### DB2 tunning
+
+Depend on the size of the cluster. In the test environment: 5 data nodes, 16 GB RAM, it was necessary to increase APPLHEAOSZ parameter because of the error:
+```
+/tmp/mytpcds/bigsqlqueries0/query87 started ...
+** CLI error in fetching next query result row:
+(-954): [IBM][CLI Driver][DB2/LINUXX8664] SQL0954C  Not enough storage is available in the application heap to process the statement.  SQLSTATE=57011
+
+** CLI error in fetching next query result row:
+```
+> db2 UPDATE DATABASE CONFIGURATION FOR bigsql USING APPLHEAPSZ 512000
+
 ### Query generator for QUALIFY
 
 https://github.com/stanislawbartkowski/mytpcds/wiki/DB2#query-generator-for-qualify
