@@ -62,6 +62,16 @@ DBUSER | Database username | perf
 DBPASSWORD | Database user password | secret
 CLIENT | Qualifier for LOAD command. If set as **client** then data is loaded from the client host, not server | client
 DBTYPE | db2 |
+<br>
+
+### DB2 transaction log issue during data loading
+```
+SQL0964C  The transaction log for the database is full.  SQLSTATE=57011
+```
+Increase the size of LOG files<br>
+> db2 update db cfg for perfdb using LOGPRIMARY 40<br>
+> db2 update db cfg for perfdb using LOGSECONDARY 40<br>
+<br>
 
 ### Query generator for QUALIFY
 
