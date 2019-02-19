@@ -99,6 +99,9 @@ DBTYPE | sparksql |
 
 ### QUALIFY Test
 
+For *sparksql* generate queries:
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -QUALIFY Y -sc 100<br>
+
 ## Test coverage
 
 Number of failed queries: 6. Test coverage: 94% (93/99)
