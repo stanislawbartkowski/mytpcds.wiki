@@ -101,6 +101,12 @@ DBTYPE | sparksql |
 
 For *sparksql* generate queries:
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -QUALIFY Y -sc 100<br>
+For *thrift server*, the same queries like hive.
+
+### Throughput test
+
+For *sparsqk* 
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -STREAMS 3 -sc 100
 
 ## Test coverage
 
