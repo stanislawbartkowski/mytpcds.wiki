@@ -3,7 +3,7 @@
 Make sure that the latest, 11.X version is installed.
 
 Docker installation
-> docker run --name postgres -e POSTGRES_PASSWORD=secret -p 5432:5432 -d postgres 
+> docker run --name postgres -e POSTGRES_PASSWORD=secret -p 5432:5432 -d postgres --shm-size=1g
 
 ### PostreSQL client installation
 
