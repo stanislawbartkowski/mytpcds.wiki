@@ -132,7 +132,7 @@ Time out: 59m
 ## Throughput test
 
 Parquet files, not partitioned.<br/>
-Time out: 59m 
+Time out: 4h 
 
 Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 100
