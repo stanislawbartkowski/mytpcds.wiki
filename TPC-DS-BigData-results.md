@@ -2,7 +2,7 @@
 
 HDP 2.6.5 and IBM BigSQL 5.3<br/>
 3 management nodes and 5 data nodes<br/>
-RedHat 5.6<br/>
+RedHat 7.6<br/>
 16 GB memory<br/>
 8 cores
 
