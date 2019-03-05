@@ -161,7 +161,7 @@ Stream 1 | Stream 2 | Stream 3 | IBM BigSQL | Hive | SparkSQL
  query78.tpl | query77.tpl | query87.tpl| 456 71 53 | FAIL FAIL FAIL | 903 FAIL 143 
  query86.tpl | query40.tpl | query90.tpl| 47 69 8 | FAIL 379 147 | 51 130 FAIL
  query1.tpl | query96.tpl | query83.tpl |31 31 6 | FAIL FAIL FAIL| 66 49 51
- query91.tpl | query13.tpl | query91.tpl| 3 181 3 | FAIL 14401 FAIL | 48 89 46
+ query91.tpl | query13.tpl | query91.tpl| 3 181 3 | FAIL TIME FAIL | 48 89 46
  query21.tpl | query36.tpl | query28.tpl| 12 91 259 | 374 FAIL 1239 | 55 80 FAIL
  query43.tpl | query95.tpl | query68.tpl| 43 132 97 | 682 FAIL 176 | 64 338 79
  query27.tpl | query63.tpl | query8.tpl | 83 215 113 | FAIL 417 FAIL | 75 62 63
