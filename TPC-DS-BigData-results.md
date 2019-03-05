@@ -181,21 +181,21 @@ query no 1 | query no 2 | query no 3 | IBM BigSQL | Hive | SparkSQL
  query59.tpl | query52.tpl | query93.tpl| 62 48 83 | 2340 262 461 | 101 50 340
  query37.tpl | query81.tpl | query54.tpl| 19 11 126 | 1495 FAIL FAIL | 69 64 157
  query98.tpl | query5.tpl | query39.tpl| 43 72 38 | 172 FAIL 2186 | 183159 161
- query85.tpl | query26.tpl | query10.tpl| 30 14 17 | FAIL 248 FAIL | FAI 56L 76
+ query85.tpl | query26.tpl | query10.tpl| 30 14 17 | FAIL 248 FAIL | FAIL 56 76
  query70.tpl | query57.tpl | query15.tpl| 57 27 11 | FAIL 636 592 | 87 112 107
  query67.tpl | query82.tpl | query55.tpl| 252 22 36 | FAIL 1225 115 | 610 89 53
- query28.tpl | query69.tpl | query14.tpl| 224 1 FAIL| 375 FAIL FAIL | FAI 59L FAIL
+ query28.tpl | query69.tpl | query14.tpl| 224 1 FAIL| 375 FAIL FAIL | FAIL 59 FAIL
  query81.tpl | query54.tpl | query38.tpl| 18 189 FAIL| FAIL FAIL FAIL | 79 161 137
- query97.tpl | query61.tpl | query42.tpl| 93 4 FAI | 218L 214 FAIL | 160 FAIL 48
+ query97.tpl | query61.tpl | query42.tpl| 93 4 FAIL | 218 214 FAIL | 160 FAIL 48
  query66.tpl | query88.tpl | query53.tpl| 22 FAIL 61 | 480L 387 112 | 76 FAIL 56
- query90.tpl | query18.tpl | query45.tpl| 8 40 28 | 141 FAIL FAIL | FAI 97L 76
+ query90.tpl | query18.tpl | query45.tpl| 8 40 28 | 141 FAIL FAIL | FAIL 97 76
  query17.tpl | query94.tpl | query99.tpl| 44 21 18 | 1366 FAIL FAIL | 427 110 55
  query47.tpl | query35.tpl | query67.tpl| 102 50 397 | 1572 FAIL FAIL | 169 FAIL 594 
  query95.tpl | query68.tpl | query23.tpl| 76 221 724 | FAIL 377 FAIL | 316 76 FAIL
  query92.tpl | query24.tpl | query62.tpl| 30 96 46 | FAIL FAIL FAIL | 51 735 50
  query3.tpl | query75.tpl | query30.tpl|38 201 34 | 101 732 FAIL| 57 239 58
  query51.tpl | query11.tpl | query86.tpl| 77 180 46 | FAIL 2337 FAIL | 230 357 48
- query35.tpl | query67.tpl | query82.tpl| 37 410 25 | FAIL FAIL 1126 | FAI 585L 110 
+ query35.tpl | query67.tpl | query82.tpl| 37 410 25 | FAIL FAIL 1126 | FAIL 585 110 
  query49.tpl | query9.tpl | query25.tpl| 152 151 62 | 463 FAIL 1670 | 171 141 407
  query9.tpl | query25.tpl | query16.tpl|134 64 14 | FAIL 1848 FAIL| 137 415 186
  query31.tpl | query37.tpl | query81.tpl| 29 11 20 | 834 681 FAIL | 133 81 67
@@ -214,7 +214,7 @@ query no 1 | query no 2 | query no 3 | IBM BigSQL | Hive | SparkSQL
  query8.tpl | query19.tpl | query58.tpl|64 209 27 | FAIL 339 FAIL| 68 75 81
  query12.tpl | query1.tpl | query96.tpl| 26 29 9 | 73 FAIL FAIL | 78 62 43
  query20.tpl | query64.tpl | query12.tpl| 7 292 5 | 348 FAIL 126 | 123 727 82
- query88.tpl | query53.tpl | query29.tpl| 76 54 25 | 647 318 1328 | FAI 54L 400
+ query88.tpl | query53.tpl | query29.tpl| 76 54 25 | 647 318 1328 | FAIL 54 400
  query82.tpl | query55.tpl | query22.tpl| FAIL 49 10 | 1973 243 FAIL | 96 65 183
  query23.tpl | query46.tpl | query51.tpl| FAIL 90 46 | FAIL 168 FAIL | FAIL 72 243
  query14.tpl | query21.tpl | query36.tpl| 511 11 39 | FAIL 415 FAIL | 135 561 76
@@ -245,7 +245,7 @@ query no 1 | query no 2 | query no 3 | IBM BigSQL | Hive | SparkSQL
  query99.tpl | query76.tpl | query74.tpl| 8 87 133 | FAIL 119 1786 | 53 66 298
  query68.tpl | query23.tpl | query46.tpl| 44 481 89 | 175 FAIL 572 | 71 FAIL 74
  query83.tpl | query56.tpl | query89.tpl| 3 28 56 | FAIL FAIL 590 | 46 73 65
- query61.tpl | query42.tpl | query47.tpl| 94 14 70 | 256 FAIL 6151 | FAI 48L 142
+ query61.tpl | query42.tpl | query47.tpl| 94 14 70 | 256 FAIL 6151 | FAIL 48 142
  query5.tpl | query39.tpl | query66.tpl|59 22 28 | FAIL 909 1340| 158 144 79
  query76.tpl | query74.tpl | query48.tpl| 36 44 91 | 176 1204 TIME | 62 285 72
 
