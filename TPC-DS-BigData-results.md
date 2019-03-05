@@ -226,7 +226,7 @@ query no 1 | query no 2 | query no 3 | IBM BigSQL | Hive | SparkSQL
  query30.tpl | query59.tpl | query52.tpl| 10 49 84 | FAIL 2607 276 | 62 98 51
  query74.tpl | query48.tpl | query49.tpl| 150 84 151 | 1918 TIME 1770 | 325 72 158
  query87.tpl | query72.tpl | query71.tpl| 66 761 57 | FAIL FAIL 513 | 135 FAIL 73
- query77.tpl | query87.tpl | query72.tpl| 76 84 191 | FAIL FAIL FAIL | FAI 130L FAIL 
+ query77.tpl | query87.tpl | query72.tpl| 76 84 191 | FAIL FAIL FAIL | FAIL 130 FAIL 
  query73.tpl | query34.tpl | query70.tpl| 36 54 70 | 170 320 FAIL | 60 66 80
  query84.tpl | query2.tpl | query7.tpl | 6 43 92 | FAIL 3917 445 | 48 79 69
  query54.tpl | query38.tpl | query97.tpl| 192 67 99 | FAIL FAIL 809 | 159 125 155
