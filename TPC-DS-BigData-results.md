@@ -147,7 +147,7 @@ When test is completed, fall back to default configuration.
 SparkSQL was executed using *spark-sql* command line, not Spark Thrift server. In case of many concurrent requets, *spark-sql* is more flexible. Three *yarn* queues were created sharing 1/3 of yarn capacity each to serve three streams in parallel. 
 <br>
 
-query no 1 | query no 2 | query no 3 | IBM BigSQL | Hive | SparkSQL
+Stream 1 | Stream 2 | Stream 3 | IBM BigSQL | Hive | SparkSQL
  | -- | -- | -- | -- | -- | -- |
  query96.tpl | query83.tpl | query56.tpl| 38 10 74 | FAIL FAIL FAIL | 45 52 81
  query7.tpl | query32.tpl | query98.tpl |111 41 51 | 121 FAIL 171 | 75 52 187
