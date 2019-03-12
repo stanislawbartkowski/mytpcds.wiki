@@ -46,7 +46,8 @@ Example:
 * export QUEUE3=queue3
 * export STREAMNO=3
 * The Hive is executed in 'queue3' Yarn queue, value of QUEUE3 variable
-
+<br>
+In order to run the queries in 'default' queue, comment out all *QUERY<number>* lines
 
 
 ### Query generator for QUALIFY
@@ -61,10 +62,10 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 ```
 
 Generate query
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -QUALIFY Y -sc 100
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -sc 100
 
 Throughput test
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -STREAMS 3 -sc 100
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -sc 100
 
 ### QUALIFY Test
 
