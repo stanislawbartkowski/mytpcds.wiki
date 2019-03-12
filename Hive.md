@@ -47,7 +47,7 @@ Example:
 * export STREAMNO=3
 * The Hive is executed in 'queue3' Yarn queue, value of QUEUE3 variable
 <br>
-In order to run the queries in 'default' queue, comment out all **QUEUE** lines
+In order to run the queries in 'default' queue, comment out all QUEUE lines
 
 
 ### Query generator for QUALIFY
