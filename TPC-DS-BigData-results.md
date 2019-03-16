@@ -11,7 +11,7 @@ RedHat 7.6<br/>
 Parquet files, not partitioned.<br/>
 Time out: 59m 
 
-Data set : 200 GB 
+Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 200
 
 One remark: Some BigSQL queries failed. The reason is not unsupported syntax but tiny environment. Before the test, I increased the parameter related to heap size:
