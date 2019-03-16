@@ -97,12 +97,12 @@ DBUSER | Database username | sb
 SPARKSQLPARAM | Command line parameters for spark-sql | --master yarn --num-executors 2 -S
 DBTYPE | sparksql | 
 
-### QUALIFY Test
+### Power Test
 
 For *sparksql* generate queries:
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -sc 100<br>
 
-For *thrift server*, the same queries like hive.
+For *sparksql*, the same queries like hive.
 
 ### Throughput test
 
