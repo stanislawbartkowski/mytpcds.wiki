@@ -94,6 +94,9 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 Generate queries
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/mysqlqueries -DIALECT mysql -QUALIFY Y
 
+### Queries for POWER
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/mysqlqueries -DIALECT mysql -sc 100
+
 ### QUALIFY
 
 Number of failed queries: 13. Test coverage : 87% (86/99)
