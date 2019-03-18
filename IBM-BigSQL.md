@@ -79,7 +79,7 @@ DBPASSWORD | Database user password | secret123? (Empty for local connection)
 SCHEMA | Schema corresponding to Hive database | perfdb
 DBTYPE | db2 |
 
-### DB2 tunning
+### BigSQL/DB2 tunning
 
 Depend on the size of the cluster. In the test environment: 5 data nodes, 16 GB RAM, it was necessary to increase APPLHEAOSZ parameter because of the error:
 ```
@@ -89,7 +89,7 @@ Depend on the size of the cluster. In the test environment: 5 data nodes, 16 GB 
 
 ** CLI error in fetching next query result row:
 ```
-> db2 UPDATE DATABASE CONFIGURATION FOR bigsql USING APPLHEAPSZ 512000
+> db2 UPDATE DATABASE CONFIGURATION FOR bigsql USING APPLHEAPSZ 2048000
 
 ### Query generator for QUALIFY
 
