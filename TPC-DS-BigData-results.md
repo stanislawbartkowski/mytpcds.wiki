@@ -29,7 +29,7 @@ After the test, the configuration should be restored to default, otherwise, BigS
 Parquet files, not partitioned.<br/>
 Time out: 59m 
 
-| Query result | Hive | SparkSQL | BigSQL
+| Query | Hive | SparkSQL | BigSQL
  | -- | -- | -- | -- |
  | query96.tpl | FAILED  |  41  | 17
  | query7.tpl |  76     |  49   | 83
@@ -247,3 +247,106 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
 ****
 ORC files, not partitioned.<br/>
 Time out: 59m 
+
+| Query | Hive | SparkSQL | BigSQL
+ | -- | -- | -- | -- |
+ | query96.tpl| FAILED| 71 | 18
+ | query7.tpl| 66| 315| 65
+ | query75.tpl| 303 | 559| 85
+ | query44.tpl| FAILED| 350| 44
+ | query39.tpl| 149 | 304| 16
+ | query80.tpl| FAILED| 894| 124
+ | query32.tpl| FAILED| 161| 14
+ | query19.tpl| 60| 159| 25
+ | query25.tpl| 242 | 523| 33
+ | query78.tpl| FAILED| 1008 | 191
+ | query86.tpl| FAILED| 69 | 9
+ | query1.tpl| FAILED| 69 | 5
+ | query91.tpl| FAILED| 42 | 1
+ | query21.tpl| 54| 105| 4
+ | query43.tpl| 92| 173| 20
+ | query27.tpl| FAILED| 275| 53
+ | query94.tpl| FAILED| 149| 14
+ | query45.tpl| FAILED| 66 | 8
+ | query58.tpl| FAILED| 228| 27
+ | query64.tpl| FAILED| 847| 174
+ | query36.tpl| FAILED| 248| 43
+ | query33.tpl| FAILED| 240| 31
+ | query46.tpl| 75| 236| 42
+ | query62.tpl| FAILED| 55 | 5
+ | query16.tpl| FAILED| 269| 5
+ | query10.tpl| FAILED| 118| 10
+ | query63.tpl| 61| 159| 27
+ | query69.tpl| FAILED| 111| 10
+ | query60.tpl| FAILED| 242| 31
+ | query59.tpl| 366 | 159| 62
+ | query37.tpl| 491 | 113| 5
+ | query98.tpl| 85| 144| 22
+ | query85.tpl| FAILED| 158| 13
+ | query70.tpl| FAILED| 321| 46
+ | query67.tpl| FAILED| 979| 135
+ | query28.tpl| 123 | FAILED | 270
+ | query81.tpl| FAILED| 73 | 6
+ | query97.tpl| 106 | 178| 45
+ | query66.tpl| 70| 187| 17
+ | query90.tpl| 48| FAILED | 5
+ | query17.tpl| 181 | 425| 33
+ | query47.tpl| 159 | 203| 48
+ | query95.tpl| FAILED| 318| 47
+ | query92.tpl| FAILED| 94 | 11
+ | query3.tpl| 62| 137| 20
+ | query51.tpl| FAILED| 297| 52
+ | query35.tpl| FAILED| 120| 15
+ | query49.tpl| 161 | 588| 59
+ | query9.tpl| FAILED| 1275 | 181
+ | query31.tpl| 108 | 548| 31
+ | query11.tpl| 235 | 472| 126
+ | query93.tpl| 170 | 357| 32
+ | query29.tpl| 182 | 395| 20
+ | query38.tpl| FAILED| 148| 39
+ | query22.tpl| FAILED| 166| 14
+ | query89.tpl| 59| 153| 29
+ | query15.tpl| 78| 136| 3
+ | query6.tpl| FAILED| 157| 14 
+ | query52.tpl| 56| 141| 21
+ | query50.tpl| 133 | 217| 60
+ | query42.tpl| FAILED| 173| 21
+ | query41.tpl| FAILED| 32 | 0
+ | query8.tpl| FAILED| 152| 22
+ | query12.tpl| 58| 59 | 6
+ | query20.tpl| 60| 119| 2
+ | query88.tpl| 70| FAILED | FAILED
+ | query82.tpl| 545 | 146| 23
+ | query23.tpl| FAILED| 2472 | 362
+ | query14.tpl| FAILED| FAILED | FAILED
+ | query57.tpl| 106 | 130| 32
+ | query65.tpl| FAILED| 419| 53
+ | query71.tpl| 76| 299| 31
+ | query34.tpl| 64| 94 | 12
+ | query48.tpl| TIMEOUT | 254| 47
+ | query30.tpl| FAILED| 65 | 4
+ | query74.tpl| 196 | 385| 86
+ | query87.tpl| FAILED| 162| 40
+ | query77.tpl| FAILED| FAILED | 53
+ | query73.tpl| 54| 121| 10
+ | query84.tpl| FAILED| 46 | 2
+ | query54.tpl| FAILED| 246| 50
+ | query55.tpl| 56| 151| 21
+ | query56.tpl| FAILED| 250| 29
+ | query2.tpl| 265 | 189| 26
+ | query26.tpl| 57| 162| 12
+ | query40.tpl| 126 | 172| 17
+ | query72.tpl| FAILED| FAILED | 74
+ | query53.tpl| 63| 166| 25
+ | query79.tpl| FAILED| 255| 42
+ | query18.tpl| FAILED| 208| 20
+ | query13.tpl| TIMEOUT | 424| 76
+ | query24.tpl| FAILED| 1035 | 57
+ | query4.tpl| 542 | 1627 | 240
+ | query99.tpl| FAILED| 67 | 7
+ | query68.tpl| 76| 340| 56
+ | query83.tpl| FAILED| 50 | 3
+ | query61.tpl| 82| FAILED | 51
+ | query5.tpl| FAILED| 482| 65
+ | query76.tpl| 69| 279| 40 
+
