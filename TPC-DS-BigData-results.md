@@ -142,105 +142,104 @@ Data set : 100 GB
 SparkSQL was executed using *spark-sql* command line, not Spark Thrift server. In the case of many concurrent requests, *spark-sql* is more flexible. Four *yarn* queues were created sharing 1/4 of yarn capacity each to serve four streams in parallel. 
 <br>
 
-Stream 1 | Stream 2 | Stream 3 | IBM BigSQL | Hive | SparkSQL
- | -- | -- | -- | -- | -- | -- |
- query96.tpl | query83.tpl | query56.tpl| 38 10 74 | FAIL FAIL FAIL | 45 52 81
- query7.tpl | query32.tpl | query98.tpl |111 41 51 | 121 FAIL 171 | 75 52 187
- query75.tpl | query30.tpl | query59.tpl| 180 11 47 | 871 FAIL 1180 | 241 59 108
- query44.tpl | query92.tpl | query24.tpl| 95 30 143 | FAIL FAIL FAIL | 70 46 720
- query39.tpl | query66.tpl | query88.tpl| 75 27 83 | 1139 362 455 | 130 81 FAIL
- query80.tpl | query84.tpl | query2.tpl | 157 6 39 | FAIL FAIL 1143 | 645 53 87
- query32.tpl | query98.tpl | query5.tpl | 27 53 102 | FAIL 637 FAIL | 55 186 178
- query19.tpl | query58.tpl | query6.tpl | 76 49 69 | 312 FAIL FAIL | 66 88 169
- query25.tpl | query16.tpl | query27.tpl| 98 8 121 | 1789 FAIL FAIL | 422 190 77
- query78.tpl | query77.tpl | query87.tpl| 456 71 53 | FAIL FAIL FAIL | 903 FAIL 143 
- query86.tpl | query40.tpl | query90.tpl| 47 69 8 | FAIL 379 147 | 51 130 FAIL
- query1.tpl | query96.tpl | query83.tpl |31 31 6 | FAIL FAIL FAIL| 66 49 51
- query91.tpl | query13.tpl | query91.tpl| 3 181 3 | FAIL TIME FAIL | 48 89 46
- query21.tpl | query36.tpl | query28.tpl| 12 91 259 | 374 FAIL 1239 | 55 80 FAIL
- query43.tpl | query95.tpl | query68.tpl| 43 132 97 | 682 FAIL 176 | 64 338 79
- query27.tpl | query63.tpl | query8.tpl | 83 215 113 | FAIL 417 FAIL | 75 62 63
- query94.tpl | query99.tpl | query76.tpl| 27 21 115 | FAIL FAIL 141 | 111 57 71
- query45.tpl | query3.tpl | query75.tpl | 22 60 168 | FAIL 371 680 | 77 53 247
- query58.tpl | query6.tpl | query80.tpl | 83 43 189 | FAIL FAIL FAIL | 87 202 707
- query64.tpl | query12.tpl | query1.tpl | 280 15 16 | FAIL 259 FAIL | 688 80 61
- query36.tpl | query28.tpl | query69.tpl| 52 218 2 | FAIL 415 FAIL | 82 FAIL 67
- query33.tpl | query85.tpl | query26.tpl| 103 24 22 | FAIL FAIL 81 | 83 170 58
- query46.tpl | query51.tpl | query11.tpl| 150 117 228 | 158 FAIL 2044 | 80 235 355
- query62.tpl | query41.tpl | query17.tpl| 16 2 150 | FAIL FAIL 1944 | 44 40 407
- query16.tpl | query27.tpl | query63.tpl| 20 126 94 | FAIL FAIL 357 | 178 79 60
- query10.tpl | query78.tpl | query77.tpl| 35 324 101 | FAIL FAIL FAIL | 74 952 FAIL
- query63.tpl | query8.tpl | query19.tpl | 71 42 50 | 309 FAIL 189 | 61 64 60
- query69.tpl | query14.tpl | query21.tpl| 16 371 13 | FAIL FAIL 562 | 93 1333 49
- query60.tpl | query50.tpl | query31.tpl| 61 57 44 | FAIL 534 242 | 75 180 114
- query59.tpl | query52.tpl | query93.tpl| 62 48 83 | 2340 262 461 | 101 50 340
- query37.tpl | query81.tpl | query54.tpl| 19 11 126 | 1495 FAIL FAIL | 69 64 157
- query98.tpl | query5.tpl | query39.tpl| 43 72 38 | 172 FAIL 2186 | 183159 161
- query85.tpl | query26.tpl | query10.tpl| 30 14 17 | FAIL 248 FAIL | FAIL 56 76
- query70.tpl | query57.tpl | query15.tpl| 57 27 11 | FAIL 636 592 | 87 112 107
- query67.tpl | query82.tpl | query55.tpl| 252 22 36 | FAIL 1225 115 | 610 89 53
- query28.tpl | query69.tpl | query14.tpl| 224 1 FAIL| 375 FAIL FAIL | FAIL 59 FAIL
- query81.tpl | query54.tpl | query38.tpl| 18 189 FAIL| FAIL FAIL FAIL | 79 161 137
- query97.tpl | query61.tpl | query42.tpl| 93 4 FAIL | 218 214 FAIL | 160 FAIL 48
- query66.tpl | query88.tpl | query53.tpl| 22 FAIL 61 | 480L 387 112 | 76 FAIL 56
- query90.tpl | query18.tpl | query45.tpl| 8 40 28 | 141 FAIL FAIL | FAIL 97 76
- query17.tpl | query94.tpl | query99.tpl| 44 21 18 | 1366 FAIL FAIL | 427 110 55
- query47.tpl | query35.tpl | query67.tpl| 102 50 397 | 1572 FAIL FAIL | 169 FAIL 594 
- query95.tpl | query68.tpl | query23.tpl| 76 221 724 | FAIL 377 FAIL | 316 76 FAIL
- query92.tpl | query24.tpl | query62.tpl| 30 96 46 | FAIL FAIL FAIL | 51 735 50
- query3.tpl | query75.tpl | query30.tpl|38 201 34 | 101 732 FAIL| 57 239 58
- query51.tpl | query11.tpl | query86.tpl| 77 180 46 | FAIL 2337 FAIL | 230 357 48
- query35.tpl | query67.tpl | query82.tpl| 37 410 25 | FAIL FAIL 1126 | FAIL 585 110 
- query49.tpl | query9.tpl | query25.tpl| 152 151 62 | 463 FAIL 1670 | 171 141 407
- query9.tpl | query25.tpl | query16.tpl|134 64 14 | FAIL 1848 FAIL| 137 415 186
- query31.tpl | query37.tpl | query81.tpl| 29 11 20 | 834 681 FAIL | 133 81 67
- query11.tpl | query86.tpl | query40.tpl| 264 11 75 | 2255 FAIL 327 | 381 57 151
- query93.tpl | query4.tpl | query44.tpl| 47 363 87 | 391 5093 FAIL | 3611052 76
- query29.tpl | query60.tpl | query50.tpl| 130 64 39 | 1515 FAIL 693 | 402 81 182
- query38.tpl | query97.tpl | query61.tpl| 64 123 80 | FAIL 325 220 | 162 164 FAIL
- query22.tpl | query33.tpl | query85.tpl| 34 100 23 | FAIL FAIL FAIL | 131 73 186
- query89.tpl | query79.tpl | query73.tpl| 60 FAIL 21 | 473 FAIL 96 | 63 81 57
- query15.tpl | query43.tpl | query95.tpl| 9 FAIL 14 | 2252 180 FAIL | 130 57 334
- query6.tp l | query80.tpl | query84.tpl| 35 FAIL 4 | FAIL FAIL FAIL| 225 729 53
- query52.tpl | query93.tpl | query4.tpl | 54 112 269 | 149 302 5264 | 52 358 985
- query50.tpl | query31.tpl | query37.tpl| 55 47 FAIL| 709 1021 1068 | 170 118 70
- query42.tpl | query47.tpl | query35.tpl| 32 68 FAIL| FAIL 5358 FAIL | 54 152 FAIL
- query41.tpl | query17.tpl | query94.tpl| 2 122 34 | FAIL 2750 FAIL | 37 419 113
- query8.tpl | query19.tpl | query58.tpl|64 209 27 | FAIL 339 FAIL| 68 75 81
- query12.tpl | query1.tpl | query96.tpl| 26 29 9 | 73 FAIL FAIL | 78 62 43
- query20.tpl | query64.tpl | query12.tpl| 7 292 5 | 348 FAIL 126 | 123 727 82
- query88.tpl | query53.tpl | query29.tpl| 76 54 25 | 647 318 1328 | FAIL 54 400
- query82.tpl | query55.tpl | query22.tpl| FAIL 49 10 | 1973 243 FAIL | 96 65 183
- query23.tpl | query46.tpl | query51.tpl| FAIL 90 46 | FAIL 168 FAIL | FAIL 72 243
- query14.tpl | query21.tpl | query36.tpl| 511 11 39 | FAIL 415 FAIL | 135 561 76
- query57.tpl | query15.tpl | query43.tpl| 25 12 69 | 670 565 209 | 113 106 56
- query65.tpl | query20.tpl | query64.tpl| 134 2 245 | FAIL 211 FAIL | 177 112 697
- query71.tpl | query65.tpl | query20.tpl| 55 124 8 | 131 FAIL 132 | 79 185 105
- query34.tpl | query70.tpl | query57.tpl| 36 57 39 | 184 FAIL 756 | 62 81 107
- query48.tpl | query49.tpl | query9.tpl | 76 121 189 | TIME 461 FAIL | 77 166 133
- query30.tpl | query59.tpl | query52.tpl| 10 49 84 | FAIL 2607 276 | 62 98 51
- query74.tpl | query48.tpl | query49.tpl| 150 84 151 | 1918 TIME 1770 | 325 72 158
- query87.tpl | query72.tpl | query71.tpl| 66 761 57 | FAIL FAIL 513 | 135 FAIL 73
- query77.tpl | query87.tpl | query72.tpl| 76 84 191 | FAIL FAIL FAIL | FAIL 130 FAIL 
- query73.tpl | query34.tpl | query70.tpl| 36 54 70 | 170 320 FAIL | 60 66 80
- query84.tpl | query2.tpl | query7.tpl | 6 43 92 | FAIL 3917 445 | 48 79 69
- query54.tpl | query38.tpl | query97.tpl| 192 67 99 | FAIL FAIL 809 | 159 125 155
- query55.tpl | query22.tpl | query33.tpl| 53 22 80 | 111 FAIL FAIL | 50 121 71
- query56.tpl | query89.tpl | query79.tpl| 62 47 75 | FAIL 191 FAIL | 74 58 73
- query2.tpl | query7.tpl | query32.tpl|35 115 23 | 921 177 FAIL| 73 68 49
- query26.tpl | query10.tpl | query78.tpl| 11 22 289 | 123 FAIL FAIL | 53 65 971
- query40.tpl | query90.tpl | query18.tpl| 43 11 23 | 458 139 FAIL | 131 FAIL 96
- query72.tpl | query71.tpl | query65.tpl| 749 63 171 | FAIL 129 FAIL | FAIL 82 192
- query53.tpl | query29.tpl | query60.tpl| 53 46 82 | 370 1328 FAIL | 64 422 71
- query79.tpl | query73.tpl | query34.tpl| 89 17 56 | FAIL 89 133 | 71 58 65
- query18.tpl | query45.tpl | query3.tpl | 27 15 69 | FAIL FAIL 169 | 98 74 56
- query13.tpl | query91.tpl | query13.tpl| 121 3 174 | TIME FAIL TIME | 86 49 82
- query24.tpl | query62.tpl | query41.tpl| 81 8 3 | FAIL FAIL FAIL | 730 47 41
- query4.tpl | query44.tpl | query92.tpl|263 41 26 | 6962 FAIL FAIL| 954 73 50
- query99.tpl | query76.tpl | query74.tpl| 8 87 133 | FAIL 119 1786 | 53 66 298
- query68.tpl | query23.tpl | query46.tpl| 44 481 89 | 175 FAIL 572 | 71 FAIL 74
- query83.tpl | query56.tpl | query89.tpl| 3 28 56 | FAIL FAIL 590 | 46 73 65
- query61.tpl | query42.tpl | query47.tpl| 94 14 70 | 256 FAIL 6151 | FAIL 48 142
- query5.tpl | query39.tpl | query66.tpl|59 22 28 | FAIL 909 1340| 158 144 79
- query76.tpl | query74.tpl | query48.tpl| 36 44 91 | 176 1204 TIME | 62 285 72
-
+Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
+ | -- | -- | -- | -- | -- | -- | -- |
+ query96.tpl | query83.tpl | query56.tpl | query89.tpl | FL FL FL 119 | 65 63 92 78 | 10 11 141 159
+ query7.tpl | query32.tpl | query98.tpl | query5.tpl | 116 FL 161 FL | 86 71 232 215 | 251 66 179 210
+ query75.tpl | query30.tpl | query59.tpl | query52.tpl | 638 FL 1108 80 | 253 71 131 61 | 340 24 235 128
+ query44.tpl | query92.tpl | query24.tpl | query62.tpl | FL FL FL FL | 73 47 913 52 | 149 59 419 12
+ query39.tpl | query66.tpl | query88.tpl | query53.tpl | 1131 302 381 138 | 176 89 FL 60 | 80 88 211 61
+ query80.tpl | query84.tpl | query2.tpl | query7.tpl | FL FL 818 197 | 760 65 97 72 | 474 17 91 295
+ query32.tpl | query98.tpl | query5.tpl | query39.tpl | FL 162 FL 1031 | 60 200 166 152 | 165 159 206 158
+ query19.tpl | query58.tpl | query6.tpl | query80.tpl | 111 FL FL FL | 65 85 174 675 | 156 119 111 495
+ query25.tpl | query16.tpl | query27.tpl | query63.tpl | 1486 FL FL 103 | 457 184 93 63 | 197 23 273 117
+ query78.tpl | query77.tpl | query87.tpl | query72.tpl | FL FL FL FL | 931 FL 149 FL | 1124 171 149 341
+ query86.tpl | query40.tpl | query90.tpl | query18.tpl | FL 208 68 FL | 52 143 FL 105 | 65 103 22 49
+ query1.tpl | query96.tpl | query83.tpl | query56.tpl | FL FL FL FL | 73 54 48 74 | 24 68 21 348
+ query91.tpl | query13.tpl | query91.tpl | query13.tpl | FL TM FL TM | 45 109 52 110 | 7 572 9 655
+ query21.tpl | query36.tpl | query28.tpl | query69.tpl | 258 FL 483 FL | 68 103 FL 58 | 15 151 453 49
+ query43.tpl | query95.tpl | query68.tpl | query23.tpl | 250 FL 184 FL | 70 305 70 2575 | 111 211 512 1459
+ query27.tpl | query63.tpl | query8.tpl | query19.tpl | FL 147 FL 100 | 84 60 58 63 | 367 180 128 104
+ query94.tpl | query99.tpl | query76.tpl | query74.tpl | FL FL 109 1099 | 127 53 85 309 | 52 24 208 511
+ query45.tpl | query3.tpl | query75.tpl | query30.tpl | FL 132 620 FL | 81 61 229 59 | 45 236 285 27
+ query58.tpl | query6.tpl | query80.tpl | query84.tpl | FL FL FL FL | 79 159 718 59 | 136 229 488 11
+ query64.tpl | query12.tpl | query1.tpl | query96.tpl | FL 118 FL FL | 811 88 63 50 | 976 42 55 34
+ query36.tpl | query28.tpl | query69.tpl | query14.tpl | FL 349 FL FL | 93 FL 61 1432 | 135 467 43 1202
+ query33.tpl | query85.tpl | query26.tpl | query10.tpl | FL FL 80 FL | 76 140 62 87 | 313 52 40 52
+ query46.tpl | query51.tpl | query11.tpl | query86.tpl | 145 FL 1674 FL | 75 299 432 53 | 517 421 518 19
+ query62.tpl | query41.tpl | query17.tpl | query94.tpl | FL FL 1348 FL | 52 35 441 124 | 37 3 290 48
+ query16.tpl | query27.tpl | query63.tpl | query8.tpl | FL FL 153 FL | 179 75 63 58 | 34 229 265 62
+ query10.tpl | query78.tpl | query77.tpl | query87.tpl | FL FL FL FL | 68 959 FL 156 | 118 1073 424 142
+ query63.tpl | query8.tpl | query19.tpl | query58.tpl | 143 FL 91 FL | 71 67 68 76 | 214 91 318 95
+ query69.tpl | query14.tpl | query21.tpl | query36.tpl | FL FL 375 FL | 79 FL 66 91 | 24 1225 90 290
+ query60.tpl | query50.tpl | query31.tpl | query37.tpl | FL 461 221 619 | 89 181 112 71 | 143 128 111 59
+ query59.tpl | query52.tpl | query93.tpl | query4.tpl | 1749 116 430 4573 | 111 61 374 1000 | 263 139 103 1067
+ query37.tpl | query81.tpl | query54.tpl | query38.tpl | 962 FL FL FL | 75 85 200 138 | 19 19 247 274
+ query98.tpl | query5.tpl | query39.tpl | query66.tpl | 158 FL 1134 275 | 218 178 141 93 | 104 159 128 99
+ query85.tpl | query26.tpl | query10.tpl | query78.tpl | FL 115 FL FL | 128 58 70 1065 | 62 49 46 851
+ query70.tpl | query57.tpl | query15.tpl | query43.tpl | FL 596 225 157 | 107 111 140 67 | 129 40 25 89
+ query67.tpl | query82.tpl | query55.tpl | query22.tpl | FL 767 106 FL | 632 112 51 130 | 1356 43 101 72
+ query28.tpl | query69.tpl | query14.tpl | query21.tpl | 335 FL FL 331 | FL 55 1450 54 | 451 27 117 22
+ query81.tpl | query54.tpl | query38.tpl | query97.tpl | FL FL FL 165 | 74 243 157 183 | 37 232 200 269
+ query97.tpl | query61.tpl | query42.tpl | query47.tpl | 181 167 FL 2714 | 156 FL 61 153 | 310 442 321 302
+ query66.tpl | query88.tpl | query53.tpl | query29.tpl | 340 503 133 1968 | 84 FL 60 454 | 43 139 151 857
+ query90.tpl | query18.tpl | query45.tpl | query3.tpl | 69 FL FL 161 | FL 99 86 56 | 11 140 58 87
+ query17.tpl | query94.tpl | query99.tpl | query76.tpl | 1235 FL FL 189 | 454 112 60 67 | 89 105 19 145
+ query47.tpl | query35.tpl | query67.tpl | query82.tpl | 1062 FL FL 798 | 168 129 648 94 | 122 70 725 77
+ query95.tpl | query68.tpl | query23.tpl | query46.tpl | FL 119 FL 314 | 336 71 2432 92 | 177 171 159 136
+ query92.tpl | query24.tpl | query62.tpl | query41.tpl | FL FL FL FL | 52 938 48 36 | 24 153 40 3
+ query3.tpl | query75.tpl | query30.tpl | query59.tpl | 122 720 FL 1308 | 52 288 70 107 | 50 558 23 226
+ query51.tpl | query11.tpl | query86.tpl | query40.tpl | FL 1710 FL 320 | 257 428 61 140 | 264 606 40 86
+ query35.tpl | query67.tpl | query82.tpl | query55.tpl | FL FL 942 109 | 95 639 107 57 | 60 670 34 77
+ query49.tpl | query9.tpl | query25.tpl | query16.tpl | 558 FL 1302 FL | 176 166 414 202 | 263 527 172 25
+ query9.tpl | query25.tpl | query16.tpl | query27.tpl | FL 1528 FL FL | 151 457 217 70 | 501 283 40 184
+ query31.tpl | query37.tpl | query81.tpl | query54.tpl | 381 592 FL FL | 129 84 72 187 | 133 32 29 290
+ query11.tpl | query86.tpl | query40.tpl | query90.tpl | 2012 FL 358 73 | 434 53 141 FL | 622 45 98 22
+ query93.tpl | query4.tpl | query44.tpl | query92.tpl | 413 4482 FL FL | 395 1087 83 47 | 152 782 135 79
+ query29.tpl | query60.tpl | query50.tpl | query31.tpl | 1787 FL 776 318 | 446 78 188 117 | 73 151 133 206
+ query38.tpl | query97.tpl | query61.tpl | query42.tpl | FL 307 246 FL | 152 175 FL 55 | 197 226 3 192
+ query22.tpl | query33.tpl | query85.tpl | query26.tpl | FL FL FL 72 | 120 75 131 57 | 38 135 48 63
+ query89.tpl | query79.tpl | query73.tpl | query34.tpl | 141 FL 130 88 | 71 82 58 69 | 119 278 75 93
+ query15.tpl | query43.tpl | query95.tpl | query68.tpl | 194 138 FL 150 | 128 69 315 81 | 19 125 183 288
+ query6.tp l | query80.tpl | query84.tpl | query2.tpl | FL FL FL 726 | 215 681 51 77 | 83 518 12 57
+ query52.tpl | query93.tpl | query4.tpl | query44.tpl | 95 362 4243 FL | 65 401 1097 86 | 113 1 966 166
+ query50.tpl | query31.tpl | query37.tpl | query81.tpl | 508 530 610 FL | 207 121 71 74 | 100 121 36 49
+ query42.tpl | query47.tpl | query35.tpl | query67.tpl | FL 1035 FL FL | 58 152 111 659 | 172 167 54 861
+ query41.tpl | query17.tpl | query94.tpl | query99.tpl | FL 1717 FL FL | 42 419 115 66 | 4 309 55 18
+ query8.tpl | query19.tpl | query58.tpl | query6.tpl | FL 84 FL FL | 69 86 77 157 | 122 168 121 192
+ query12.tpl | query1.tpl | query96.tpl | query83.tpl | 106 FL FL FL | 90 61 51 52 | 47 39 93 27
+ query20.tpl | query64.tpl | query12.tpl | query1.tpl | 150 FL 77 FL | 107 666 94 63 | 22 701 54 61
+ query88.tpl | query53.tpl | query29.tpl | query60.tpl | 397 100 1179 FL | FL 72 439 85 | 218 262 194 247
+ query82.tpl | query55.tpl | query22.tpl | query33.tpl | 1143 107 FL FL | 98 59 128 74 | 82 116 27 112
+ query23.tpl | query46.tpl | query51.tpl | query11.tpl | FL 215 FL 1675 | 1804 78 250 351 | 1289 233 271 557
+ query14.tpl | query21.tpl | query36.tpl | query28.tpl | FL 285 FL 570 | 1341 52 78 FL | 924 45 289 487
+ query57.tpl | query15.tpl | query43.tpl | query95.tpl | 615 154 179 FL | 124 138 55 308 | 54 22 78 244
+ query65.tpl | query20.tpl | query64.tpl | query12.tpl | FL 194 FL 122 | 199 114 708 81 | 246 10 852 23
+ query71.tpl | query65.tpl | query20.tpl | query64.tpl | 168 FL 122 FL | 94 199 126 754 | 129 210 7 770
+ query34.tpl | query70.tpl | query57.tpl | query15.tpl | 118 FL 800 244 | 63 98 123 120 | 210 497 123 18
+ query48.tpl | query49.tpl | query9.tpl | query25.tpl | TM 697 FL 1240 | 76 164 138 401 | 471 411 370 158
+ query30.tpl | query59.tpl | query52.tpl | query93.tpl | FL 927 95 621 | 60 103 67 379 | 35 175 292 111
+ query74.tpl | query48.tpl | query49.tpl | query9.tpl | 1302 TM 451 FL | 312 79 174 155 | 383 258 353 301
+ query87.tpl | query72.tpl | query71.tpl | query65.tpl | FL FL 187 FL | 131 FL 76 204 | 213 279 147 400
+ query77.tpl | query87.tpl | query72.tpl | query71.tpl | FL FL FL 158 | FL 137 FL 77 | 204 127 305 175
+ query73.tpl | query34.tpl | query70.tpl | query57.tpl | 193 134 FL 793 | 63 85 90 96 | 82 56 215 34
+ query84.tpl | query2.tpl | query7.tpl | query32.tpl | FL 1343 173 FL | 58 80 103 65 | 12 61 185 56
+ query54.tpl | query38.tpl | query97.tpl | query61.tpl | FL FL 287 172 | 160 170 191 FL | 213 146 303 3
+ query55.tpl | query22.tpl | query33.tpl | query85.tpl | 172 FL FL FL | 54 122 77 128 | 124 112 241 71
+ query56.tpl | query89.tpl | query79.tpl | query73.tpl | FL 178 FL 123 | 96 87 89 81 | 301 262 176 55
+ query2.tpl | query7.tpl | query32.tpl | query98.tpl | 1291 171 FL 240 | 83 69 56 195 | 72 197 48 128
+ query26.tpl | query10.tpl | query78.tpl | query77.tpl | 122 FL FL FL | 56 79 990 FL | 55 53 941 189
+ query40.tpl | query90.tpl | query18.tpl | query45.tpl | 327 65 FL FL | 167 FL 114 85 | 91 23 89 70
+ query72.tpl | query71.tpl | query65.tpl | query20.tpl | FL 184 FL 141 | FL 85 210 118 | 441 196 287 11
+ query53.tpl | query29.tpl | query60.tpl | query50.tpl | 93 1272 FL 679 | 78 454 88 180 | 148 168 130 172
+ query79.tpl | query73.tpl | query34.tpl | query70.tpl | FL 125 89 FL | 85 79 69 109 | 251 64 115 139
+ query18.tpl | query45.tpl | query3.tpl | query75.tpl | FL FL 92 692 | 100 87 55 270 | 94 46 169 263
+ query13.tpl | query91.tpl | query13.tpl | query91.tpl | TM FL TM FL | 88 53 113 54 | 326 7 336 9
+ query24.tpl | query62.tpl | query41.tpl | query17.tpl | FL FL FL 2099 | 944 55 35 402 | 281 21 2 177
+ query4.tpl | query44.tpl | query92.tpl | query24.tpl | 4851 FL FL FL | 932 82 49 830 | 1055 159 32 394
+ query99.tpl | query76.tpl | query74.tpl | query48.tpl | FL 174 1100 TM | 67 68 339 74 | 18 139 310 136
+ query68.tpl | query23.tpl | query46.tpl | query51.tpl | 113 FL 231 FL | 94 2603 86 233 | 370 1495 192 175
+ query83.tpl | query56.tpl | query89.tpl | query79.tpl | FL FL 159 FL | 58 92 74 73 | 22 63 172 176
+ query61.tpl | query42.tpl | query47.tpl | query35.tpl | 173 FL 1166 FL | FL 56 163 99 | 3 97 332 67
+ query5.tpl | query39.tpl | query66.tpl | query88.tpl | FL 1235 309 334 | 170 172 73 FL | 172 161 48 171
+ query76.tpl | query74.tpl | query48.tpl | query49.tpl | 103 1010 TM 400 | 85 307 73 155 | 109 407 62 335 
