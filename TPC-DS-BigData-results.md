@@ -350,3 +350,110 @@ Time out: 59m
  | query5.tpl| FAILED| 482| 65
  | query76.tpl| 69| 279| 40 
 
+ORC files, not partitioned.<br/>
+Time out: 4h 
+
+Data set : 100 GB 
+* ./dsdgen -dir ../work/data -sc 100
+
+Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
+ | -- | -- | -- | -- | -- | -- | -- |
+ query96.tpl | query83.tpl | query56.tpl | query89.tpl | | 121 74 318 169    
+ query7.tpl | query32.tpl | query98.tpl | query5.tpl || 346 228 187 549      
+ query75.tpl | query30.tpl | query59.tpl | query52.tpl | | 635 86 211 161    
+ query44.tpl | query92.tpl | query24.tpl | query62.tpl | | 446 107 1349 64   
+ query39.tpl | query66.tpl | query88.tpl | query53.tpl | | 371 230 FL 172    
+ query80.tpl | query84.tpl | query2.tpl | query7.tpl | | 1221 63 159 328     
+ query32.tpl | query98.tpl | query5.tpl | query39.tpl | | 180 171 647 391    
+ query19.tpl | query58.tpl | query6.tpl | query80.tpl | | 193 318 204 1258   
+ query25.tpl | query16.tpl | query27.tpl | query63.tpl | | 653 399 368 187   
+ query78.tpl | query77.tpl | query87.tpl | query72.tpl | | 1353 FL 204 FL    
+ query86.tpl | query40.tpl | query90.tpl | query18.tpl | | 90 204 FL 247     
+ query1.tpl | query96.tpl | query83.tpl | query56.tpl | | 109 97 63 319      
+ query91.tpl | query13.tpl | query91.tpl | query13.tpl | | 63 572 53 495     
+ query21.tpl | query36.tpl | query28.tpl | query69.tpl | | 148 308 FL 128    
+ query43.tpl | query95.tpl | query68.tpl | query23.tpl | | 157 374 390 3654  
+ query27.tpl | query63.tpl | query8.tpl | query19.tpl | | 335 177 181 203    
+ query94.tpl | query99.tpl | query76.tpl | query74.tpl | | 212 82 359 519    
+ query45.tpl | query3.tpl | query75.tpl | query30.tpl | | 87 162 678 89      
+ query58.tpl | query6.tpl | query80.tpl | query84.tpl | | 342267 1257 65     
+ query64.tpl | query12.tpl | query1.tpl | query96.tpl | | 106 898 93 102     
+ query36.tpl | query28.tpl | query69.tpl | query14.tpl | | 295 FL 149 FL     
+ query33.tpl | query85.tpl | query26.tpl | query10.tpl | | 324 212 229 144   
+ query46.tpl | query51.tpl | query11.tpl | query86.tpl | | 284 369 593 107   
+ query62.tpl | query41.tpl | query17.tpl | query94.tpl | | 70 45 547 214     
+ query16.tpl | query27.tpl | query63.tpl | query8.tpl | | 338 390 182 181    
+ query10.tpl | query78.tpl | query77.tpl | query87.tpl | | 138 1422 FL 237   
+ query63.tpl | query8.tpl | query19.tpl | query58.tpl | | 183197 185 312     
+ query69.tpl | query14.tpl | query21.tpl | query36.tpl | | 151 FL 137 299    
+ query60.tpl | query50.tpl | query31.tpl | query37.tpl | | 286 235 517 142   
+ query59.tpl | query52.tpl | query93.tpl | query4.tpl | | 196 179 511 1600   
+ query37.tpl | query81.tpl | query54.tpl | query38.tpl | | 136 89 259 191    
+ query98.tpl | query5.tpl | query39.tpl | query66.tpl | | 157672 411 225     
+ query85.tpl | query26.tpl | query10.tpl | query78.tpl | | 194 182 156 1479  
+ query70.tpl | query57.tpl | query15.tpl | query43.tpl | | 395 191 131 182   
+ query67.tpl | query82.tpl | query55.tpl | query22.tpl | | 138 1751 166 234  
+ query28.tpl | query69.tpl | query14.tpl | query21.tpl | | FAI 130LED FL 152 
+ query81.tpl | query54.tpl | query38.tpl | query97.tpl | | 102 256 207 223   
+ query97.tpl | query61.tpl | query42.tpl | query47.tpl | | 232 FL 175 285    
+ query66.tpl | query88.tpl | query53.tpl | query29.tpl | | 232 FL 207 530    
+ query90.tpl | query18.tpl | query45.tpl | query3.tpl | | FAI 268LED 93 165  
+ query17.tpl | query94.tpl | query99.tpl | query76.tpl | | 487 186 104 350   
+ query47.tpl | query35.tpl | query67.tpl | query82.tpl | | 316 193 1528 191  
+ query95.tpl | query68.tpl | query23.tpl | query46.tpl | | 367 393 3635 299  
+ query92.tpl | query24.tpl | query62.tpl | query41.tpl | | 115 1174 70 43    
+ query3.tpl | query75.tpl | query30.tpl | query59.tpl || 181 637 85 203      
+ query51.tpl | query11.tpl | query86.tpl | query40.tpl | | 368 613 84 233    
+ query35.tpl | query67.tpl | query82.tpl | query55.tpl | | 167 1391 179 172  
+ query49.tpl | query9.tpl | query25.tpl | query16.tpl | | 6301275 675 346    
+ query9.tpl | query25.tpl | query16.tpl | query27.tpl || 1399 631 322 330    
+ query31.tpl | query37.tpl | query81.tpl | query54.tpl | | 539 140 93 261    
+ query11.tpl | query86.tpl | query40.tpl | query90.tpl | | 574 105 215 FL    
+ query93.tpl | query4.tpl | query44.tpl | query92.tpl | | 4971778 485 123    
+ query29.tpl | query60.tpl | query50.tpl | query31.tpl | | 555 298 227 611   
+ query38.tpl | query97.tpl | query61.tpl | query42.tpl | | 190 228 FL 161    
+ query22.tpl | query33.tpl | query85.tpl | query26.tpl | | 227 279 199 189   
+ query89.tpl | query79.tpl | query73.tpl | query34.tpl | | 162 279 141 146   
+ query15.tpl | query43.tpl | query95.tpl | query68.tpl | | 136 184 405 374   
+ query6.tp l | query80.tpl | query84.tpl | query2.tpl || 194 1245 60 211     
+ query52.tpl | query93.tpl | query4.tpl | query44.tpl | | 175 461 1781 418   
+ query50.tpl | query31.tpl | query37.tpl | query81.tpl | | 235 523 142 88    
+ query42.tpl | query47.tpl | query35.tpl | query67.tpl | | 175 260 149 1543  
+ query41.tpl | query17.tpl | query94.tpl | query99.tpl | | 41 626 230 80     
+ query8.tpl | query19.tpl | query58.tpl | query6.tpl || 180 217 316 249      
+ query12.tpl | query1.tpl | query96.tpl | query83.tpl | | 92 85 129 61       
+ query20.tpl | query64.tpl | query12.tpl | query1.tpl | | 130 1042 68 97     
+ query88.tpl | query53.tpl | query29.tpl | query60.tpl | | FAI 167LED 481 289
+ query82.tpl | query55.tpl | query22.tpl | query33.tpl | | 186 163 210 321   
+ query23.tpl | query46.tpl | query51.tpl | query11.tpl | | 358 2888 368 571  
+ query14.tpl | query21.tpl | query36.tpl | query28.tpl | | FAI 144LED 311 FL 
+ query57.tpl | query15.tpl | query43.tpl | query95.tpl | | 173 136 182 370   
+ query65.tpl | query20.tpl | query64.tpl | query12.tpl | | 441 121 1202 85   
+ query71.tpl | query65.tpl | query20.tpl | query64.tpl | | 350 430 140 1081  
+ query34.tpl | query70.tpl | query57.tpl | query15.tpl | | 112 308 175 126   
+ query48.tpl | query49.tpl | query9.tpl | query25.tpl | | 300 568 1226 671   
+ query30.tpl | query59.tpl | query52.tpl | query93.tpl | | 83 239 174 454    
+ query74.tpl | query48.tpl | query49.tpl | query9.tpl | | 468 289 677 1365   
+ query87.tpl | query72.tpl | query71.tpl | query65.tpl | | 215 FL 266 426    
+ query77.tpl | query87.tpl | query72.tpl | query71.tpl | | FL 200 FL 376     
+ query73.tpl | query34.tpl | query70.tpl | query57.tpl | | 142 109 314 192   
+ query84.tpl | query2.tpl | query7.tpl | query32.tpl | | | 58 160 374 176    
+ query54.tpl | query38.tpl | query97.tpl | query61.tpl | | 297 206 266 FL    
+ query55.tpl | query22.tpl | query33.tpl | query85.tpl | | 198 207 338 226   
+ query56.tpl | query89.tpl | query79.tpl | query73.tpl | | 276 198 275 107   
+ query2.tpl | query7.tpl | query32.tpl | query98.tpl | | | 156329 183 186    
+ query26.tpl | query10.tpl | query78.tpl | query77.tpl | | 190 173 1457 FL   
+ query40.tpl | query90.tpl | query18.tpl | query45.tpl | | 227 FL 274 98     
+ query72.tpl | query71.tpl | query65.tpl | query20.tpl | | FL 342 407 99     
+ query53.tpl | query29.tpl | query60.tpl | query50.tpl | | 181 576 358 270   
+ query79.tpl | query73.tpl | query34.tpl | query70.tpl | | 311 147 104 329   
+ query18.tpl | query45.tpl | query3.tpl | query75.tpl | | 244 103 186 598    
+ query13.tpl | query91.tpl | query13.tpl | query91.tpl | | 490 56 493 61     
+ query24.tpl | query62.tpl | query41.tpl | query17.tpl | | 126 610 42 504    
+ query4.tpl | query44.tpl | query92.tpl | query24.tpl | | 166 4745 145 1392  
+ query99.tpl | query76.tpl | query74.tpl | query48.tpl | | 86 266 466 289    
+ query68.tpl | query23.tpl | query46.tpl | query51.tpl | | 444 4011 327 358  
+ query83.tpl | query56.tpl | query89.tpl | query79.tpl | | 60 286 153 285    
+ query61.tpl | query42.tpl | query47.tpl | query35.tpl | | FL 164 301 179    
+ query5.tpl | query39.tpl | query66.tpl | query88.tpl | | 643 459 274 FL     
+ query76.tpl | query74.tpl | query48.tpl | query49.tpl | | 271 458 300 651   
