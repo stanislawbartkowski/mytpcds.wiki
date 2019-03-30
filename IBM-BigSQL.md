@@ -10,7 +10,7 @@ http://www-01.ibm.com/support/docview.wss?uid=swg21385217
 
 ## Remote access configuration
 
-This step is not required for local connection.
+This step is not required for a local connection.
 
 Assuming IBM BigSQL Head node on myhdp1 host and listening on port 32501.
 
@@ -81,7 +81,7 @@ DBTYPE | db2 |
 
 ### BigSQL/DB2 tunning
 
-Depend on the size of the cluster. In the test environment: 5 data nodes, 16 GB RAM, it was necessary to increase APPLHEAOSZ parameter because of the error:
+Depends on the size of the cluster. In the test environment: 5 data nodes, 16 GB RAM, BigSQL often failed because of the lack of memory.
 ```
 /tmp/mytpcds/bigsqlqueries0/query87 started ...
 ** CLI error in fetching next query result row:
@@ -89,8 +89,10 @@ Depend on the size of the cluster. In the test environment: 5 data nodes, 16 GB 
 
 ** CLI error in fetching next query result row:
 ```
-> db2 UPDATE DATABASE CONFIGURATION FOR bigsql USING APPLHEAPSZ 2048000
-
+The solution was to make BigSQL free to use all available memory. After the test, the setting should be brought back to default otherwise BigSQL will cannibalize all cluster resources.
+> db2 UPDATE dbm CONFIGURATION USING INSTANCE_MEMORY AUTOMATIC<br>
+> db2 update db cfg for BIGSQL using APPLHEAPSZ automatic<br>
+ 
 ### Query generator for QUALIFY
 
 https://github.com/stanislawbartkowski/mytpcds/wiki/DB2#query-generator-for-qualify
