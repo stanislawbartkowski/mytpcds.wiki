@@ -139,14 +139,7 @@ Time out: 4h
 Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 100
 
-The queries are generated using scaling factor 3. The limitation was enforced by BigSQL which was unable to run 4 streams in parallel in tiny environment.<br>
-For BigSQL test, the BigSQL configuration was modified to win more space,
->db2 autoconfigure using mem_percent 50 workload_type complex is_populated no apply db and dbm<br>
->db2 UPDATE DATABASE CONFIGURATION FOR bigsql USING APPLHEAPSZ 1024000<br>
-
-When a test is completed, fall back to default configuration.
-
-SparkSQL was executed using *spark-sql* command line, not Spark Thrift server. In the case of many concurrent requests, *spark-sql* is more flexible. Three *yarn* queues were created sharing 1/3 of yarn capacity each to serve three streams in parallel. 
+SparkSQL was executed using *spark-sql* command line, not Spark Thrift server. In the case of many concurrent requests, *spark-sql* is more flexible. Four *yarn* queues were created sharing 1/4 of yarn capacity each to serve four streams in parallel. 
 <br>
 
 Stream 1 | Stream 2 | Stream 3 | IBM BigSQL | Hive | SparkSQL
