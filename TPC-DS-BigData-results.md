@@ -14,11 +14,11 @@ Time out: 59m
 Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 100
 
-One remark: Some BigSQL queries failed. The reason is not unsupported syntax but the tiny environment. The solution depends on the cluster size. I the test environment, I allowed BigSQL to use all available memory
+One remark: Some BigSQL queries failed. The reason is not unsupported syntax but the tiny environment. The solution depends on the cluster size. In the test environment, I allowed BigSQL to use all available memory.
 > db2 UPDATE dbm CONFIGURATION USING INSTANCE_MEMORY AUTOMATIC<br>
 > db2 update db cfg for BIGSQL using APPLHEAPSZ automatic<br>
 
-After the test, the configuration should be restored to default, otherwise, BigSQL would eat up all cluster resources. 
+After the test, the configuration should be restored to default, otherwise, BigSQL will eat up all cluster resources. 
 ```
 /tmp/mytpcds/bigsqlqueries0/query87 started ...
 ** CLI error in fetching next query result row:
@@ -243,3 +243,7 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
  query61.tpl | query42.tpl | query47.tpl | query35.tpl | 173 FL 1166 FL | FL 56 163 99 | 3 97 332 67
  query5.tpl | query39.tpl | query66.tpl | query88.tpl | FL 1235 309 334 | 170 172 73 FL | 172 161 48 171
  query76.tpl | query74.tpl | query48.tpl | query49.tpl | 103 1010 TM 400 | 85 307 73 155 | 109 407 62 335 
+
+****
+ORC files, not partitioned.<br/>
+Time out: 59m 
