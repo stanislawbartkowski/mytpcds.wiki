@@ -12,10 +12,13 @@ Parquet files, not partitioned.<br/>
 Time out: 59m 
 
 Data set : 100 GB 
-* ./dsdgen -dir ../work/data -sc 200
+* ./dsdgen -dir ../work/data -sc 100
 
-One remark: Some BigSQL queries failed. The reason is not unsupported syntax but tiny environment. Before the test, I increased the parameter related to heap size:
-> db2 UPDATE DATABASE CONFIGURATION FOR bigsql USING APPLHEAPSZ 512000<br>
+One remark: Some BigSQL queries failed. The reason is not unsupported syntax but the tiny environment. The solution depends on the cluster size. I the test environment, I allowed BigSQL to use all available memory
+> db2 UPDATE dbm CONFIGURATION USING INSTANCE_MEMORY AUTOMATIC<br>
+> db2 update db cfg for BIGSQL using APPLHEAPSZ automatic<br>
+
+After the test, the configuration should be restored to default, otherwise, BigSQL would eat up all cluster resources. 
 ```
 /tmp/mytpcds/bigsqlqueries0/query87 started ...
 ** CLI error in fetching next query result row:
