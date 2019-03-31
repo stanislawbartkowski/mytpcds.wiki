@@ -106,8 +106,8 @@ For *sparksql*, the same queries like hive.
 
 ### Throughput test
 
-For *sparsqk* 
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -STREAMS 3 -sc 100
+For *sparsql* 
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -STREAMS 4 -sc 100
 
 ## Test coverage
 
