@@ -358,102 +358,102 @@ Data set : 100 GB
 
 Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
- query96.tpl | query83.tpl | query56.tpl | query89.tpl |FL FL FL FL | 121 74 318 169 | 33 47 234 227
- query7.tpl | query32.tpl | query98.tpl | query5.tpl | 151 FL 121 148 | 346 228 187 549 | 364 36 184 342
- query75.tpl | query30.tpl | query59.tpl | query52.tpl | 715 FL 1050 FL | 635 86 211 161 | 479 43 725 122
- query44.tpl | query92.tpl | query24.tpl | query62.tpl |FL FL FL 752 | 446 107 1349 64 | 180 78 630 21
- query39.tpl | query66.tpl | query88.tpl | query53.tpl | 216 123 113 109 | 371 230 FL 172 | 162 101 203 144
- query80.tpl | query84.tpl | query2.tpl | query7.tpl | |FL FL 898 274 1221 63 159 328 | 1531 100 252 289
- query32.tpl | query98.tpl | query5.tpl | query39.tpl | FL 159 FL FL | 180 171 647 391 | 23 203 263 241
- query19.tpl | query58.tpl | query6.tpl | query80.tpl | 69 FL FL 155 | 193 318 204 1258 | 302 158 62 1400
- query25.tpl | query16.tpl | query27.tpl | query63.tpl | 674 FL FL FL | 653 399 368 187 | 941 64 172 270
- query78.tpl | query77.tpl | query87.tpl | query72.tpl |FL FL FL FL | 1353 FL 204 FL | 3624 266 421 1096
- query86.tpl | query40.tpl | query90.tpl | query18.tpl |FL 299 52 FL | 90 204 FL 247 | 49 333 42 365
- query1.tpl | query96.tpl | query83.tpl | query56.tpl | FL FL FL TM | 109 97 63 319 | 95 118 23 317
- query91.tpl | query13.tpl | query91.tpl | query13.tpl |FL TM FL FL | 63 572 53 495 | 11 664 27 708
- query21.tpl | query36.tpl | query28.tpl | query69.tpl | 104 FL 277 FL | 148 308 FL 128 | 131 290 1072 183
- query43.tpl | query95.tpl | query68.tpl | query23.tpl | 314 FL 128 65 | 157 374 390 3654 | 112 TM 596 4323
- query27.tpl | query63.tpl | query8.tpl | query19.tpl | FL 85 FL 402 | 335 177 181 203 | 509 88 237 250
- query94.tpl | query99.tpl | query76.tpl | query74.tpl |FL FL 213 FL | 212 82 359 519 | 137 17 304 548
- query45.tpl | query3.tpl | query75.tpl | query30.tpl | FL 75 1090 FL | 87 162 678 89 | 83 64 509 31
- query58.tpl | query6.tpl | query80.tpl | query84.tpl | FL FL FL FL | 342267 1257 65 | 159 67 1537 11
- query64.tpl | query12.tpl | query1.tpl | query96.tpl | FL 86 FL FL | 106 898 93 102 | 2091 30 44 57
- query36.tpl | query28.tpl | query69.tpl | query14.tpl |FL 327 FL FL | 295 FL 149 FL | 627 1226 31 2324
- query33.tpl | query85.tpl | query26.tpl | query10.tpl |FL FL 130 FL | 324 212 229 144 | 263 101 76 100
- query46.tpl | query51.tpl | query11.tpl | query86.tpl | 179 FL 569 FL | 284 369 593 107 | 644 485 1634 58
- query62.tpl | query41.tpl | query17.tpl | query94.tpl |FL FL 598 FL | 70 45 547 214 | 68 4 386 194
- query16.tpl | query27.tpl | query63.tpl | query8.tpl | FL FL 122 FL | 338 390 182 181 | 165 455 177 347
- query10.tpl | query78.tpl | query77.tpl | query87.tpl |FL FL FL FL | 138 1422 FL 237 | 201 1330 325 435
- query63.tpl | query8.tpl | query19.tpl | query58.tpl | 76 FL 103 FL | 183197 185 312 | 384 213 278 152
- query69.tpl | query14.tpl | query21.tpl | query36.tpl |FL FL 59 426 | 151 FL 137 299 | 143 1576 26 259
- query60.tpl | query50.tpl | query31.tpl | query37.tpl |FL 390 374 1748 | 286 235 517 142 | 480 133 195 44
- query59.tpl | query52.tpl | query93.tpl | query4.tpl | 1009 78 486 FL | 196 179 511 1600 | 853 146 643 1812
- query37.tpl | query81.tpl | query54.tpl | query38.tpl | 712 FL FL 184 | 136 89 259 191 | 36 34 471 360
- query98.tpl | query5.tpl | query39.tpl | query66.tpl | 256 FL 324 FL | 157672 411 225 | 313 332 224 47
- query85.tpl | query26.tpl | query10.tpl | query78.tpl |FL 122 FL 261 | 194 182 156 1479 | 167 35 182 2005
- query70.tpl | query57.tpl | query15.tpl | query43.tpl |FL 357 156 FL | 395 191 131 182 | 502 78 99 183
- query67.tpl | query82.tpl | query55.tpl | query22.tpl |FL 706 88 72 | 138 1751 166 234 | 1378 32 293 464
- query28.tpl | query69.tpl | query14.tpl | query21.tpl | 344 FL FL 322 | FAI 130 FL 152 | 1260 33 1780 39
- query81.tpl | query54.tpl | query38.tpl | query97.tpl |FL FL FL 399 | 102 256 207 223 | 54 154 669 364
- query97.tpl | query61.tpl | query42.tpl | query47.tpl | 442 128 FL 502 | 232 FL 175 285 | 404 199 295 284
- query66.tpl | query88.tpl | query53.tpl | query29.tpl | 107 153 91 84 | 232 FL 207 530 | 47 214 318 127
- query90.tpl | query18.tpl | query45.tpl | query3.tpl | 50 FL FL 112 | FAI 268 93 165 | 12 109 124 203
- query17.tpl | query94.tpl | query99.tpl | query76.tpl | 462 FL FL 1056 | 487 186 104 350 | 265 83 28 226
- query47.tpl | query35.tpl | query67.tpl | query82.tpl | 636 FL FL 140 | 316 193 1528 191 | 465 85 1487 299
- query95.tpl | query68.tpl | query23.tpl | query46.tpl |FL 141 FL FL | 367 393 3635 299 | 142 368 2813 486
- query92.tpl | query24.tpl | query62.tpl | query41.tpl |FL FL FL 1067 | 115 1174 70 43 | 55 409 15 5
- query3.tpl | query75.tpl | query30.tpl | query59.tpl ||132 780 FL 350 181 637 85 203 | 108 429 21 942
- query51.tpl | query11.tpl | query86.tpl | query40.tpl |FL 590 FL 102 | 368 613 84 233 | 419 561 22 181
- query35.tpl | query67.tpl | query82.tpl | query55.tpl |FL FL 560 FL | 167 1391 179 172 | 96 1542 55 217
- query49.tpl | query9.tpl | query25.tpl | query16.tpl | 441 FL 897 FL | 6301275 675 346 | 384 465 139 25
- query9.tpl | query25.tpl | query16.tpl | query27.tpl | FL 597 FL FL | 1399 631 322 330 | 782 441 20 269
- query31.tpl | query37.tpl | query81.tpl | query54.tpl | 405 446 FL 47 | 539 140 93 261 | 87 63 46 221
- query11.tpl | query86.tpl | query40.tpl | query90.tpl | 580 FL 423 FL | 574 105 215 FL | 939 48 95 25
- query93.tpl | query4.tpl | query44.tpl | query92.tpl | 690 1536 FL 315 | 4971778 485 123 | 196 1591 203 69
- query29.tpl | query60.tpl | query50.tpl | query31.tpl | 552 FL 550 FL | 555 298 227 611 | 159 152 124 242
- query38.tpl | query97.tpl | query61.tpl | query42.tpl |FL 217 129 102 | 190 228 FL 161 | 329 400 2 136
- query22.tpl | query33.tpl | query85.tpl | query26.tpl |FL FL FL 70 | 227 279 199 189 | 243 191 119 70
- query89.tpl | query79.tpl | query73.tpl | query34.tpl | 178 FL 84 157 | 162 279 141 146 | 160 365 457 50
- query15.tpl | query43.tpl | query95.tpl | query68.tpl | 211 295 FL 855 | 136 184 405 374 | 74 231 753 397
- query6.tp l | query80.tpl | query84.tpl | query2.tpl | FL FL FL FL | 194 1245 60 211 | 130 649 11 299 
- query52.tpl | query93.tpl | query4.tpl | query44.tpl | 95 845 1596 FL | 175 461 1781 418 | 128 0 1348 346
- query50.tpl | query31.tpl | query37.tpl | query81.tpl | 651 273 636 FL | 235 523 142 88 | 251 112 45 51
- query42.tpl | query47.tpl | query35.tpl | query67.tpl |FL 356 FL FL | 175 260 149 1543 | 137 278 90 1384
- query41.tpl | query17.tpl | query94.tpl | query99.tpl |FL 460 FL FL | 41 626 230 80 | 5 133 106 25
- query8.tpl | query19.tpl | query58.tpl | query6.tpl | FL 104 FL FL | 180 217 316 249 | 142 168 238 97
- query12.tpl | query1.tpl | query96.tpl | query83.tpl | 91 FL FL FL | 92 85 129 61 | 35 47 76 8
- query20.tpl | query64.tpl | query12.tpl | query1.tpl | 167 FL 66 FL | 130 1042 68 97 | 7 691 32 22
- query88.tpl | query53.tpl | query29.tpl | query60.tpl | 273 110 522 FL | FAI 167 481 289 | 182 150 109 588
- query82.tpl | query55.tpl | query22.tpl | query33.tpl | 675 100 FL 550 | 186 163 210 321 | 30 212 323 520
- query23.tpl | query46.tpl | query51.tpl | query11.tpl |FL 135 FL 465 | 358 2888 368 571 | 1966 223 718 1031
- query14.tpl | query21.tpl | query36.tpl | query28.tpl |FL 77 FL FL | FAI 144 311 FL | 1838 42 281 654
- query57.tpl | query15.tpl | query43.tpl | query95.tpl | 284 266 368 105 | 173 136 182 370 | 187 30 130 187
- query65.tpl | query20.tpl | query64.tpl | query12.tpl |FL 69 FL FL | 441 121 1202 85 | 839 21 1177 38
- query71.tpl | query65.tpl | query20.tpl | query64.tpl | 181 FL 141 395 | 350 430 140 1081 | 171 487 5 958
- query34.tpl | query70.tpl | query57.tpl | query15.tpl | 93 FL 516 901 | 112 308 175 126 | 78 257 227 30
- query48.tpl | query49.tpl | query9.tpl | query25.tpl | 418 TM FL 462 | 300 568 1226 671 | 184 321 790 263
- query30.tpl | query59.tpl | query52.tpl | query93.tpl |FL 1168 125 FL | 83 239 174 454 | 27 480 176 213
- query74.tpl | query48.tpl | query49.tpl | query9.tpl | 349 TM 907 FL | 468 289 677 1365 | 356 277 466 654
- query87.tpl | query72.tpl | query71.tpl | query65.tpl |FL FL 178 136 | 215 FL 266 426 | 235 104 284 334
- query77.tpl | query87.tpl | query72.tpl | query71.tpl |FL FL FL 233 | FL 200 FL 376 | 295 59 438 121
- query73.tpl | query34.tpl | query70.tpl | query57.tpl | 84 136 FL FL | 142 109 314 192 | 72 16 498 138
- query84.tpl | query2.tpl | query7.tpl | query32.tpl | |FL 1592 130 163 | 58 160 374 176 | 9 70 295 64
- query54.tpl | query38.tpl | query97.tpl | query61.tpl |FL FL 230 FL | 297 206 266 FL | 260 61 425 2
- query55.tpl | query22.tpl | query33.tpl | query85.tpl | 67 FL FL 76 | 198 207 338 226 | 414 115 104 102
- query56.tpl | query89.tpl | query79.tpl | query73.tpl |FL 119 FL 197 | 276 198 275 107 | 213 43 182 70
- query2.tpl | query7.tpl | query32.tpl | query98.tpl | |989 154 FL FL | 156329 183 186 | 220 86 64 121
- query26.tpl | query10.tpl | query78.tpl | query77.tpl | 74 FL FL FL | 190 173 1457 FL | 99 18 1589 268
- query40.tpl | query90.tpl | query18.tpl | query45.tpl | 342 55 FL 121 | 227 FL 274 98 | 135 7 61 78
- query72.tpl | query71.tpl | query65.tpl | query20.tpl |FL 147 FL 665 | FL 342 407 99 | 310 48 259 14
- query53.tpl | query29.tpl | query60.tpl | query50.tpl | 79 678 FL FL | 181 576 358 270 | 121 30 131 144
- query79.tpl | query73.tpl | query34.tpl | query70.tpl |FL 73 114 791 | 311 147 104 329 | 354 15 90 306
- query18.tpl | query45.tpl | query3.tpl | query75.tpl | FL FL 135 FL | 244 103 186 598 | 126 13 174 406
- query13.tpl | query91.tpl | query13.tpl | query91.tpl |FL TM TM 480 | 490 56 493 61 | 597 3 500 10
- query24.tpl | query62.tpl | query41.tpl | query17.tpl |FL FL FL FL | 126 610 42 504 | 217 7 5 139
- query4.tpl | query44.tpl | query92.tpl | query24.tpl | 1701 FL FL TM | 166 4745 145 1392 | 1026 67 73 398
- query99.tpl | query76.tpl | query74.tpl | query48.tpl |FL 130 584 FL | 86 266 466 289 | 19 62 496 258
- query68.tpl | query23.tpl | query46.tpl | query51.tpl | 142 FL 113 FL | 444 4011 327 358 | 239 751 327 435
- query83.tpl | query56.tpl | query89.tpl | query79.tpl |FL FL 106 FL | 60 286 153 285 | 9 42 150 234
- query61.tpl | query42.tpl | query47.tpl | query35.tpl | 165 FL 402 96 | FL 164 301 179 | 3 29 405 87
- query5.tpl | query39.tpl | query66.tpl | query88.tpl | FL 307 140 349 | 643 459 274 FL | 312 25 96 130
- query76.tpl | query74.tpl | query48.tpl | query49.tpl | 93 485 TM FL | 271 458 300 651 | 174 128 249 216 
+ q96.tpl | q83.tpl | q56.tpl | q89.tpl |FL FL FL FL | 121 74 318 169 | 33 47 234 227
+ q7.tpl | q32.tpl | q98.tpl | q5.tpl | 151 FL 121 148 | 346 228 187 549 | 364 36 184 342
+ q75.tpl | q30.tpl | q59.tpl | q52.tpl | 715 FL 1050 FL | 635 86 211 161 | 479 43 725 122
+ q44.tpl | q92.tpl | q24.tpl | q62.tpl |FL FL FL 752 | 446 107 1349 64 | 180 78 630 21
+ q39.tpl | q66.tpl | q88.tpl | q53.tpl | 216 123 113 109 | 371 230 FL 172 | 162 101 203 144
+ q80.tpl | q84.tpl | q2.tpl | q7.tpl | |FL FL 898 274 1221 63 159 328 | 1531 100 252 289
+ q32.tpl | q98.tpl | q5.tpl | q39.tpl | FL 159 FL FL | 180 171 647 391 | 23 203 263 241
+ q19.tpl | q58.tpl | q6.tpl | q80.tpl | 69 FL FL 155 | 193 318 204 1258 | 302 158 62 1400
+ q25.tpl | q16.tpl | q27.tpl | q63.tpl | 674 FL FL FL | 653 399 368 187 | 941 64 172 270
+ q78.tpl | q77.tpl | q87.tpl | q72.tpl |FL FL FL FL | 1353 FL 204 FL | 3624 266 421 1096
+ q86.tpl | q40.tpl | q90.tpl | q18.tpl |FL 299 52 FL | 90 204 FL 247 | 49 333 42 365
+ q1.tpl | q96.tpl | q83.tpl | q56.tpl | FL FL FL TM | 109 97 63 319 | 95 118 23 317
+ q91.tpl | q13.tpl | q91.tpl | q13.tpl |FL TM FL FL | 63 572 53 495 | 11 664 27 708
+ q21.tpl | q36.tpl | q28.tpl | q69.tpl | 104 FL 277 FL | 148 308 FL 128 | 131 290 1072 183
+ q43.tpl | q95.tpl | q68.tpl | q23.tpl | 314 FL 128 65 | 157 374 390 3654 | 112 TM 596 4323
+ q27.tpl | q63.tpl | q8.tpl | q19.tpl | FL 85 FL 402 | 335 177 181 203 | 509 88 237 250
+ q94.tpl | q99.tpl | q76.tpl | q74.tpl |FL FL 213 FL | 212 82 359 519 | 137 17 304 548
+ q45.tpl | q3.tpl | q75.tpl | q30.tpl | FL 75 1090 FL | 87 162 678 89 | 83 64 509 31
+ q58.tpl | q6.tpl | q80.tpl | q84.tpl | FL FL FL FL | 342267 1257 65 | 159 67 1537 11
+ q64.tpl | q12.tpl | q1.tpl | q96.tpl | FL 86 FL FL | 106 898 93 102 | 2091 30 44 57
+ q36.tpl | q28.tpl | q69.tpl | q14.tpl |FL 327 FL FL | 295 FL 149 FL | 627 1226 31 2324
+ q33.tpl | q85.tpl | q26.tpl | q10.tpl |FL FL 130 FL | 324 212 229 144 | 263 101 76 100
+ q46.tpl | q51.tpl | q11.tpl | q86.tpl | 179 FL 569 FL | 284 369 593 107 | 644 485 1634 58
+ q62.tpl | q41.tpl | q17.tpl | q94.tpl |FL FL 598 FL | 70 45 547 214 | 68 4 386 194
+ q16.tpl | q27.tpl | q63.tpl | q8.tpl | FL FL 122 FL | 338 390 182 181 | 165 455 177 347
+ q10.tpl | q78.tpl | q77.tpl | q87.tpl |FL FL FL FL | 138 1422 FL 237 | 201 1330 325 435
+ q63.tpl | q8.tpl | q19.tpl | q58.tpl | 76 FL 103 FL | 183197 185 312 | 384 213 278 152
+ q69.tpl | q14.tpl | q21.tpl | q36.tpl |FL FL 59 426 | 151 FL 137 299 | 143 1576 26 259
+ q60.tpl | q50.tpl | q31.tpl | q37.tpl |FL 390 374 1748 | 286 235 517 142 | 480 133 195 44
+ q59.tpl | q52.tpl | q93.tpl | q4.tpl | 1009 78 486 FL | 196 179 511 1600 | 853 146 643 1812
+ q37.tpl | q81.tpl | q54.tpl | q38.tpl | 712 FL FL 184 | 136 89 259 191 | 36 34 471 360
+ q98.tpl | q5.tpl | q39.tpl | q66.tpl | 256 FL 324 FL | 157672 411 225 | 313 332 224 47
+ q85.tpl | q26.tpl | q10.tpl | q78.tpl |FL 122 FL 261 | 194 182 156 1479 | 167 35 182 2005
+ q70.tpl | q57.tpl | q15.tpl | q43.tpl |FL 357 156 FL | 395 191 131 182 | 502 78 99 183
+ q67.tpl | q82.tpl | q55.tpl | q22.tpl |FL 706 88 72 | 138 1751 166 234 | 1378 32 293 464
+ q28.tpl | q69.tpl | q14.tpl | q21.tpl | 344 FL FL 322 | FAI 130 FL 152 | 1260 33 1780 39
+ q81.tpl | q54.tpl | q38.tpl | q97.tpl |FL FL FL 399 | 102 256 207 223 | 54 154 669 364
+ q97.tpl | q61.tpl | q42.tpl | q47.tpl | 442 128 FL 502 | 232 FL 175 285 | 404 199 295 284
+ q66.tpl | q88.tpl | q53.tpl | q29.tpl | 107 153 91 84 | 232 FL 207 530 | 47 214 318 127
+ q90.tpl | q18.tpl | q45.tpl | q3.tpl | 50 FL FL 112 | FAI 268 93 165 | 12 109 124 203
+ q17.tpl | q94.tpl | q99.tpl | q76.tpl | 462 FL FL 1056 | 487 186 104 350 | 265 83 28 226
+ q47.tpl | q35.tpl | q67.tpl | q82.tpl | 636 FL FL 140 | 316 193 1528 191 | 465 85 1487 299
+ q95.tpl | q68.tpl | q23.tpl | q46.tpl |FL 141 FL FL | 367 393 3635 299 | 142 368 2813 486
+ q92.tpl | q24.tpl | q62.tpl | q41.tpl |FL FL FL 1067 | 115 1174 70 43 | 55 409 15 5
+ q3.tpl | q75.tpl | q30.tpl | q59.tpl ||132 780 FL 350 181 637 85 203 | 108 429 21 942
+ q51.tpl | q11.tpl | q86.tpl | q40.tpl |FL 590 FL 102 | 368 613 84 233 | 419 561 22 181
+ q35.tpl | q67.tpl | q82.tpl | q55.tpl |FL FL 560 FL | 167 1391 179 172 | 96 1542 55 217
+ q49.tpl | q9.tpl | q25.tpl | q16.tpl | 441 FL 897 FL | 6301275 675 346 | 384 465 139 25
+ q9.tpl | q25.tpl | q16.tpl | q27.tpl | FL 597 FL FL | 1399 631 322 330 | 782 441 20 269
+ q31.tpl | q37.tpl | q81.tpl | q54.tpl | 405 446 FL 47 | 539 140 93 261 | 87 63 46 221
+ q11.tpl | q86.tpl | q40.tpl | q90.tpl | 580 FL 423 FL | 574 105 215 FL | 939 48 95 25
+ q93.tpl | q4.tpl | q44.tpl | q92.tpl | 690 1536 FL 315 | 4971778 485 123 | 196 1591 203 69
+ q29.tpl | q60.tpl | q50.tpl | q31.tpl | 552 FL 550 FL | 555 298 227 611 | 159 152 124 242
+ q38.tpl | q97.tpl | q61.tpl | q42.tpl |FL 217 129 102 | 190 228 FL 161 | 329 400 2 136
+ q22.tpl | q33.tpl | q85.tpl | q26.tpl |FL FL FL 70 | 227 279 199 189 | 243 191 119 70
+ q89.tpl | q79.tpl | q73.tpl | q34.tpl | 178 FL 84 157 | 162 279 141 146 | 160 365 457 50
+ q15.tpl | q43.tpl | q95.tpl | q68.tpl | 211 295 FL 855 | 136 184 405 374 | 74 231 753 397
+ q6.tp l | q80.tpl | q84.tpl | q2.tpl | FL FL FL FL | 194 1245 60 211 | 130 649 11 299 
+ q52.tpl | q93.tpl | q4.tpl | q44.tpl | 95 845 1596 FL | 175 461 1781 418 | 128 0 1348 346
+ q50.tpl | q31.tpl | q37.tpl | q81.tpl | 651 273 636 FL | 235 523 142 88 | 251 112 45 51
+ q42.tpl | q47.tpl | q35.tpl | q67.tpl |FL 356 FL FL | 175 260 149 1543 | 137 278 90 1384
+ q41.tpl | q17.tpl | q94.tpl | q99.tpl |FL 460 FL FL | 41 626 230 80 | 5 133 106 25
+ q8.tpl | q19.tpl | q58.tpl | q6.tpl | FL 104 FL FL | 180 217 316 249 | 142 168 238 97
+ q12.tpl | q1.tpl | q96.tpl | q83.tpl | 91 FL FL FL | 92 85 129 61 | 35 47 76 8
+ q20.tpl | q64.tpl | q12.tpl | q1.tpl | 167 FL 66 FL | 130 1042 68 97 | 7 691 32 22
+ q88.tpl | q53.tpl | q29.tpl | q60.tpl | 273 110 522 FL | FAI 167 481 289 | 182 150 109 588
+ q82.tpl | q55.tpl | q22.tpl | q33.tpl | 675 100 FL 550 | 186 163 210 321 | 30 212 323 520
+ q23.tpl | q46.tpl | q51.tpl | q11.tpl |FL 135 FL 465 | 358 2888 368 571 | 1966 223 718 1031
+ q14.tpl | q21.tpl | q36.tpl | q28.tpl |FL 77 FL FL | FAI 144 311 FL | 1838 42 281 654
+ q57.tpl | q15.tpl | q43.tpl | q95.tpl | 284 266 368 105 | 173 136 182 370 | 187 30 130 187
+ q65.tpl | q20.tpl | q64.tpl | q12.tpl |FL 69 FL FL | 441 121 1202 85 | 839 21 1177 38
+ q71.tpl | q65.tpl | q20.tpl | q64.tpl | 181 FL 141 395 | 350 430 140 1081 | 171 487 5 958
+ q34.tpl | q70.tpl | q57.tpl | q15.tpl | 93 FL 516 901 | 112 308 175 126 | 78 257 227 30
+ q48.tpl | q49.tpl | q9.tpl | q25.tpl | 418 TM FL 462 | 300 568 1226 671 | 184 321 790 263
+ q30.tpl | q59.tpl | q52.tpl | q93.tpl |FL 1168 125 FL | 83 239 174 454 | 27 480 176 213
+ q74.tpl | q48.tpl | q49.tpl | q9.tpl | 349 TM 907 FL | 468 289 677 1365 | 356 277 466 654
+ q87.tpl | q72.tpl | q71.tpl | q65.tpl |FL FL 178 136 | 215 FL 266 426 | 235 104 284 334
+ q77.tpl | q87.tpl | q72.tpl | q71.tpl |FL FL FL 233 | FL 200 FL 376 | 295 59 438 121
+ q73.tpl | q34.tpl | q70.tpl | q57.tpl | 84 136 FL FL | 142 109 314 192 | 72 16 498 138
+ q84.tpl | q2.tpl | q7.tpl | q32.tpl | |FL 1592 130 163 | 58 160 374 176 | 9 70 295 64
+ q54.tpl | q38.tpl | q97.tpl | q61.tpl |FL FL 230 FL | 297 206 266 FL | 260 61 425 2
+ q55.tpl | q22.tpl | q33.tpl | q85.tpl | 67 FL FL 76 | 198 207 338 226 | 414 115 104 102
+ q56.tpl | q89.tpl | q79.tpl | q73.tpl |FL 119 FL 197 | 276 198 275 107 | 213 43 182 70
+ q2.tpl | q7.tpl | q32.tpl | q98.tpl | |989 154 FL FL | 156329 183 186 | 220 86 64 121
+ q26.tpl | q10.tpl | q78.tpl | q77.tpl | 74 FL FL FL | 190 173 1457 FL | 99 18 1589 268
+ q40.tpl | q90.tpl | q18.tpl | q45.tpl | 342 55 FL 121 | 227 FL 274 98 | 135 7 61 78
+ q72.tpl | q71.tpl | q65.tpl | q20.tpl |FL 147 FL 665 | FL 342 407 99 | 310 48 259 14
+ q53.tpl | q29.tpl | q60.tpl | q50.tpl | 79 678 FL FL | 181 576 358 270 | 121 30 131 144
+ q79.tpl | q73.tpl | q34.tpl | q70.tpl |FL 73 114 791 | 311 147 104 329 | 354 15 90 306
+ q18.tpl | q45.tpl | q3.tpl | q75.tpl | FL FL 135 FL | 244 103 186 598 | 126 13 174 406
+ q13.tpl | q91.tpl | q13.tpl | q91.tpl |FL TM TM 480 | 490 56 493 61 | 597 3 500 10
+ q24.tpl | q62.tpl | q41.tpl | q17.tpl |FL FL FL FL | 126 610 42 504 | 217 7 5 139
+ q4.tpl | q44.tpl | q92.tpl | q24.tpl | 1701 FL FL TM | 166 4745 145 1392 | 1026 67 73 398
+ q99.tpl | q76.tpl | q74.tpl | q48.tpl |FL 130 584 FL | 86 266 466 289 | 19 62 496 258
+ q68.tpl | q23.tpl | q46.tpl | q51.tpl | 142 FL 113 FL | 444 4011 327 358 | 239 751 327 435
+ q83.tpl | q56.tpl | q89.tpl | q79.tpl |FL FL 106 FL | 60 286 153 285 | 9 42 150 234
+ q61.tpl | q42.tpl | q47.tpl | q35.tpl | 165 FL 402 96 | FL 164 301 179 | 3 29 405 87
+ q5.tpl | q39.tpl | q66.tpl | q88.tpl | FL 307 140 349 | 643 459 274 FL | 312 25 96 130
+ q76.tpl | q74.tpl | q48.tpl | q49.tpl | 93 485 TM FL | 271 458 300 651 | 174 128 249 216 
