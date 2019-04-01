@@ -356,14 +356,14 @@ Time out: 4h
 Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 100
 
-Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
+Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
  q96.tpl | q83.tpl | q56.tpl | q89.tpl |FL FL FL FL | 121 74 318 169 | 33 47 234 227
  q7.tpl | q32.tpl | q98.tpl | q5.tpl | 151 FL 121 148 | 346 228 187 549 | 364 36 184 342
  q75.tpl | q30.tpl | q59.tpl | q52.tpl | 715 FL 1050 FL | 635 86 211 161 | 479 43 725 122
  q44.tpl | q92.tpl | q24.tpl | q62.tpl |FL FL FL 752 | 446 107 1349 64 | 180 78 630 21
  q39.tpl | q66.tpl | q88.tpl | q53.tpl | 216 123 113 109 | 371 230 FL 172 | 162 101 203 144
- q80.tpl | q84.tpl | q2.tpl | q7.tpl | |FL FL 898 274 1221 63 159 328 | 1531 100 252 289
+ q80.tpl | q84.tpl | q2.tpl | q7.tpl | |FL FL 898 274 | 1221 63 159 328 | 1531 100 252 289
  q32.tpl | q98.tpl | q5.tpl | q39.tpl | FL 159 FL FL | 180 171 647 391 | 23 203 263 241
  q19.tpl | q58.tpl | q6.tpl | q80.tpl | 69 FL FL 155 | 193 318 204 1258 | 302 158 62 1400
  q25.tpl | q16.tpl | q27.tpl | q63.tpl | 674 FL FL FL | 653 399 368 187 | 941 64 172 270
@@ -402,7 +402,7 @@ Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
  q47.tpl | q35.tpl | q67.tpl | q82.tpl | 636 FL FL 140 | 316 193 1528 191 | 465 85 1487 299
  q95.tpl | q68.tpl | q23.tpl | q46.tpl |FL 141 FL FL | 367 393 3635 299 | 142 368 2813 486
  q92.tpl | q24.tpl | q62.tpl | q41.tpl |FL FL FL 1067 | 115 1174 70 43 | 55 409 15 5
- q3.tpl | q75.tpl | q30.tpl | q59.tpl ||132 780 FL 350 181 637 85 203 | 108 429 21 942
+ q3.tpl | q75.tpl | q30.tpl | q59.tpl |132 780 FL 350 | 181 637 85 203 | 108 429 21 942
  q51.tpl | q11.tpl | q86.tpl | q40.tpl |FL 590 FL 102 | 368 613 84 233 | 419 561 22 181
  q35.tpl | q67.tpl | q82.tpl | q55.tpl |FL FL 560 FL | 167 1391 179 172 | 96 1542 55 217
  q49.tpl | q9.tpl | q25.tpl | q16.tpl | 441 FL 897 FL | 6301275 675 346 | 384 465 139 25
@@ -437,11 +437,11 @@ Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
  q87.tpl | q72.tpl | q71.tpl | q65.tpl |FL FL 178 136 | 215 FL 266 426 | 235 104 284 334
  q77.tpl | q87.tpl | q72.tpl | q71.tpl |FL FL FL 233 | FL 200 FL 376 | 295 59 438 121
  q73.tpl | q34.tpl | q70.tpl | q57.tpl | 84 136 FL FL | 142 109 314 192 | 72 16 498 138
- q84.tpl | q2.tpl | q7.tpl | q32.tpl | |FL 1592 130 163 | 58 160 374 176 | 9 70 295 64
+ q84.tpl | q2.tpl | q7.tpl | q32.tpl | FL 1592 130 163 | 58 160 374 176 | 9 70 295 64
  q54.tpl | q38.tpl | q97.tpl | q61.tpl |FL FL 230 FL | 297 206 266 FL | 260 61 425 2
  q55.tpl | q22.tpl | q33.tpl | q85.tpl | 67 FL FL 76 | 198 207 338 226 | 414 115 104 102
  q56.tpl | q89.tpl | q79.tpl | q73.tpl |FL 119 FL 197 | 276 198 275 107 | 213 43 182 70
- q2.tpl | q7.tpl | q32.tpl | q98.tpl | |989 154 FL FL | 156329 183 186 | 220 86 64 121
+ q2.tpl | q7.tpl | q32.tpl | q98.tpl | 989 154 FL FL | 156 329 183 186 | 220 86 64 121
  q26.tpl | q10.tpl | q78.tpl | q77.tpl | 74 FL FL FL | 190 173 1457 FL | 99 18 1589 268
  q40.tpl | q90.tpl | q18.tpl | q45.tpl | 342 55 FL 121 | 227 FL 274 98 | 135 7 61 78
  q72.tpl | q71.tpl | q65.tpl | q20.tpl |FL 147 FL 665 | FL 342 407 99 | 310 48 259 14
