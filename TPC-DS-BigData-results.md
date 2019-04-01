@@ -356,7 +356,7 @@ Time out: 4h
 Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 100
 
-Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
+Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
  q96.tpl | q83.tpl | q56.tpl | q89.tpl |FL FL FL FL | 121 74 318 169 | 33 47 234 227
  q7.tpl | q32.tpl | q98.tpl | q5.tpl | 151 FL 121 148 | 346 228 187 549 | 364 36 184 342
