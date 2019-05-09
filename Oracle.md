@@ -45,7 +45,7 @@ Completed:    ALTER PLUGGABLE DATABASE ORCLPDB1 SAVE STATE
 
 https://www.oracle.com/technetwork/database/database-technologies/instant-client/downloads/index.html
 
-Make sure that connection is working, assuming that thinkde hostname and password **oracle**
+Make sure that connection is working, assuming  *thinkde* hostname and password **oracle**
 
 >sqlplus sys/oracle@//thinkde:1521/ORCLCDB as sysdba
 
