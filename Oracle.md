@@ -16,9 +16,9 @@ Next step is to clone the repository.
 
 Copy **LINUX.X64_180000_db_home.zip** to **18.3.0** directory.
 
-Run the build command:
+Run the build command, assuming 18.3.0 version
 
-> ./buildDockerImage.sh -e
+> ./buildDockerImage.sh -e -v 18.3.0
 
 Start the container and wait until the database is ready.
 
