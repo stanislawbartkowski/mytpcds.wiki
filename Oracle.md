@@ -15,7 +15,7 @@ Next step is to clone the repository.
 
 > cd docker-images/OracleDatabase/SingleInstance/dockerfiles
 
-Copy **LINUX.X64_180000_db_home.zip** to **18.3.0** directory.
+Copy **LINUX.X64_180000_db_home.zip** to **18.3.0** or **19.3.0** directory.
 
 Run the build command, assuming 18.3.0 version
 
@@ -23,8 +23,8 @@ Run the build command, assuming 18.3.0 version
 
 Start the container and wait until the database is ready.
 
-> docker run --name oracle -e ORACLE_PWD=oracle  -p 1521:1521 -p 5500:5500 oracle/database:18.3.0-ee
-
+> docker run --name oracle -e ORACLE_PWD=oracle  -p 1521:1521 -p 5500:5500 oracle/database:18.3.0-ee<br>
+> docker run --name oracle -e ORACLE_PWD=oracle  -p 1521:1521 -p 5500:5500 oracle/database:19.3.0-ee<br>
 ```
 The Oracle base remains unchanged with value /opt/oracle
 #########################
