@@ -50,6 +50,15 @@ Beeline version 1.2.1000.2.6.5.0-292 by Apache Hive
 
 The test can be executed using spark-sql command line tool. In this case, Spark Thrift Server is not necessary. Before running the test, make sure that spark-sql command is ready to use. While using spark-sql command, there is a time penalty to start and stop spark environment.
 
+### HDP 3.1
+In HDP 3.1 *sparksql* and *hive* do not share the same tablespace. Using *spark-sql* command line tool, create databases used for TPC test.
+> spark-sql<br>
+> create database perfte;<br>
+> create database perfdb;<br>
+> show databases;<br>
+
+### HDP 2.6.5
+In HDP 2.6.5, *spark-sql* and *hive* share the same tablespace. Assuming that data is load using *beeline*, verify that databases are already created. 
 ```bash
 [sb@myhdp1 mytpcds]$ export SPARK_MAJOR_VERSION=2
 [sb@myhdp1 mytpcds]$ spark-sql --master yarn --num-executors 2 -S 
