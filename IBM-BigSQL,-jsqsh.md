@@ -7,28 +7,67 @@ The test was executed with IBM BigSQL 6.0 and HDP 3.1
 
 After IBM BigSQL installation, the **jsqsh** command-line tool is available on IBM BigSQL Worker and Head nodes. If it is not, can be installed using IBM BigSQL repositories.
 <br>
-> yum install IBM-jsqsh_6_0_0_0.noarch
-<br>
-
+> yum install IBM-jsqsh_6_0_0_0.noarch<br>
 ### jsqsh setting
 
 **jsqsh** should be configured to get access to BigSQL.
 <br>
 > jsqsh --setup<br>
 <br>
+
 ```
+JSQSH CONNECTION WIZARD - (edits $HOME/.jsqsh/connections.xml)
+
+The following configuration properties are supported by this driver.
+
+    Connection name : bigsql
+             Driver : IBM Data Server (DB2, Informix, Big SQL)
+           JDBC URL : jdbc:db2://${server}:${port}/${db}
+
+Connection URL Variables
+------------------------
+1                db : BIGSQL
+2              port : 32051
+3            server : aa1.fyre.ibm.com
+4              user : perf
+5          password : *************
+6       Autoconnect : false
+
+JDBC Driver Properties
+------------------------
+7             style : isql
+
+Enter a number to change a given configuration property, or
+(T)est, (D)elete, (B)ack, (Q)uit, Add (P)roperty, or (S)ave: 
 ```
+Enter valid configuration data and test the connection.<br>
+Verify that connection is properly set and IBM BigSQL can be accessed without prompting for the password.
 
+> jsqsh bigsql<br>
 
-> db2 catalog tcpip node bigsqlnode remote myhdp1 server 32051
+```bash
+jsqsh bigsql
+Welcome to JSqsh 6.0.0.3
+Type "\help" for help topics. Using JLine.
+[aa1.fyre.ibm.com] [perf]  1> \tables
++-------------+------------+------------+
+| TABLE_SCHEM | TABLE_NAME | TABLE_TYPE |
++-------------+------------+------------+
++-------------+------------+------------+
+[perf]  1> 
+```
+### Configure *mytpcds* environment
+Copy env.templates/jsqsh.rc to env/jsqsh.rc and configure it<br>.
 
-> db2 catalog database bigsql at node bigsqlnode
+| Parameter | Description | Examples
+| --- | --- | -- | 
+DBNAME | Connection parameter for jsqsh | bigsql
+SCHEMA | Schema corresponding to Hive database | perfbs (schema should be different then perfdb and perfte to avoid mixing with mytpcds test for Hive
+DTYPE | Identifier | jsqsh
+HDFSPATH | HDFS temporary directory used for data loading | /tmp/data
+STOREDAS | Data format | stored as parquet<br>stored as orc
 
-Make sure the connection is working.
-
-> db2 connect to bigsql user sb
-
-### Test database and user
+### Prepare 
 
 The test data should be loaded using Hive. 
 
