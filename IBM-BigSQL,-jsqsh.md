@@ -74,7 +74,8 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/README.md#qualify-tes
 https://github.com/stanislawbartkowski/mytpcds/wiki/DB2#query-generator-for-qualify
 
 Generate queries.<br>
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2 
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2<br>
+
 Generate qualify data<br>
 > ./dsdgen -dir ../work/data 
 
@@ -82,7 +83,7 @@ Execute steps described: https://github.com/stanislawbartkowski/mytpcds#step-1-t
 
 ### Power Test
 Generate queries.<br>
-./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2 -sc 100
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2 -sc 100<br>
 Generate data data<br>
 > ./dsdgen -dir ../work/data -sc 100
 
@@ -92,5 +93,5 @@ https://github.com/stanislawbartkowski/mytpcds#power-test
 Generate queries.<br>
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2 -STREAMS 4<br>
 
-Run the test:<br>
+Run the test.<br>
 https://github.com/stanislawbartkowski/mytpcds#throughput-test
