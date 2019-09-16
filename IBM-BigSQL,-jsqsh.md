@@ -84,7 +84,9 @@ Execute steps described: https://github.com/stanislawbartkowski/mytpcds#step-1-t
 ### Power Test
 Generate queries.<br>
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2 -sc 100<br>
+
 Generate data data<br>
+
 > ./dsdgen -dir ../work/data -sc 100
 
 Run the test.<br>
