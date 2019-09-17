@@ -34,7 +34,8 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/hive.rc
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
 DBNAME | Database to run the test | perfdb
-DBUSER | Database username | sb
+DBUSER | Database user name | sb
+DBPASSWORD | Database user password. | User password (if required). If Hive is not configured for password then do not set this variable |
 DBTYPE | hive | 
 QUEUE1/2/3 | Allows assigning a stream to yarn queue, used only during througput test | queue1/2/3  (look below)
 HIVEURL | URL string, symbol XX-XX should be a placeholder for database name |
