@@ -9,7 +9,7 @@ After IBM BigSQL installation, the **jsqsh** command-line tool is available on I
 <br>
 > yum install IBM-jsqsh_6_0_0_0.noarch<br>
 <br>
-Make user that *jsqsh* is accessible on the *PATH*. Example<br>
+Make sure that *jsqsh* is accessible on the *PATH*. Example<br>
 
 > cd /usr/local/bin<br>
 > ln -s /usr/ibmpacks/common-utils/jsqsh/6.0.0.3/bin/jsqsh<br>
