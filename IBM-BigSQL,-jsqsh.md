@@ -8,6 +8,11 @@ The test was executed with IBM BigSQL 6.0 and HDP 3.1
 After IBM BigSQL installation, the **jsqsh** command-line tool is available on IBM BigSQL Worker and Head nodes. If it is not, can be installed using IBM BigSQL repositories.
 <br>
 > yum install IBM-jsqsh_6_0_0_0.noarch<br>
+<br>
+Make user that *jsqsh* is accessible on the *PATH*. Example<br>
+> cd /usr/local/bin<br>
+> ln -s /usr/ibmpacks/common-utils/jsqsh/6.0.0.3/bin/jsqsh<br>
+
 ### jsqsh setting
 
 **jsqsh** should be configured to get access to BigSQL.
