@@ -66,7 +66,7 @@ Generate query
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -sc 100
 
 Throughput test (4 streams)
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/sparksqlqueries -DIALECT hive -STREAMS 4 -sc 100
+> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -STREAMS 4 -sc 100
 
 
 ### QUALIFY Test
