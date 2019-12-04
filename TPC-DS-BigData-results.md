@@ -679,7 +679,7 @@ query76.tpl | 64 | 61 | 27 |
 
 ### Throughput test, ORC format, 100GB
 
-Stream 1 | Stream 2 | Stream 3 | Stream 4 | Hive | SparkSQL | BigSQL |
+Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
 q96.tpl | q83.tpl | q56.tpl | q89.tpl | 30  88  73  53 | 43  51  86  72 | 7  11  70  78 |
 q7.tpl | q32.tpl | q98.tpl | q5.tpl | 80  46  73  114 | 78  56  69  159 | 106  5  62  199 |
@@ -783,7 +783,7 @@ q76.tpl | q74.tpl | q48.tpl | q49.tpl | 56  101  83  70 | 74  273  76  174 | 25 
 
 ### Throughput test, Parquet format, 100GB
 
-Stream 1 | Stream 2 | Stream 3 | Stream 4 | Hive | SparkSQL | BigSQL |
+Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
 q96.tpl | q83.tpl | q56.tpl | q89.tpl | 45  77  97  84 | 46  65  104  83 | 24  16  139  136 |
 q7.tpl | q32.tpl | q98.tpl | q5.tpl | 113  63  103  159 | 84  64  92  182 | 235  17  117  205 |
