@@ -887,10 +887,10 @@ q76.tpl | q74.tpl | q48.tpl | q49.tpl | 84  138  87  122 | 54  352  52  142 | 30
 
 # Environment description #3
 HDP 3.10 and IBM BigSQL 6.0<br>
-4 management nodes and 7 data nodes<br>
+4 management nodes and 6 data nodes<br>
 RedHat 7.6<br>
 64 GB memory<br>
-16 cores<br>
+8 cores<br>
 
 ### Load time in sec (100 GB)
 | Hive ORC | Hive Parquet | SparkSQL ORC | SparkSQL Parquet | BigSQL ORC  | BigSQL Parquet |
