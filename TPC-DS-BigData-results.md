@@ -1,4 +1,4 @@
-## Environment description #1
+# Environment description #1
 
 HDP 2.6.5 and IBM BigSQL 5.3<br/>
 3 management nodes and 5 data nodes<br/>
@@ -26,7 +26,7 @@ After the test, the configuration should be restored to default, otherwise, BigS
 ```
 ***
 
-Parquet files, not partitioned.<br/>
+Parquet files, not partitioned. 100GB <br/>
 Time out: 59m 
 
 | Query | Hive | SparkSQL | BigSQL
@@ -458,7 +458,7 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
  q5.tpl | q39.tpl | q66.tpl | q88.tpl | FL 307 140 349 | 643 459 274 FL | 312 25 96 130
  q76.tpl | q74.tpl | q48.tpl | q49.tpl | 93 485 TM FL | 271 458 300 651 | 174 128 249 216 
 
-## Environment description #2
+# Environment description #2
 HDP 3.14 and IBM BigSQL 6.0<br/>
 (the same as Environment #1)<br/>
 3 management nodes and 5 data nodes<br/>
@@ -884,4 +884,17 @@ q83.tpl | q56.tpl | q89.tpl | q79.tpl | 87  98  108  91 | 51  75  62  64 | 4  55
 q61.tpl | q42.tpl | q47.tpl | q35.tpl | 106  69  229  82 | 63  46  161  133 | 41  53  160  27 |
 q5.tpl | q39.tpl | q66.tpl | q88.tpl | 149  217  84  55 | 131  160  53  79 | 54  65  41  107 |
 q76.tpl | q74.tpl | q48.tpl | q49.tpl | 84  138  87  122 | 54  352  52  142 | 30  348  137  121 |
+
+# Environment description #3
+HDP 3.10 and IBM BigSQL 6.0
+4 management nodes and 7 data nodes
+RedHat 7.7
+64 GB memory
+16 cores
+
+### Load time in sec (100 GB)
+| Hive ORC | Hive Parquet | SparkSQL ORC | SparkSQL Parquet | BigSQL ORC  | BigSQL Parquet |
+| -- | -- | -- | -- | -- | -- | 
+| 2305 | 3403 | 3964 | 6837 | 2945 | 3536
+
 
