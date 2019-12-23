@@ -29,6 +29,8 @@ After the test, the configuration should be restored to default, otherwise, BigS
 Parquet files, not partitioned. 100GB <br/>
 Time out: 59m 
 
+<tablelabel table="1"/>
+
 | Query | Hive | SparkSQL | BigSQL
  | -- | -- | -- | -- |
  | query96.tpl | FAILED  |  41  | 17
