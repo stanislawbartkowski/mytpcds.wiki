@@ -135,6 +135,8 @@ Time out: 59m
 
 
 ![table 1](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.png)
+
+![table 1](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_2.png)
 ## Throughput test
 
 Parquet files, not partitioned.<br/>
