@@ -31,7 +31,7 @@ Time out: 59m
 
 <tablelabel table="1"/>
 
-| Query | Hive | SparkSQL | BigSQL
+| Query | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  | -- | -- | -- | -- |
  | query96.tpl | FAILED  |  41  | 17
  | query7.tpl |  76     |  49   | 83
