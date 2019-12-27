@@ -133,6 +133,8 @@ Time out: 59m
  | query5.tpl | FAILED  |  63   | 70
  | query76.tpl |  67     |  22   | 48                         
 
+
+![table 1](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.png)
 ## Throughput test
 
 Parquet files, not partitioned.<br/>
