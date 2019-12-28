@@ -48,7 +48,7 @@ SparkSQL was executed using *spark-sql* command line, not Spark Thrift server. I
 <tablelabel table="2"/>
 
 Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL 
-  -- | -- | -- | -- | -- | -- | -- |
+|  -- | -- | -- | -- | -- | -- | -- |
  qr96.tpl | qr83.tpl | qr56.tpl | qr89.tpl | FL FL FL 119 | 65 63 92 78 | 10 11 141 159
  qr7.tpl | qr32.tpl | qr98.tpl | qr5.tpl | 116 FL 161 FL | 86 71 232 215 | 251 66 179 210
  qr75.tpl | qr30.tpl | qr59.tpl | qr52.tpl | 638 FL 1108 80 | 253 71 131 61 | 340 24 235 128
