@@ -29,7 +29,7 @@ After the test, the configuration should be restored to default, otherwise, BigS
 Parquet files, not partitioned. 100GB <br/>
 Time out: 59m 
 
-https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Resultes-Tables/_edit#power-test-parquet-files-100gb
+https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#power-test-parquet-files-100gb
 
 ![table 1](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.png)
 
@@ -44,6 +44,8 @@ Data set : 100 GB
 
 SparkSQL was executed using *spark-sql* command line, not Spark Thrift server. In the case of many concurrent requests, *spark-sql* is more flexible. Four *yarn* queues were created sharing 1/4 of yarn capacity each to serve four streams in parallel. 
 <br>
+
+<tablelabel table="2"/>
 
 Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
