@@ -224,7 +224,7 @@ Stream 1 | 2 | 3 | 4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
 
 <tablelabel table="3"/>
 
-| Query | Hive | SparkSQL | BigSQL
+| Query | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  | -- | -- | -- | -- |
  | query96.tpl| FAILED| 71 | 18
  | query7.tpl| 66| 315| 65
