@@ -337,7 +337,7 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  q75.tpl | q30.tpl | q59.tpl | q52.tpl | 715 FL 1050 FL | 635 86 211 161 | 479 43 725 122
  q44.tpl | q92.tpl | q24.tpl | q62.tpl |FL FL FL 752 | 446 107 1349 64 | 180 78 630 21
  q39.tpl | q66.tpl | q88.tpl | q53.tpl | 216 123 113 109 | 371 230 FL 172 | 162 101 203 144
- q80.tpl | q84.tpl | q2.tpl | q7.tpl | |FL FL 898 274 | 1221 63 159 328 | 1531 100 252 289
+ q80.tpl | q84.tpl | q2.tpl | q7.tpl  |FL FL 898 274 | 1221 63 159 328 | 1531 100 252 289
  q32.tpl | q98.tpl | q5.tpl | q39.tpl | FL 159 FL FL | 180 171 647 391 | 23 203 263 241
  q19.tpl | q58.tpl | q6.tpl | q80.tpl | 69 FL FL 155 | 193 318 204 1258 | 302 158 62 1400
  q25.tpl | q16.tpl | q27.tpl | q63.tpl | 674 FL FL FL | 653 399 368 187 | 941 64 172 270
