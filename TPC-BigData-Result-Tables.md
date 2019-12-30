@@ -431,3 +431,117 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  q61.tpl | q42.tpl | q47.tpl | q35.tpl | 165 FL 402 96 | FL 164 301 179 | 3 29 405 87
  q5.tpl | q39.tpl | q66.tpl | q88.tpl | FL 307 140 349 | 643 459 274 FL | 312 25 96 130
  q76.tpl | q74.tpl | q48.tpl | q49.tpl | 93 485 TM FL | 271 458 300 651 | 174 128 249 216 
+
+# Environment description #2
+HDP 3.14 and IBM BigSQL 6.0<br/>
+(the same as Environment #1)<br/>
+3 management nodes and 5 data nodes<br/>
+RedHat 7.6<br/>
+16 GB memory<br/>
+8 cores<br/>
+
+### Power test, ORC format, 100GB (2)
+
+<tablelabel table="5"/>
+
+ Query | Hive 3.1 | SparkSQL 2.3.2 | BigSQL 6.0
+ | -- | -- | -- | -- |
+query96.tpl | 30 | 53 | 8 |
+query7.tpl | 45 | 118 | 36 |
+query75.tpl | 183 | 473 | 96 |
+query44.tpl | 38 | 121 | 16 |
+query39.tpl | 76 | 247 | 20 |
+query80.tpl | 168 | 892 | 45 |
+query32.tpl | 36 | 73 | 3 |
+query19.tpl | 37 | 86 | 16 |
+query25.tpl | 51 | 510 | 24 |
+query78.tpl | 231 | 1213 | 128 |
+query86.tpl | 34 | 68 | 6 |
+query1.tpl | 38 | 98 | 7 |
+query91.tpl | 31 | 50 | 5 |
+query21.tpl | 35 | 69 | 6 |
+query43.tpl | 32 | 81 | 14 |
+query27.tpl | 40 | 127 | 29 |
+query94.tpl | 42 | 158 | 10 |
+query45.tpl | 33 | 65 | 9 |
+query58.tpl | 207 | 127 | 13 |
+query64.tpl | 134 | 756 | 140 |
+query36.tpl | 44 | 106 | 31 |
+query33.tpl | 44 | 97 | 21 |
+query46.tpl | 42 | 113 | 43 |
+query62.tpl | 33 | 52 | 6 |
+query16.tpl | 48 | 223 | 7 |
+query10.tpl | 43 | 91 | 14 |
+query63.tpl | 34 | 103 | 21 |
+query69.tpl | 46 | 88 | 16 |
+query60.tpl | 43 | 138 | 22 |
+query59.tpl | 109 | 194 | 70 |
+query37.tpl | 32 | 86 | 7 |
+query98.tpl | 47 | 113 | 16 |
+query85.tpl | 46 | 151 | 15 |
+query70.tpl | 43 | 158 | 36 |
+query67.tpl | 240 | 1288 | 164 |
+query28.tpl | 39 | 421 | 93 |
+query81.tpl | 45 | 65 | 8 |
+query97.tpl | 79 | 209 | 59 |
+query66.tpl | 39 | 94 | 17 |
+query90.tpl | 27 | 48 | 7 |
+query17.tpl | 53 | 542 | 22 |
+query47.tpl | 142 | 215 | 47 |
+query95.tpl | 131 | 333 | 46 |
+query92.tpl | 30 | 60 | 5 |
+query3.tpl | 32 | 64 | 31 |
+query51.tpl | 101 | 312 | 49 |
+query35.tpl | 51 | 167 | 13 |
+query49.tpl | 51 | 248 | 26 |
+query9.tpl | 35 | 316 | 94 |
+query31.tpl | 45 | 288 | 19 |
+query11.tpl | 132 | 520 | 121 |
+query93.tpl | 42 | 421 | 31 |
+query29.tpl | 52 | 523 | 20 |
+query38.tpl | 56 | 100 | 65 |
+query22.tpl | 195 | 157 | 21 |
+query89.tpl | 39 | 111 | 28 |
+query15.tpl | 32 | 84 | 5 |
+query6.tpl | 37 | 208 | 19 |
+query52.tpl | 30 | 68 | 12 |
+query50.tpl | 41 | 227 | 22 |
+query42.tpl | 29 | 57 | 12 |
+query41.tpl | 25 | 34 | 3 |
+query8.tpl | 39 | 72 | 13 |
+query12.tpl | 34 | 54 | 5 |
+query20.tpl | 35 | 58 | 4 |
+query88.tpl | 33 | 188 | 33 |
+query82.tpl | 33 | 117 | 9 |
+query23.tpl | 176 | 2909 | 386 |
+query14.tpl | 228 | 1783 | 545 |
+query57.tpl | 108 | 170 | 36 |
+query65.tpl | 94 | 221 | 38 |
+query71.tpl | 47 | 125 | 21 |
+query34.tpl | 36 | 73 | 12 |
+query48.tpl | 35 | 150 | 23 |
+query30.tpl | 40 | 58 | 8 |
+query74.tpl | 109 | 558 | 80 |
+query87.tpl | 65 | 113 | 72 |
+query77.tpl | 45 | 366 | 23 |
+query73.tpl | 35 | 79 | 10 |
+query84.tpl | 33 | 42 | 3 |
+query54.tpl | 45 | 235 | 54 |
+query55.tpl | 32 | 90 | 11 |
+query56.tpl | 45 | 92 | 15 |
+query2.tpl | 53 | 96 | 29 |
+query26.tpl | 35 | 74 | 17 |
+query40.tpl | 57 | 173 | 7 |
+query72.tpl | 225 | 2072 | 93 |
+query53.tpl | 39 | 87 | 18 |
+query79.tpl | 41 | 121 | 34 |
+query18.tpl | 46 | 82 | 33 |
+query13.tpl | 41 | 179 | 31 |
+query24.tpl | 154 | 904 | 65 |
+query4.tpl | FAILED | 1436 | 252 |
+query99.tpl | 34 | 64 | 9 |
+query68.tpl | 43 | 134 | 46 |
+query83.tpl | 49 | 54 | 4 |
+query61.tpl | 39 | 105 | 26 |
+query5.tpl | 55 | 241 | 46 |
+query76.tpl | 40 | 104 | 19 |
