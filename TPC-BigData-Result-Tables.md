@@ -220,11 +220,9 @@ Stream 1 | 2 | 3 | 4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  qr5.tpl | qr39.tpl | qr66.tpl | qr88.tpl | FL 1235 309 334 | 170 172 73 FL | 172 161 48 171
  qr76.tpl | qr74.tpl | qr48.tpl | qr49.tpl | 103 1010 TM 400 | 85 307 73 155 | 109 407 62 335 
 
-## Power Test
+## Power Test,ORC files, 100GB<br/>
 
-ORC files, not partitioned.<br/>
-Time out: 59m 
-
+<tablelabel table="3"/>
 
 | Query | Hive | SparkSQL | BigSQL
  | -- | -- | -- | -- |
