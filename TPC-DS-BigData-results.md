@@ -87,9 +87,9 @@ RedHat 7.6<br/>
 
 https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#power-test-orc-format-100gb-2
 
-!(table 6)[https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_6.png]
+![table 6](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_6.png)
 
-!(table 7)[https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_7.png]
+![table 7](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_7.png)
 
 
 ### Power test, Parquet format, 100 GB
