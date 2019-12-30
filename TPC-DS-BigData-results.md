@@ -66,6 +66,8 @@ Time out: 4h
 Data set : 100 GB 
 * ./dsdgen -dir ../work/data -sc 100
 
+https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#throughput-test-orc-files-100gb
+
 Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
  q96.tpl | q83.tpl | q56.tpl | q89.tpl |FL FL FL FL | 121 74 318 169 | 33 47 234 227
