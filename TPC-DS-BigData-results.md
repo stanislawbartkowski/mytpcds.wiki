@@ -34,6 +34,7 @@ https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#po
 ![table 1](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.png)
 
 ![table 1](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_2.png)
+
 ## Throughput test
 
 Parquet files, not partitioned.<br/>
@@ -49,8 +50,12 @@ https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#th
 
 ![table3](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_3.png)
 ****
+## Power Test
+
 ORC files, not partitioned.<br/>
 Time out: 59m 
+
+https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#power-testorc-files-100gb
 
 | Query | Hive | SparkSQL | BigSQL
  | -- | -- | -- | -- |
