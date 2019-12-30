@@ -114,7 +114,7 @@ RedHat 7.6<br/>
  | query5.tpl | FAILED  |  63   | 70
  | query76.tpl |  67     |  22   | 48                         
 
-## Throughput test Parquet format, 100GB
+## Throughput test, Parquet format, 100GB
 
 <tablelabel table="2"/>
 
