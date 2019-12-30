@@ -444,7 +444,7 @@ RedHat 7.6<br/>
 
 <tablelabel table="5"/>
 
- Query | Hive 3.1 | SparkSQL 2.3.2 | BigSQL 6.0
+ Query | Hive 3.1 | SparkSQL 2.3.2 | BigSQL 6.0 |
  | -- | -- | -- | -- |
 query96.tpl | 30 | 53 | 8 |
 query7.tpl | 45 | 118 | 36 |
