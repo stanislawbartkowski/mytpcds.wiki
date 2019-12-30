@@ -350,7 +350,7 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  q27.tpl | q63.tpl | q8.tpl | q19.tpl | FL 85 FL 402 | 335 177 181 203 | 509 88 237 250
  q94.tpl | q99.tpl | q76.tpl | q74.tpl |FL FL 213 FL | 212 82 359 519 | 137 17 304 548
  q45.tpl | q3.tpl | q75.tpl | q30.tpl | FL 75 1090 FL | 87 162 678 89 | 83 64 509 31
- q58.tpl | q6.tpl | q80.tpl | q84.tpl | FL FL FL FL | 342267 1257 65 | 159 67 1537 11
+ q58.tpl | q6.tpl | q80.tpl | q84.tpl | FL FL FL FL | 2267 1257 65 | 159 67 1537 11
  q64.tpl | q12.tpl | q1.tpl | q96.tpl | FL 86 FL FL | 106 898 93 102 | 2091 30 44 57
  q36.tpl | q28.tpl | q69.tpl | q14.tpl |FL 327 FL FL | 295 FL 149 FL | 627 1226 31 2324
  q33.tpl | q85.tpl | q26.tpl | q10.tpl |FL FL 130 FL | 324 212 229 144 | 263 101 76 100
@@ -363,7 +363,7 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  q60.tpl | q50.tpl | q31.tpl | q37.tpl |FL 390 374 1748 | 286 235 517 142 | 480 133 195 44
  q59.tpl | q52.tpl | q93.tpl | q4.tpl | 1009 78 486 FL | 196 179 511 1600 | 853 146 643 1812
  q37.tpl | q81.tpl | q54.tpl | q38.tpl | 712 FL FL 184 | 136 89 259 191 | 36 34 471 360
- q98.tpl | q5.tpl | q39.tpl | q66.tpl | 256 FL 324 FL | 157672 411 225 | 313 332 224 47
+ q98.tpl | q5.tpl | q39.tpl | q66.tpl | 256 FL 324 FL | 7672 411 225 | 313 332 224 47
  q85.tpl | q26.tpl | q10.tpl | q78.tpl |FL 122 FL 261 | 194 182 156 1479 | 167 35 182 2005
  q70.tpl | q57.tpl | q15.tpl | q43.tpl |FL 357 156 FL | 395 191 131 182 | 502 78 99 183
  q67.tpl | q82.tpl | q55.tpl | q22.tpl |FL 706 88 72 | 138 1751 166 234 | 1378 32 293 464
@@ -397,7 +397,7 @@ Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
  q8.tpl | q19.tpl | q58.tpl | q6.tpl | FL 104 FL FL | 180 217 316 249 | 142 168 238 97
  q12.tpl | q1.tpl | q96.tpl | q83.tpl | 91 FL FL FL | 92 85 129 61 | 35 47 76 8
  q20.tpl | q64.tpl | q12.tpl | q1.tpl | 167 FL 66 FL | 130 1042 68 97 | 7 691 32 22
- q88.tpl | q53.tpl | q29.tpl | q60.tpl | 273 110 522 FL | FAI 167 481 289 | 182 150 109 588
+ q88.tpl | q53.tpl | q29.tpl | q60.tpl | 273 110 522 FL | FL 167 481 289 | 182 150 109 588
  q82.tpl | q55.tpl | q22.tpl | q33.tpl | 675 100 FL 550 | 186 163 210 321 | 30 212 323 520
  q23.tpl | q46.tpl | q51.tpl | q11.tpl |FL 135 FL 465 | 358 2888 368 571 | 1966 223 718 1031
  q14.tpl | q21.tpl | q36.tpl | q28.tpl |FL 77 FL FL | FAI 144 311 FL | 1838 42 281 654
