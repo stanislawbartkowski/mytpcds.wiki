@@ -328,6 +328,8 @@ Stream 1 | 2 | 3 | 4 | Hive 2.1 | SparkSQL 2.3 | BigSQL 5.0
 
 ## Throughput test, ORC files, 100GB<br/>
 
+<tablelabel table="4"/>
+
 Stream 1 | Stream 2 | Stream 3 | Stream4 | Hive | SparkSQL | BigSQL |
  | -- | -- | -- | -- | -- | -- | -- |
  q96.tpl | q83.tpl | q56.tpl | q89.tpl |FL FL FL FL | 121 74 318 169 | 33 47 234 227
