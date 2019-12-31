@@ -142,6 +142,6 @@ https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#th
 
 ### Throughput test, Parquet format, 100GB
 
-https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables/_edit#throughput-test-parquet-format-100gb-3
+https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#throughput-test-parquet-format-100gb-3
 
 ![table 12](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_14.png)
