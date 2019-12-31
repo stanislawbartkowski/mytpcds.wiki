@@ -980,7 +980,7 @@ query76.tpl | 88 | 64 | 73 |
 
 ### Power test, Parquet format, 100 GB, (3)
 
-<tablelabel table="9"/>
+<tablelabel table="10"/>
 
 | Query | Hive 3.1 | SparkSQL 2.3.2 | BigSQL 6.0
 | -- | -- | -- | -- |
