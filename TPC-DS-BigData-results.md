@@ -126,110 +126,13 @@ RedHat 7.6<br>
 
 https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#power-test-orc-format-100gb-3
 
-![table 11](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_11.png)
+![table 9](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_11.png)
 
 ### Power test, Parquet format, 100 GB
-| Query | Hive | SparkSQL | BigSQL
-| -- | -- | -- | -- |
-query96.tpl | 64 | 51 | 19 |
-query7.tpl | 94 | 87 | 139 |
-query75.tpl | 446 | 361 | 200 |
-query44.tpl | 100 | 78 | 2 |
-query39.tpl | 123 | 170 | 45 |
-query80.tpl | 203 | 713 | 131 |
-query32.tpl | 100 | 59 | 4 |
-query19.tpl | 95 | 82 | 44 |
-query25.tpl | 125 | 485 | 57 |
-query78.tpl | 765 | 994 | 345 |
-query86.tpl | 80 | 52 | 13 |
-query1.tpl | 80 | 78 | 15 |
-query91.tpl | 61 | 49 | 6 |
-query21.tpl | 71 | 54 | 7 |
-query43.tpl | 83 | 60 | 37 |
-query27.tpl | 93 | 95 | 142 |
-query94.tpl | 96 | 126 | 24 |
-query45.tpl | 73 | 46 | 13 |
-query58.tpl | 135 | 91 | 36 |
-query64.tpl | FAILED | 723 | 262 |
-query36.tpl | 93 | 78 | 76 |
-query33.tpl | 119 | 95 | 49 |
-query46.tpl | 132 | 95 | 98 |
-query62.tpl | 73 | 47 | 10 |
-query16.tpl | FAILED | 219 | 9 |
-query10.tpl | 126 | 83 | 22 |
-query63.tpl | 88 | 70 | 41 |
-query69.tpl | FAILED | 105 | 18 |
-query60.tpl | 115 | 91 | 53 |
-query59.tpl | FAILED | 132 | 86 |
-query37.tpl | 98 | 78 | 29 |
-query98.tpl | 93 | 75 | 35 |
-query85.tpl | 66 | 152 | 26 |
-query70.tpl | 190 | 84 | 87 |
-query67.tpl | 244 | 937 | 278 |
-query28.tpl | 90 | 227 | 392 |
-query81.tpl | FAILED | 62 | 14 |
-query97.tpl | 135 | 183 | 132 |
-query66.tpl | FAILED | 88 | 43 |
-query90.tpl | 59 | 45 | 12 |
-query17.tpl | 149 | 447 | 37 |
-query47.tpl | 106 | 201 | 99 |
-query95.tpl | 420 | 317 | 98 |
-query92.tpl | 80 | 50 | 11 |
-query3.tpl | 82 | 56 | 50 |
-query51.tpl | 283 | 282 | 117 |
-query35.tpl | 117 | 131 | 33 |
-query49.tpl | 122 | 199 | 114 |
-query9.tpl | 114 | 150 | 317 |
-query31.tpl | 281 | 158 | 49 |
-query11.tpl | FAILED | 508 | 448 |
-query93.tpl | 180 | 358 | 79 |
-query29.tpl | 208 | 426 | 49 |
-query38.tpl | 115 | 107 | 122 |
-query22.tpl | 140 | 146 | 18 |
-query89.tpl | 117 | 83 | 49 |
-query15.tpl | 80 | 64 | 8 |
-query6.tpl | 78 | 277 | 37 |
-query52.tpl | 87 | 64 | 38 |
-query50.tpl | 253 | 221 | 53 |
-query42.tpl | 79 | 50 | 37 |
-query41.tpl | 27 | 29 | 3 |
-query8.tpl | 84 | 64 | 38 |
-query12.tpl | 72 | 49 | 10 |
-query20.tpl | 78 | 52 | 6 |
-query88.tpl | 72 | 134 | 131 |
-query82.tpl | 108 | 109 | 39 |
-query23.tpl | FAILED | FAILED | 753 |
-query14.tpl | 489 | FAILED | 1038 |
-query57.tpl | 100 | 151 | 56 |
-query65.tpl | FAILED | 228 | 113 |
-query71.tpl | 109 | 99 | 64 |
-query34.tpl | 77 | 71 | 41 |
-query48.tpl | 79 | 93 | 79 |
-query30.tpl | 72 | 62 | 10 |
-query74.tpl | 358 | 460 | 349 |
-query87.tpl | 137 | 118 | 188 |
-query77.tpl | 256 | 309 | 82 |
-query73.tpl | 72 | 60 | 36 |
-query84.tpl | 74 | 49 | 6 |
-query54.tpl | 257 | 219 | 159 |
-query55.tpl | 82 | 63 | 37 |
-query56.tpl | 114 | 81 | 55 |
-query2.tpl | FAILED | 84 | 91 |
-query26.tpl | 87 | 58 | 78 |
-query40.tpl | 100 | 156 | 11 |
-query72.tpl | 491 | 2567 | 154 |
-query53.tpl | 89 | 77 | 45 |
-query79.tpl | 209 | 83 | 111 |
-query18.tpl | 128 | 69 | 29 |
-query13.tpl | 86 | 87 | 102 |
-query24.tpl | 474 | 730 | 162 |
-query4.tpl | FAILED | 1065 | 749 |
-query99.tpl | 69 | 63 | 18 |
-query68.tpl | 115 | 100 | 136 |
-query83.tpl | 76 | 48 | 6 |
-query61.tpl | 97 | 90 | 101 |
-query5.tpl | FAILED | 184 | 126 |
-query76.tpl | 104 | 73 | 68 |
+
+https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#power-test-parquet-format-100-gb-3
+
+![table 10](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_12.png)
 
 ### Throughput test, ORC format, 100GB
 
