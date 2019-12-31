@@ -238,6 +238,9 @@ q61.tpl | q42.tpl | q47.tpl | q35.tpl | 58  51  162  100 | 81  53  132  105 | 19
 q5.tpl | q39.tpl | q66.tpl | q88.tpl | 112  68  492  70 | 162  151  63  91 | 142  123  97  287 |
 q76.tpl | q74.tpl | q48.tpl | q49.tpl | 130  152  48  172 | 69  253  71  154 | 80  574  184  320 |
 
+https://github.com/stanislawbartkowski/mytpcds/wiki/TPC-BigData-Result-Tables#throughput-test-orc-format-100gb-3
+![table 11](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_13.png)
+
 ### Throughput test, Parquet format, 100GB
 
 Stream 1 | 2 | 3 | 4 | Hive | SparkSQL | BigSQL |
