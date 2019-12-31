@@ -761,6 +761,8 @@ q76.tpl | q74.tpl | q48.tpl | q49.tpl | 56  101  83  70 | 74  273  76  174 | 25 
 
 ### Throughput test, Parquet format, 100GB (2)
 
+<tablelabel table="8"/>
+
 Stream 1 | 2 | 3 | 4 | Hive 3.1 | SparkSQL 2.3.2 | BigSQL 6.0 |
  | -- | -- | -- | -- | -- | -- | -- |
 q96.tpl | q83.tpl | q56.tpl | q89.tpl | 45  77  97  84 | 46  65  104  83 | 24  16  139  136 |
