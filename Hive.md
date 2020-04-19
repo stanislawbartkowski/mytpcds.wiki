@@ -74,7 +74,7 @@ In order to run the queries in 'default' queue, comment out all QUEUE lines
 
 ### Query generator for QUALIFY
 
-Prepare hive.tpl file
+Prepare hive.tpl file and save in TPC/DS *v2.11.0rc2/query_templates* directory.
 ```
 define __LIMITA = "";
 define __LIMITB = "";
@@ -83,7 +83,7 @@ define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " usi
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
 
-Generate query
+Generate query, run the command in *tools* directory
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -sc 100
 
 Throughput test (4 streams)
