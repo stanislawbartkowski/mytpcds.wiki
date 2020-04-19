@@ -39,7 +39,16 @@ Steps performed to load data but the too.
 
 ### Test configuration
 
+> vi conn.rc<br>
+Make sure that line pointing to hive is undocumented. Review the other variables and adjust to your environment.
+```
+export ENV=env/hive
+```
+
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env/hive.rc
+> mkdir env<br>
+> cp env.templates/hive.rc env<br>
+>vi env/hive.rc<br>
 
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
@@ -49,6 +58,8 @@ DBPASSWORD | Database user password. | User password (if required). If Hive is n
 DBTYPE | hive | 
 QUEUE1/2/3 | Allows assigning a stream to yarn queue, used only during througput test | queue1/2/3  (look below)
 HIVEURL | URL string, symbol XX-XX should be a placeholder for database name |
+
+
 
 ### Explanation for QUEUE{N} parameter
 This parameter corresponds to STREAMNO variable. Allows assignment of the execution of a particular STREAMNO to Yarn queue. The value of STREAMNO variable is added to 'QUEUE' and matches the QUEUE{N} environment variable. If found then Hive is executed in corresponding Yarn queue (tez.queue.name property). If QUEUE{N} variable does not exist or STREAMNO is not specified then Hive is executed in default queue. This parameter should be set for TPC-DS Throughput Test. If not set then all streams are executed in a single queue reducing the parallelism level.
