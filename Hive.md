@@ -22,6 +22,11 @@ Make sure that user running the test is authorized to read and write in Hive *pe
 >create database perfdb;<br>
 >create database perfte;
 
+Prepare a temporary space for csv files.	
+```bash	
+hdfs dfs -mkdir /tmp/data	
+hdfs dfs -chmod 777 /tmp/data	
+```
 
 ## How databases are utilized by the tool
 
