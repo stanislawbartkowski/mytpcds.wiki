@@ -12,8 +12,17 @@ To run the test **beeline** command should be configured. Example.
 
 ## Kerberos
 Make sure that Kerberos ticker is obtained and valid before running the test.
+## Authorization
+Make sure that user running the test is authorized to read and write in Hive *perfte* and *perfdb* databases. Two strategies are possible<br>
+* As *hive* user create databases and grant the user administrative rights in the databases, recommended
+* Give the user full rights in all Hive
 
-## Create a database and user
+## Create a databases
+
+>create database perfdb;
+>create database perfte;
+
+## How databases are utilized by the tool
 
 Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. A user running the test should have the full authority on both databases.
 
