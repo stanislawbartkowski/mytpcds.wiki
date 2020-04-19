@@ -7,6 +7,11 @@ Hive is the part of Hadoop stack. The test was conducted on HortonWorks 2.6.5 an
 To run the test **beeline** command should be configured. Example.
 
 > beeline -u "jdbc:hive2://myhdp1.fyre.ibm.com:2181,myhdp3.fyre.ibm.com:2181,myhdp2.fyre.ibm.com:2181/;serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2"
+or <br>
+> beeline
+
+## Kerberos
+Make sure that Kerberos ticker is obtained and valid before running the test.
 
 ## Create a database and user
 
