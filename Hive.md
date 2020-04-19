@@ -22,24 +22,15 @@ Make sure that user running the test is authorized to read and write in Hive *pe
 >create database perfdb;<br>
 >create database perfte;
 
+
 ## How databases are utilized by the tool
 
-Create two databases, **perfte** is the staging database and the **perfdb** is used to store target tables in Parquet format. A user running the test should have the full authority on both databases.
+**perfte** is the staging database and the **perfdb** is used to store target tables in Parquet or ORC format. A user running the test should have the full authority on both databases.
 
-Steps performed to load data
+Steps performed to load data but the too.
 * Copy the csv file to HDFS /tmp/data 
-* Create external table in **perfte** database
+* Create external table in **perfte** database. The format is CSV text file.
 * Create target table in **perfdb** in Parquet format using Hive command: CREATE TABLE .. AS PARQUET AS SELECT .. 
-
-> create database perfdb;
-
->create database perfte;
-
-Prepare a temporary space for csv files.
-```bash
-hdfs dfs -mkdir /tmp/data
-hdfs dfs -chmod 777 /tmp/data
-```
 
 ### Test configuration
 
