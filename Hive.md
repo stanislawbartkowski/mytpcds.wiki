@@ -19,7 +19,7 @@ Make sure that user running the test is authorized to read and write in Hive *pe
 
 ## Create a databases
 
->create database perfdb;
+>create database perfdb;<br>
 >create database perfte;
 
 ## How databases are utilized by the tool
