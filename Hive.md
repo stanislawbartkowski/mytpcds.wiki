@@ -1,6 +1,6 @@
 ## Server installation
 
-Hive is the part of Hadoop stack. The test was conducted on HortonWorks 2.6.5 and 3.1.15.
+Hive is the part of Hadoop stack. The test was conducted on HortonWorks 2.6.5 and 3.1.5.
 
 ## Client setup
 
