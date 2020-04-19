@@ -40,6 +40,7 @@ Steps performed to load data but the too.
 ### Test configuration
 
 > vi conn.rc<br>
+
 Make sure that line pointing to hive is undocumented. Review the other variables and adjust to your environment.
 ```
 export ENV=env/hive
