@@ -69,7 +69,7 @@ DROP TABLE
 > cp env.templates/netezza.rc env
 > vi env/netezza.rc<br> 
 
-https://github.com/stanislawbartkowski/mytpcds/blob/master/env/netezza.rc
+https://github.com/stanislawbartkowski/mytpcds/blob/master/env.templates/netezza.rc
 
 Parameter | Description | Default value
 | ------------- |:-------------:| -----:|
