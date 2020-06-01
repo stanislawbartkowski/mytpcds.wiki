@@ -65,6 +65,10 @@ PERFDB.ADMIN(PERF)=> drop table x;
 DROP TABLE
 ```
 ## Test configuration.
+> mkdir env<br>
+> cp env.templates/netezza.rc env
+> vi env/netezza.rc<br> 
+
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env/netezza.rc
 
 Parameter | Description | Default value
