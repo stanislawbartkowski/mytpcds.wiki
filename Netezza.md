@@ -77,7 +77,7 @@ DBTYPE | netezza |
 
 ## Query generator for QUALIFY
 
-Prepare netazza.tpl file
+Prepare netezza.tpl file
 ```
 define __LIMITA = "";
 define __LIMITB = "";
