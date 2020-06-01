@@ -4,7 +4,7 @@
 
 The test was conducted against Netezza/NPS Emulator, not real Netezza appliance. The Netezza Emulator and client software can be found http://www-01.ibm.com/support/docview.wss?uid=swg21674147.
 
-Keep in mind that Netezza is sunset now. The current IBM offering for datawarehousing and analytics is IIAS. More information: http://www-01.ibm.com/support/docview.wss?uid=swg21674147. 
+Keep in mind that Netezza is sunset now. The current IBM offering for data warehousing and analytics is IIAS. More information: http://www-01.ibm.com/support/docview.wss?uid=swg21674147. 
 
 ## Server
 http://dwgeek.com/install-vmware-player-netezza-emulator.html/
@@ -25,7 +25,7 @@ drwxr-xr-x. 3 root  root  4096 12-05 14:05 licenses
 drwxr-xr-x. 4 10507 12009 4096 2014-09-20  sys
 drwxr-xr-x. 2 10507 12009 4096 2014-09-20  tmp
 ```
-For data loading and test running, nzsql and nzload commands are used. The simplest way to have them accesible is to a   make soft links in /usr/local/bin directory.
+For data loading and test running, nzsql and nzload commands are used. The simplest way to have them accessible is to a   make soft links in /usr/local/bin directory.
 ```
 lrwxrwxrwx.   1 root root       24 12-05 16:09 nzload -> /usr/local/nz/bin/nzload
 lrwxrwxrwx.   1 root root       23 12-05 14:44 nzsql -> /usr/local/nz/bin/nzsql
@@ -40,7 +40,7 @@ grant all admin in perfdb.all to perf;
 grant all  on perfdb to perf;
 ```
 ### Test connection
-Make sure that the connection is working. Here the host name where Netezza emulator is installed is **netezza**. Make suer that user **perf** has full rights upon **perfdb** database.
+Make sure that the connection is working. Here the hostname where Netezza emulator is installed is **netezza**. Make sure that user **perf** has full rights upon **perfdb** database.
 ```bash
 nzsql -h netezza -U perf -pw secret perfdb
 
