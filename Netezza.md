@@ -66,7 +66,7 @@ DROP TABLE
 ```
 ## Test configuration.
 > mkdir env<br>
-> cp env.templates/netezza.rc env
+> cp env.templates/netezza.rc env<br>
 > vi env/netezza.rc<br> 
 
 https://github.com/stanislawbartkowski/mytpcds/blob/master/env.templates/netezza.rc
