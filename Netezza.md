@@ -76,6 +76,8 @@ DBUSER | Netezza database user | perf
 DBPASSWORD | Netezza user password | secret
 DBHOST | Netezza Emulator host name | netezza
 DBTYPE | netezza |
+DBURL | JDBC URL | "jdbc:netezza://$DBHOST:5480/$DBNAME"
+JAVADRIVER | JDBC driver jar file | /usr/local/nz/lib/nzjdbc3.jar
 
 ## Query generator for QUALIFY
 
