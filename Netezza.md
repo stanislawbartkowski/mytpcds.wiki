@@ -11,7 +11,7 @@ http://dwgeek.com/install-vmware-player-netezza-emulator.html/
 
 ### Netezza client software
 
-Install the Netezza client, after a standard installation, the directory structure should be like:
+Install the Netezza client. The directory structure should follow:
 ```
 ll /usr/local/nz
 
@@ -81,7 +81,7 @@ JAVADRIVER | JDBC driver jar file | /usr/local/nz/lib/nzjdbc3.jar
 
 ## Query generator for QUALIFY
 
-Prepare netezza.tpl file
+Prepare query_templates/netezza.tpl file
 ```
 define __LIMITA = "";
 define __LIMITB = "";
