@@ -1,10 +1,8 @@
-# Netezza, NPS
+# Netezza, IPS
 
 ## Netezza server installation
 
-The test was conducted against Netezza/NPS Emulator, not real Netezza appliance. The Netezza Emulator and client software can be found http://www-01.ibm.com/support/docview.wss?uid=swg21674147.
-
-Keep in mind that Netezza is sunset now. The current IBM offering for data warehousing and analytics is IIAS. More information: http://www-01.ibm.com/support/docview.wss?uid=swg21674147. 
+The test was conducted against Netezza/IPS Emulator, not real Netezza/IPS appliance. The Netezza Emulator and client software can be found http://www-01.ibm.com/support/docview.wss?uid=swg21674147.
 
 ## Server
 http://dwgeek.com/install-vmware-player-netezza-emulator.html/
