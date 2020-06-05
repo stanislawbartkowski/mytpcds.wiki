@@ -28,7 +28,7 @@ For data loading and test running, nzsql and nzload commands are used. The simpl
 lrwxrwxrwx.   1 root root       24 12-05 16:09 nzload -> /usr/local/nz/bin/nzload
 lrwxrwxrwx.   1 root root       23 12-05 14:44 nzsql -> /usr/local/nz/bin/nzsql
 ```
-### Prepare performance database
+### Prepare benchmark database
 
 As Netezza admin create a separate database and user to run TPC test. The database is **perfdb** and U/P **perf/secret**
 ```sql
@@ -89,9 +89,26 @@ define __LIMITC = " limit %d";
 define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
-Command:
-
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/netezzaqueries -DIALECT netezza -QUALIFY Y
+In *run.sh* uncomment **./tpc.sh queryqualification** line and comment out all others **./tpc.sh** lines.<br>
+> ./run.sh
+```
+....
+/home/perf/v2.11.0rc2/query_templates/query9.tpl replace RC.2 => 122840
+/home/perf/v2.11.0rc2/query_templates/query9.tpl replace RC.3 => 56580
+/home/perf/v2.11.0rc2/query_templates/query9.tpl replace RC.4 => 10097
+/home/perf/v2.11.0rc2/query_templates/query9.tpl replace RC.5 => 165306
+/tmp/tmp.xTMoVfIRwh
+qgen2 Query Generator (Version 2.11.0)
+Copyright Transaction Processing Performance Council (TPC) 2001 - 2019
+Parsed 99 templates
+/tmp/tmp.xTMoVfIRwh
+PASSED
+```
+Verify query directory.<br>
+> ls ../v2.11.0rc2/work/netezzaqueries/<br>
+```
+query_0.sql
+```
 
 ## QUALIFY
 
