@@ -28,10 +28,10 @@ Catalog remote node and database. Example assuming *host:thinkde*, *port:50000*,
 
 >db2 catalog database perfdb at node thinkde
 
-On node where DB2 is installed create a user perf. The user should have LOAD authority on database.
+On node where DB2 is installed create a user perf. The user should have LOAD authority on the database.
 > db2 "GRANT LOAD ON DATABASE TO USER  PERF"
 
-The standard db2inst1 user can be used as well. 
+The standard db2inst1 user can be used as well, in this case not necessary to grant any additional privileges.
 
 Verify connection
 
@@ -84,8 +84,9 @@ define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " usi
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
 
-Generate query
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/db2queries -DIALECT db2 -sc 100
+Generate qualification queries, https://github.com/stanislawbartkowski/mytpcds#qualify-queries<br>
+* Uncomment *./tpc.sh queryqualification* line
+* ./run.sh
 
 ### Queries for Througput test
 
