@@ -62,6 +62,8 @@ DBUSER | Database username | perf
 DBPASSWORD | Database user password | secret
 CLIENT | Qualifier for LOAD command. If set as **client** then data is loaded from the client host, not server | client
 DBTYPE | db2 |
+DBURL | JDBC URL string | "jdbc:db2://thinkde:50000/$DBNAME"
+JAVADRIVER | JDBC driver jar file path | /home/db2inst1/sqllib/java/db2jcc4.jar
 <br>
 
 ### DB2 transaction log issue during data loading
