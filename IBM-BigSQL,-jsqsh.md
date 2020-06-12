@@ -75,12 +75,20 @@ STOREDAS | Data format | stored as parquet<br>stored as orc
 
 ### Qualify test
 
-https://github.com/stanislawbartkowski/mytpcds/blob/master/README.md#qualify-test<br>
+Create *jsqsh.tpl* file
+```
+define __LIMITA = "";
+define __LIMITB = "";
+define __LIMITC = " fetch first %d rows only";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+<br>
+Prepare qualification queries.<br>
+* run.sh file, uncomment ./tpc.sh queryqualification
 
-https://github.com/stanislawbartkowski/mytpcds/wiki/DB2#query-generator-for-qualify
-
-Generate queries.<br>
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/jsqshqueries -DIALECT db2<br>
+> ./run.sh
+<br>
 
 Generate qualify data<br>
 > ./dsdgen -dir ../work/data 
