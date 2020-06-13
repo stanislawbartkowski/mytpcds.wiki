@@ -77,6 +77,9 @@ STOREDAS | Data format | stored as parquet<br>stored as orc
 BigSQL allows only a single database *bigsql*. The "database" in BigSQL is DB2 schema. The schema used by *mytpcds* is specified by *SCHEMA* variable. The user running the test should be granted full authority in *SCHEMA*. Assuming schema *perfbs* and user *perf*, the following policy is assigning required privileges.<br>
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Zrzut%20ekranu%20z%202020-06-13%2010-59-00.png)
 
+<br>
+Temporary space *HDFSPATH* is used for loading the data. The *HDFSPATH* directory should be created and the user running the test should have read/write access to it.
+<br>
 ### Qualify test
 
 Create *jsqsh.tpl* file
