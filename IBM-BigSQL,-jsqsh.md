@@ -80,6 +80,8 @@ BigSQL allows only a single database *bigsql*. The "database" in BigSQL is DB2 s
 <br>
 Temporary space *HDFSPATH* is used for loading the data. The *HDFSPATH* directory should be created and the user running the test should have read/write access to it.
 <br>
+<br>
+If impersonation is not enabled, *bigsql* user should have yarn *submit* authority over *root.default* queue.
 ### Qualify test
 
 Create *jsqsh.tpl* file
