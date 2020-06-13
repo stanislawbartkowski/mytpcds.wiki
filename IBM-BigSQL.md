@@ -1,5 +1,10 @@
 ### Server configuration
 
+# This feature is not maintained any longer 
+Use https://github.com/stanislawbartkowski/mytpcds/wiki/IBM-BigSQL,-jsqsh instead
+
+# BigSQL/ db2 command line
+
 IBM BigSQL is the powerful SQL engine for Hadoop. The test was conducted on HDP 2.6.5 and IBM BigSQL 5.0.3 and HDP 3.1/IBM BigSQL 6.0
 
 ### Client installation
