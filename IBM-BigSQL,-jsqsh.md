@@ -73,6 +73,10 @@ DTYPE | Identifier | jsqsh
 HDFSPATH | HDFS temporary directory used for data loading | /tmp/data
 STOREDAS | Data format | stored as parquet<br>stored as orc
 
+### Test preparation
+BigSQL allows only a single database *bigsql*. The "database" in BigSQL is DB2 schema. The schema used by *mytpcds* is specified by *SCHEMA* variable. The user running the test should be granted full authority in *SCHEMA*. Assuming schema *perfbs* and user *perf*, the following policy is assigning required privileges.<br>
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Zrzut%20ekranu%20z%202020-06-13%2010-59-00.png)
+
 ### Qualify test
 
 Create *jsqsh.tpl* file
