@@ -17,6 +17,10 @@ Make sure that user running the test is authorized to read and write in Hive *pe
 * As *hive* user create databases and grant the user administrative rights in the databases, recommended
 * Give the user full rights in all Hive
 
+## RunQueries client
+### Without Kerberos
+
+
 ## Create a databases
 
 >create database perfdb;<br>
