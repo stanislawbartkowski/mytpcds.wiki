@@ -71,6 +71,7 @@ Hive JDBC connection requires more attention because the Kerberos authentication
 <br>
 > cd HadoopAuth<br>
 > mvn clean package<br>
+
 Verify:<br>
 > ll target
 ```
