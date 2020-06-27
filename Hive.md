@@ -64,7 +64,7 @@ HIVEURL | URL string, symbol XX-XX should be a placeholder for database name | I
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
 | JAVADRIVER | Hive JDBC standalone client | /usr/hdp/current/hive-client/jdbc/hive-jdbc-3.1.0.3.1.0.0-78-standalone.jar
-| DBURL | JDBC URL string, instead of XX-XX use direct database name | jdbc:hive2://mdp1.sb.com:2181,mdp2.sb.com:2181,mdp3.sb.com:2181/perfb;serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2"
+| DBURL | JDBC URL string, instead of XX-XX use direct database name | jdbc:hive2://mdp1.sb.com:2181,mdp2.sb.com:2181,mdp3.sb.com:2181/perfb;serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2
 | DBPASSWORD | Password | XXXXXX
 ### RunQueries client with Kerberos authentication
 Hive JDBC connection requires more attention because the Kerberos authentication cannot be included in the URL string. In Java code, Hadoop/Kerberos authentication is required before connection. The additional simple module is provided to accomplish this.
@@ -86,9 +86,10 @@ maven-status
 ```
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
-| JAVADRIVER | Hive JDBC standalone client | /usr/hdp/current/hive-client/jdbc/hive-jdbc-3.1.0.3.1.0.0-78-standalone.jar
-| DBURL | JDBC URL string, instead of XX-XX use direct database name | jdbc:hive2://mdp1.sb.com:2181,mdp2.sb.com:2181,mdp3.sb.com:2181/perfb;serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2"
+| JAVADRIVER | Hive JDBC standalone client and Hadoop authentication module | /usr/hdp/current/hive-client/jdbc/hive-jdbc-3.1.0.3.1.0.0-78-standalone.jar:HadoopAuth/target/HadoopAuth-1.0-SNAPSHOT-jar-with-dependencies.jar
+| DBURL | JDBC URL string, instead of XX-XX use direct database name and include principal key | jdbc:hive2://mdp1.sb.com:2181,mdp2.sb.com:2181,mdp3.sb.com:2181/perfdb;serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2;principal=hive/_HOST@CENTOS.COM.REALM
 | DBPASSWORD | Ignored but cannot be empty, use X | X
+| RUNQUERYPAR | Additional parameter telling RunQuery to load HadoopAuth and authenticate before making connection |  -hadoopKerberos
 
 ### Explanation for QUEUE{N} parameter
 This parameter corresponds to STREAMNO variable. Allows assignment of the execution of a particular STREAMNO to Yarn queue. The value of STREAMNO variable is added to 'QUEUE' and matches the QUEUE{N} environment variable. If found then Hive is executed in corresponding Yarn queue (tez.queue.name property). If QUEUE{N} variable does not exist or STREAMNO is not specified then Hive is executed in default queue. This parameter should be set for TPC-DS Throughput Test. If not set then all streams are executed in a single queue reducing the parallelism level.
