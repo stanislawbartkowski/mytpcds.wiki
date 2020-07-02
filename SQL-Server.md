@@ -47,3 +47,29 @@ x
 1> drop table x;
 2> go
 ```
+## Test configuration
+Copy templates<br>
+> cp env.templates/mssql.rc env<br>
+Configure env/mssql.rc<br>
+
+Parameter | Description | Default value
+| ------------- | ------------- | ----- |
+DBNAME | TCP/DS database name | perfdb
+DBUSER | Database username | perf
+DBPASSWORD | Database user password | secret123?
+DBTYPE | Database identifier | mssql
+DBPORT | Database connection port | 5443
+DBURL | JDBC URL string | "jdbc:sqlserver://$DBHOST;databaseName=$DBNAME"
+JAVADRIVER | JDBC driver file path | /opt/"sqljdbc_8.2\enu"/mssql-jdbc-8.2.2.jre8.jar 
+<br>
+In *conn.rc* file uncomment *mssql* line<br>
+```
+...........
+#export ENV=env/netezza
+#export ENV=env/derby
+#export ENV=env/jsqsh
+export ENV=env/mssql
+
+```
+
+
