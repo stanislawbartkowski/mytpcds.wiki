@@ -25,6 +25,7 @@ Connect as *SA* user
 > grant control to perf<br>
 <br>
 Make sure that user can connect and has full control in *perfdb* database.
+
 > sqlcmd -S tcp:thinkde,1433 -U perf -d perfdb -P secret123?<br>
 <br>
 
