@@ -53,7 +53,7 @@ DB20000I  The SQL command completed successfully.
 
 ### Test configuration
 
-https://github.com/stanislawbartkowski/mytpcds#tpc-ds-preparation<br>
+https://github.com/stanislawbartkowski/mytpcds/blob/master/env.templates/db2.rc<br>
 
 Parameter | Description | Default value
 | ------------- | ------------- | ----- |
