@@ -16,6 +16,7 @@ Test the connection from command line<br>
 Install JDBC driver<br>
 https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15<br>
 Unpack Java JDBC driver in */opt* directory making it accessible by application.
+
 ### Prepare TPC/DS database
 Connect as *SA* user 
 > create database perfdb<br>
@@ -66,7 +67,8 @@ DBPORT | Database connection port | 5443
 DBURL | JDBC URL string | "jdbc:sqlserver://$DBHOST;databaseName=$DBNAME"
 JAVADRIVER | JDBC driver file path | /opt/"sqljdbc_8.2\enu"/mssql-jdbc-8.2.2.jre8.jar 
 <br>
-In *conn.rc* file uncomment *mssql* line<br>
+In __conn.rc__ file uncomment *mssql* line<br>
+
 ```
 ...........
 #export ENV=env/netezza
