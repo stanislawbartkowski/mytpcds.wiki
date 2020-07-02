@@ -15,7 +15,8 @@ Test the connection from command line<br>
 
 Install JDBC driver<br>
 https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15<br>
-Unpack Java JDBC driver in */opt* directory making it accessible by application.
+
+Unpack Java JDBC driver in */opt* directory making it accessible by the application.
 
 ### Prepare TPC/DS database
 Connect as *SA* user 
@@ -26,6 +27,7 @@ Connect as *SA* user
 > grant alter to perf<br>
 > grant control to perf<br>
 <br>
+
 Make sure that user can connect and has full control in *perfdb* database.
 
 > sqlcmd -S tcp:thinkde,1433 -U perf -d perfdb -P secret123?<br>
@@ -67,7 +69,8 @@ DBPORT | Database connection port | 5443
 DBURL | JDBC URL string | "jdbc:sqlserver://$DBHOST;databaseName=$DBNAME"
 JAVADRIVER | JDBC driver file path | /opt/"sqljdbc_8.2\enu"/mssql-jdbc-8.2.2.jre8.jar 
 <br>
-In __conn.rc__ file uncomment *mssql* line<br>
+
+In *conn.rc* file, uncomment *mssql* line<br>
 
 ```
 ...........
