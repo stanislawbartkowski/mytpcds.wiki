@@ -29,7 +29,7 @@ Make sure that user can connect and has full control in *perfdb* database.
 
 > sqlcmd -S tcp:thinkde,1433 -U perf -d perfdb -P secret123?<br>
 <br>
-{{{
+```
 1> create table x (x int);
 2> go
 1> insert into x values(1);
@@ -45,4 +45,4 @@ x
 (1 rows affected)
 1> drop table x;
 2> go
-}}}
+```
