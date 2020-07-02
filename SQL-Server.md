@@ -80,5 +80,21 @@ In *conn.rc* file, uncomment *mssql* line<br>
 export ENV=env/mssql
 
 ```
+### Prepare Validation Queries or Performance Queries
 
+In *run.sh* launching script, uncomment *querystreams* or *queryqualification*
+```
+#./tpc.sh querystreams 
+#./tpc.sh queryqualification
+```
+### Test connection
+In *run.sh*, uncomment *testconnect* and run<br>
 
+> ./run.sh 
+```
+Connecting to jdbc:sqlserver://thinkde;databaseName=perfdb
+Log info
+INFO: User: perf, password: XXXX
+PASSED
+```
+```
