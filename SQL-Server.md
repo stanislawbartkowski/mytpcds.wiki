@@ -1,0 +1,30 @@
+## SQL Server
+
+### Database installation
+
+https://hub.docker.com/_/microsoft-mssql-server<br>
+
+Example to launch docker container<br>
+> docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=topsecret' -p 1433:1433 -d mcr.microsoft.com/mssql/server:2019-latest
+
+### Client software
+https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup-tools?view=sql-server-ver15<br>
+Make sure that *sqlcmd* and *bcp* utilities are on the *PATH*.<bt>
+Test the connection from command line<br>
+> sqlcmd -S tcp:thinkde,1433 -U SA
+
+JDBC driver<br>
+https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15<br>
+Unpack Java JDBC driver in */opt* directory making it accessible by application.
+### Prepare TPC/DS database
+Connect as *SA* user 
+> create database perfdb<br>
+> create login perf with password='secret123?'<br>
+> CREATE USER perf FOR LOGIN perf<br>
+> grant alter to perf<br>
+> grant control to perf<br>
+<br>
+Make sure that user can connect and has full control in *perfdb* database.
+> sqlcmd -S tcp:thinkde,1433 -U perf -d perfdb -P secret123?<br>
+<br>
+
