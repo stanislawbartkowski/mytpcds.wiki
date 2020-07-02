@@ -13,7 +13,7 @@ Make sure that *sqlcmd* and *bcp* utilities are on the *PATH*.<bt>
 Test the connection from command line<br>
 > sqlcmd -S tcp:thinkde,1433 -U SA
 
-JDBC driver<br>
+Install JDBC driver<br>
 https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15<br>
 Unpack Java JDBC driver in */opt* directory making it accessible by application.
 ### Prepare TPC/DS database
