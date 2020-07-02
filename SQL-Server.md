@@ -20,7 +20,7 @@ Unpack Java JDBC driver in */opt* directory making it accessible by application.
 Connect as *SA* user 
 > create database perfdb<br>
 > create login perf with password='secret123?'<br>
-> use perfdb
+> use perfdb<br>
 > CREATE USER perf FOR LOGIN perf<br>
 > grant alter to perf<br>
 > grant control to perf<br>
