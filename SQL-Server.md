@@ -21,7 +21,7 @@ Connect as *SA* user
 > create database perfdb<br>
 > create login perf with password='secret123?'<br>
 > use perfdb<br>
-> CREATE USER perf FOR LOGIN perf<br>
+> create user perf for login perf<br>
 > grant alter to perf<br>
 > grant control to perf<br>
 <br>
@@ -29,4 +29,20 @@ Make sure that user can connect and has full control in *perfdb* database.
 
 > sqlcmd -S tcp:thinkde,1433 -U perf -d perfdb -P secret123?<br>
 <br>
+{{{
+1> create table x (x int);
+2> go
+1> insert into x values(1);
+2> go
 
+(1 rows affected)
+1> select * from x;
+2> go
+x          
+-----------
+          1
+
+(1 rows affected)
+1> drop table x;
+2> go
+}}}
