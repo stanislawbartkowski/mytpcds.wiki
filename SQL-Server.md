@@ -97,4 +97,4 @@ Log info
 INFO: User: perf, password: XXXX
 PASSED
 ```
-```
+During *testconnection*, the *mytpcds* deploys also several supporting UDFs.<br>
