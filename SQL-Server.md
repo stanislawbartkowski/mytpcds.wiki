@@ -48,8 +48,12 @@ x
 2> go
 ```
 ## Test configuration
+https://github.com/stanislawbartkowski/mytpcds#tpc-ds-preparation<br>
+<br>
+
 Copy templates<br>
 > cp env.templates/mssql.rc env<br>
+
 Configure env/mssql.rc<br>
 
 Parameter | Description | Default value
