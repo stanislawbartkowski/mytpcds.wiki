@@ -41,7 +41,7 @@ Steps performed to load data but the too.
 
 > vi conn.rc<br>
 
-Make sure that line pointing to hive is undocumented. Review the other variables and adjust to your environment.
+Make sure that line enabling *hive* is uncommented. Review the other variables and adjust to your environment.
 ```
 export ENV=env/hive
 ```
