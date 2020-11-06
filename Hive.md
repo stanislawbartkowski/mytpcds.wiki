@@ -40,6 +40,7 @@ Steps performed to load data during the test.
 
 ### Test configuration
 
+> cp sh.templates/* . <br>
 > vi conn.rc<br>
 
 Make sure that line enabling *hive* is uncommented. Review the other variables and adjust to your environment.
