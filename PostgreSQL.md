@@ -41,7 +41,7 @@ KILLINTERVAL | Time interval to kill threads owning out of time queries | "5 min
 
 ### Query generator for QUALIFY
 
-Prepare postgresql.tpl file
+Prepare postgresql.tpl file in *query_template* directory.
 ```
 define __LIMITA = "";
 define __LIMITB = "";
