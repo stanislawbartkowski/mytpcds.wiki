@@ -41,7 +41,7 @@ KILLINTERVAL | Time interval to kill threads owning out of time queries | "5 min
 
 ### Query generator for QUALIFY
 
-Prepare postgresql.tpl file in *query_template* directory.
+Prepare *psql.tpl* file in *query_template* directory.
 ```
 define __LIMITA = "";
 define __LIMITB = "";
@@ -49,8 +49,35 @@ define __LIMITC = " limit %d";
 define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
-Generate queries
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/psqlqueries -DIALECT postgresql -QUALIFY Y
+Generate qualified queries.<br>
+
+https://github.com/stanislawbartkowski/mytpcds#qualify-queries
+
+Uncomment in run.sh.<br>
+```
+./tpc.sh queryqualification
+```
+Run.<br>
+
+> ./run.sh
+```
+...................
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace YEAR => 1999
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace SDATE => 1999-02-22
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.1 => Sports
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.2 => Books
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.3 => Home
+/tmp/tmp.JXknpzZf1y
+/home/sb/v2.13.0rc1//query_templates/query99.tpl replace DMS => 1200
+/tmp/tmp.JXknpzZf1y
+qgen2 Query Generator (Version 2.13.0)
+Copyright Transaction Processing Performance Council (TPC) 2001 - 2020
+Parsed 99 templates
+/tmp/tmp.JXknpzZf1y
+PASSED
+
+```
+
 
 ### QUALIFY Test
 
