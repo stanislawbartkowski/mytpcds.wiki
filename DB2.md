@@ -64,6 +64,7 @@ CLIENT | Qualifier for LOAD command. If set as **client** then data is loaded fr
 DBTYPE | db2 |
 DBURL | JDBC URL string | "jdbc:db2://thinkde:50000/$DBNAME"
 JAVADRIVER | JDBC driver jar file path | /home/db2inst1/sqllib/java/db2jcc4.jar
+SCHEMA | Optional, if defined then data is loaded into schema | PERFDB
 <br>
 
 ### DB2 transaction log issue during data loading
@@ -89,6 +90,24 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 Generate qualification queries, https://github.com/stanislawbartkowski/mytpcds#qualify-queries<br>
 * Uncomment *./tpc.sh queryqualification* line
 * ./run.sh
+```
+home/sb/v2.13.0rc1//query_templates/query97.tpl replace DMS => 1200
+/tmp/tmp.6FtMpVCq8r
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace YEAR => 1999
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace SDATE => 1999-02-22
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.1 => Sports
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.2 => Books
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.3 => Home
+/tmp/tmp.6FtMpVCq8r
+/home/sb/v2.13.0rc1//query_templates/query99.tpl replace DMS => 1200
+/tmp/tmp.6FtMpVCq8r
+qgen2 Query Generator (Version 2.13.0)
+Copyright Transaction Processing Performance Council (TPC) 2001 - 2020
+Parsed 99 templates
+/tmp/tmp.6FtMpVCq8r
+PASSED
+
+```
 
 ### Queries for Throughput test
 
