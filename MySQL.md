@@ -80,10 +80,13 @@ DBNAME | Database name| perfdb
 DBUSER | Database user | perf
 DBPASSWORD | Database user password | secret
 DBTYPE | mysql
+DBURL| JDBC URL | jdbc:mysql://$DBHOST:$DBPORT/$DBNAME
+JAVADRIVER | JDBC jar driver | /usr/share/java/mysql-connector-java.jar
+
 
 ### Query generator for QUALIFY
 
-Prepare mysql.tpl file
+Prepare mysql.tpl file in *query_templates* directory.
 ```
 define __LIMITA = "";
 define __LIMITB = "";
@@ -91,10 +94,33 @@ define __LIMITC = " limit %d";
 define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
-Generate queries
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/mysqlqueries -DIALECT mysql -sc 100
+Generate qualified queries.<br>
 
-### Queries for POWER
+Uncomment line in *run.sh* script file.<br>
+```
+#./tpc.sh querystreams 
+./tpc.sh queryqualification
+#./tpc.sh test
+#./tpc.sh removedata
+#./tpc.sh createtables
+```
+> ./run.sh<br>
+```
+............
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.2 => Books
+/home/sb/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.3 => Home
+/tmp/tmp.oXb7Fk3F4i
+/home/sb/v2.13.0rc1//query_templates/query99.tpl replace DMS => 1200
+/tmp/tmp.oXb7Fk3F4i
+qgen2 Query Generator (Version 2.13.0)
+Copyright Transaction Processing Performance Council (TPC) 2001 - 2020
+Parsed 99 templates
+/tmp/tmp.oXb7Fk3F4i
+PASSED
+```
+
+
+### Queries for POWER test
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/mysqlqueries -DIALECT mysql -sc 100
 
 ### QUALIFY
