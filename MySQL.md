@@ -79,7 +79,8 @@ Parameter | Description | Default value
 DBNAME | Database name| perfdb
 DBUSER | Database user | perf
 DBPASSWORD | Database user password | secret
-DBTYPE | mysql
+DBTYPE | | mysql
+DBPORT | Connection port | 3306
 DBURL| JDBC URL | jdbc:mysql://$DBHOST:$DBPORT/$DBNAME
 JAVADRIVER | JDBC jar driver | /usr/share/java/mysql-connector-java.jar
 
@@ -96,7 +97,7 @@ define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using t
 ```
 Generate qualified queries.<br>
 
-Uncomment line in *run.sh* script file.<br>
+Uncomment *queryqualification* line in *run.sh* script file.<br>
 ```
 #./tpc.sh querystreams 
 ./tpc.sh queryqualification
