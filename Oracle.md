@@ -3,7 +3,6 @@
 One needs an Oracle instance to run the test. A possible option is a Docker version of Oracle.<br>
 Download Oracle zip image. For Oracle 18.3 **LINUX.X64_180000_db_home.zip** file.
 
-https://www.oracle.com/technetwork/database/enterprise-edition/downloads/oracle18c-linux-180000-5022980.html<br>
 https://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html
 
 Read the description :
