@@ -85,9 +85,14 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/oracle.rc
 
 Parameter | Description | Default value
 | ------------- |:-------------:| -----:|
-DBNAME | Not used | XX
-URL | Connection string for sqlplus | URL="perf/secret@//thinkde:1521/ORCLPDB1"
-DBTYPE | oracle
+DBNAME |  | ORCLPDB1
+DBUSER | | perf
+DBPASSWORD | | secret
+DBHOST | | tedious-inf
+URL | Connection string for sqlplus | "$DBUSER/$DBPASSWORD@//$DBHOST:1521/$DBNAME"
+JAVADRIVER | | /usr/lib/oracle/19.3/client64/lib/ojdbc8.jar
+DBURL | JDBC URL string | "jdbc:oracle:thin:@$DBHOST:1521/$DBNAME"
+DBTYPE | | oracle 
 
 ### Query generator for QUALIFY
 
