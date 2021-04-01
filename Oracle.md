@@ -104,8 +104,36 @@ define __LIMITC = " ) where rownum <= %d";
 define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
-Generate queries
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/oraclequeries -DIALECT oracle -QUALIFY Y
+
+Generate qualification queries: https://github.com/stanislawbartkowski/mytpcds#qualify-queries
+
+In *run.sh*, uncomment *queryqualification* line.
+```
+#./tpc.sh querystreams 
+pc.sh queryqualification
+#./tpc.sh test
+```
+
+> ./run.sh<br>
+```
+...
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query97.tpl replace DMS => 1200
+/tmp/tmp.TbvB1Y6JIv
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace YEAR => 1999
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace SDATE => 1999-02-22
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.1 => Sports
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.2 => Books
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.3 => Home
+/tmp/tmp.TbvB1Y6JIv
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query99.tpl replace DMS => 1200
+/tmp/tmp.TbvB1Y6JIv
+qgen2 Query Generator (Version 2.13.0)
+Copyright Transaction Processing Performance Council (TPC) 2001 - 2020
+Parsed 99 templates
+/tmp/tmp.TbvB1Y6JIv
+PASSED
+
+```
 
 ### QUALIFY
 
