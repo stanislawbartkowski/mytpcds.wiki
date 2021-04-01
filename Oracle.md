@@ -48,17 +48,17 @@ https://www.oracle.com/technetwork/database/database-technologies/instant-client
 
 Make sure that connection is working, assuming  *thinkde* hostname and password **oracle**
 
->sqlplus sys/oracle@//thinkde:1521/ORCLCDB as sysdba
+>sqlplus sys/oracle@//thinkde:1521/ORCLPDB1 
 
 ### Prepare performance database/schema
 
->create user c##perf identified by secret;
+>create user perf identified by secret;
 
-> GRANT ALL PRIVILEGES TO c##perf;
+> GRANT ALL PRIVILEGES TO perf;
 
 Check that user **perf** can connect and execute queries.
 
->sqlplus c##perf/secret@//thinkde:1521/ORCLCDB
+>sqlplus perf/secret@//thinkde:1521/ORCLPDB1
 
 ```sql
 SQL> create table x (x int);
@@ -86,7 +86,7 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/env/oracle.rc
 Parameter | Description | Default value
 | ------------- |:-------------:| -----:|
 DBNAME | Not used | XX
-URL | Connection string for sqlplus | URL="c##perf/secret@//thinkde:1521/ORCLCDB"
+URL | Connection string for sqlplus | URL="perf/secret@//thinkde:1521/ORCLPDB1"
 DBTYPE | oracle
 
 ### Query generator for QUALIFY
