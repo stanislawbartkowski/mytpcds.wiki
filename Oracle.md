@@ -53,7 +53,9 @@ Make *sqlldr* tool available in *PATH*.<br>
 
 Make sure that connection is working, assuming  *thinkde* hostname and password **oracle**
 
->sqlplus sys/oracle@//thinkde:1521/ORCLPDB1 
+>sqlplus sys/oracle@//thinkde:1521/ORCLPDB1<br>
+
+>sqlplus system/oracle@//thinkde:1521/ORCLPDB1<br>
 
 ### Prepare performance database/schema
 
