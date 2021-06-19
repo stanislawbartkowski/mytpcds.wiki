@@ -121,5 +121,5 @@ In DB2 all queries are executable. Test coverage is 100%
 | QUALIFY | RESULT
 | ---- | ----- |
 | SQL coverage | 100 %
-| Qualify test | MATCHES 74<br>DIFFER 25
+| Qualify test | MATCHES 79<br>DIFFER 20
 
