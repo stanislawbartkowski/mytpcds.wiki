@@ -14,7 +14,7 @@ Check remote connection (server host name is thinkde)
 
 ### Prepare performance database and user
 
-> CREATE USER perf WITH PASSWORD 'secret';
+> CREATE USER perf WITH PASSWORD 'secret';<br>
 > CREATE DATABASE perfdb WITH OWNER=perf;
 
 Make sure that the user **perf** can connect and create tables.
