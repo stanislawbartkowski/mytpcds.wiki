@@ -116,10 +116,8 @@ PASSED
 
 ### QUALIFY
 
-In DB2 all queries are executable. Test coverage is 100%
-
 | QUALIFY | RESULT
 | ---- | ----- |
-| SQL coverage | 100 %
+| SQL coverage | 99 queries
 | Qualify test | MATCHES 91<br>DIFFER 8
 
