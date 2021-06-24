@@ -110,4 +110,11 @@ Log info
 INFO: User: perf, password: XXXX
 PASSED
 ```
-During *testconnection*, the *mytpcds* deploys also several supporting UDFs.<br>
+In *test* job, the *mytpcds* deploys also several supporting UDFs.<br>
+
+### QUALIFY
+
+| QUALIFY | RESULT
+| ---- | ----- |
+| SQL coverage | 93 queries
+| Qualify test | MATCHES 70<br>DIFFER 23<br>FAILED 6
