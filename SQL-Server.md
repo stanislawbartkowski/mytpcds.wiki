@@ -54,6 +54,18 @@ x
 https://github.com/stanislawbartkowski/mytpcds#tpc-ds-preparation<br>
 <br>
 
+## MS SqlServer dialect template
+
+> cd query_templates<br>
+> vi mssql.tpl<br>
+```
+define __LIMITA = "";
+define __LIMITB = "top %d";
+define __LIMITC = "";
+define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
+```
+<br>
 Copy templates<br>
 > cp env.templates/mssql.rc env<br>
 
