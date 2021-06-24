@@ -66,7 +66,8 @@ define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " usi
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
 <br>
-Copy templates<br>
+Copy access template<br>
+
 > cp env.templates/mssql.rc env<br>
 
 Configure env/mssql.rc<br>
