@@ -12,10 +12,9 @@ To run the test *beeline* command will be used. Make sure that *beeline* is runn
 
 ## Kerberos environment
 Make sure that Kerberos ticket is obtained and valid before running the test.
+
 ## Authorization
-Make sure that user running the test is authorized to read and write in Hive *perfte* and *perfdb* databases. Two strategies are possible<br>
-* As *hive* user create databases and grant the user administrative rights in the databases, recommended
-* Give the user full rights in all Hive
+It is not recommended to run the user *hive* admin user. Create an additional user (*perf*) and grant the user the authority to read and write in *perfdb* and *pefrte* databases.
 
 ## Create a databases
 
