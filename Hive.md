@@ -29,13 +29,13 @@ hdfs dfs -chmod 777 /tmp/data
 
 ## How databases are utilized by the tool
 
-**perfte** is the staging database and the **perfdb** is used to store target tables in Parquet or ORC format. A user running the test should have the full authority on both databases.
+*perfte* is the staging database and the *perfdb* is used to store target tables in Parquet or ORC format. A user running the test should have full authority on both databases.
 
 Steps performed to load data during the test.
 
 * Copy the csv file to HDFS /tmp/data 
-* Create external table in **perfte** database. The format is CSV text file.
-* Create target table in **perfdb** in Parquet format using Hive command: CREATE TABLE .. AS PARQUET AS SELECT .. 
+* Create external table in *perfte* database. The format is CSV text file.
+* Create target table in *perfdb* in Parquet format using Hive command: CREATE TABLE .. AS PARQUET AS SELECT .. 
 
 ### Test configuration
 
