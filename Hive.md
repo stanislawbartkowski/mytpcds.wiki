@@ -129,8 +129,34 @@ define _BEGIN = "-- start query " + [_QUERY] + " in stream " + [_STREAM] + " usi
 define _END = "-- end query " + [_QUERY] + " in stream " + [_STREAM] + " using template " + [_TEMPLATE];
 ```
 
-Generate query, run the command in *tools* directory
-> ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -sc 100
+Uncomment the line in the *run.sh* script.
+```
+#./tpc.sh querystreams
+./tpc.sh queryqualification
+#./tpc.sh test
+```
+
+Run
+<br>
+> ./run.sh
+```
+...........
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query97.tpl replace DMS => 1200
+/tmp/tmp.IWmzDY2C9V
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace YEAR => 1999
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace SDATE => 1999-02-22
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.1 => Sports
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.2 => Books
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query98.tpl replace CATEGORY.3 => Home
+/tmp/tmp.IWmzDY2C9V
+/mnt/repo/tpc/v2.13.0rc1//query_templates/query99.tpl replace DMS => 1200
+/tmp/tmp.IWmzDY2C9V
+qgen2 Query Generator (Version 2.13.0)
+Copyright Transaction Processing Performance Council (TPC) 2001 - 2020
+Parsed 99 templates
+/tmp/tmp.IWmzDY2C9V
+PASSED
+```
 
 Throughput test (4 streams)
 > ./dsqgen -VERBOSE Y -DIRECTORY ../query_templates -INPUT ../query_templates/templates.lst -OUTPUT_DIR ../work/hivequeries -DIALECT hive -STREAMS 4 -sc 100
