@@ -164,68 +164,9 @@ Throughput test (4 streams)
 ## Run the test
 https://github.com/stanislawbartkowski/mytpcds#step-1-test-the-connection
 
-### QUALIFY Test
-
-Number of failed queries: 50. Test coverage: 49% (49/99)
-
-Failed queries:
-
-| Query number | Template | Result | Problem | More |
-| ------------- | ------------- | ------------- | ----- |  ----- | 
-| query00 | query1.tpl |  FAILED | Error: Error while compiling statement: FAILED: ParseException line 15:31 cannot recognize input near 'select' 'avg' '(' in expression specification (state=42000,code=40000) : Subqueries support four logical operators in query predicates: IN, NOT IN, EXISTS, and NOT EXISTS.
-| query01 | query2.tpl | FAILED | ParseException line 10:27 cannot recognize input near ')' ',' 'wswscs' in subquery source (state=42000,code=40000). Hive does not support nested subqueries in WITH clause
-| query04 | query5.tpl | FAILED | ParseException line 122:17 cannot recognize input near 'rollup' '(' 'channel' in expression specification, GROUP BY ROLLUP not supported
-| query05 | query6.tpl | FAILED | Look query01
-| query07 | query9.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 91:5 missing ) at 'intersect' near ')' in subquery source (state=42000,code=40000) | INTERSECT not supported
-| query08 | query9.tpl | FAILED | | Look query01
-| query09 | query10.tpl| FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 28:4 Unsupported SubQuery Expression '3': Only 1 SubQuery expression is supported. (state=42000,code=10249) 
-| query13 | query14.tpl | FAILED | | Look query07
-| query15 | query16.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 24:8 Unsupported SubQuery Expression 'cr_order_number': Only 1 SubQuery expression is supported. (state=42000,code=10249) |
-| query17 | query18.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 24:8 Unsupported SubQuery Expression 'cr_order_number': Only 1 SubQuery expression is supported. (state=42000,code=10249)
-| query21 | query22.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 12:22 cannot recognize input near 'rollup' '(' 'i_product_name' in expression specification (state=42000,code=40000)
-| query22 | query23.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 20:31 cannot recognize input near ')' ',' 'best_ss_customer' in subquery source (state=42000,code=40000) | Look query01
-| query23 | query24.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 47:23 cannot recognize input near 'select' '0.05' '*' in expression specification | Look query00
-| query26 | query27.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 2:25 cannot recognize input near 'grouping' '(' 's_state' in expression specification (state=42000,code=40000 | Look query04
-| query29 | query30.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 19:32 cannot recognize input near 'select' 'avg' '(' in expression specification (state=42000,code=40000) | Look query00
-| query31 | query32.tpl | FAILED | Error: Error while compiling statement: FAILED: ParseException line 14:9 cannot recognize input near 'select' '1.3' '*' in expression specification (state=42000,code=40000) | Look query00
-| query32 | query33.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 14:6 Unsupported SubQuery Expression 'i_category': SubQuery cannot use the table alias: item; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference
-| query34 | query35.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10249]: Line 31:4 Unsupported SubQuery Expression '4': Only 1 SubQuery expression is supported. (state=42000,code=10249)
-| query35 | query36.tpl | FAILED |  ParseException line 5:12 cannot recognize input near 'grouping' '(' 'i_category' in expression specification | Look query04
-| query37 | query38.tpl | FAILED | ParseException line 7:2 missing ) at 'intersect' near '11' in subquery source (state=42000,code=40000) 
-| query40 | query41.tpl | FAILED |  FAILED: ParseException line 4:8 cannot recognize input near '(' 'select' 'count' in expression specification | Look query00
-| query41 | query42.tpl | FAILED | SemanticException [Error 10004]: Line 16:20 Invalid table alias or column reference 'ss_ext_sales_price': (possible column names are: dt.d_year, item.i_category_id, item.i_category, _c3) | Something strabge
-| query43 | query42.tpl | FAILED | ParseException line 8:50 cannot recognize input near 'select' 'avg' '(' in expression specification  | Look query00
-| query44 | query45.tpl | FAILED |  SemanticException [Error 10249]: Line 8:18 Unsupported SubQuery Expression 'i_item_id': Only SubQuery expressions that are top level conjuncts are allowed
-| query48 | query49.tpl | FAILED | ParseException line 125:1 Failed to recognize predicate 'order'. Failed rule: 'identifier' in subquery source
-| query50 | query51.tpl | FAILED |  SemanticException Failed to breakup Windowing invocations into Groups. At least 1 group must only depend on input columns. Also check for circular dependencies. Underlying error: org.apache.hadoop.hive.ql.parse.SemanticException: Line 4:6 Expression not in GROUP BY key 'ws_sales_price' 
-| query53 | query54.tpl | FAILED |  ParseException line 39:33 cannot recognize input near 'select' 'distinct' 'd_month_seq' in expression specification | Look query00
-| query55 | query56.tpl | FAILED | Unsupported SubQuery Expression 'i_color': SubQuery cannot use the table alias: item; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference 
-| query57 | query58.tpl | FAILED | cannot recognize input near 'select' 'd_week_seq' 'from' in expression specification  | Look query00
-| query59 | query60.tpl | FAILED |  Unsupported SubQuery Expression 'i_category': SubQuery cannot use the table alias: item; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference
-| query61 | query62.tpl | FAILED | Invalid table alias or column reference 'w_warehouse_name': (possible column names are: _c0, sm_type, web_name, 30_days, 31_60_days, 61_90_days, 91_120_days, 120_days)
-| query63 | query64.tpl | FAILED | Line 117:12 Invalid column reference 's1'
-| query66 | query67.tpl | FAILED |  ParseException line 29:23 cannot recognize input near 'rollup' '(' 'i_category' in expression specification | Look query04
-| query68 | query69.tpl | FAILED | Line 22:8 Unsupported SubQuery Expression '2': Only 1 SubQuery expression is supported. 
-| query69 | query70.tpl | FAILED | ParseException line 5:12 cannot recognize input near 'grouping' '(' 's_state' in expression specification | Look query94
-| query71 | query72.tpl | FAILED | Line 20:18 Wrong arguments '5': No matching method for class org.apache.hadoop.hive.ql.udf.generic.GenericUDFOPDTIPlus with (date, int)
-| query76 | query77.tpl | FAILED |  cannot recognize input near 'rollup' '(' 'channel' in expression specification  | Look query04
-| query77 | query78.tpl | FAILED | SemanticException [Error 10004]: Line 50:2 Invalid table alias or column reference 'ss_qty': (possible column names are: ss_customer_sk, ratio, store_qty, store_wholesale_cost, store_sales_price, other_chan_qty, other_chan_wholesale_cost, other_chan_sales_price) 
-| query78 | query79.tpl | FAILED | Error while compiling statement: FAILED: SemanticException [Error 10004]: Line 19:42 Invalid table alias or column reference 's_city': (possible column names are: c_last_name, c_first_name, _c2, ss_ticket_number, amt, profit) 
-| query79 | query80.tpl | FAILED | ParseException line 90:17 cannot recognize input near 'rollup' '(' 'channel' in expression specification | Look query04
-| query80 | query81.tpl | FAILED |  ParseException line 19:32 cannot recognize input near 'select' 'avg' '(' in expression specification  | Look query00
-| query82 | query83.tpl | FAILED |  SemanticException [Error 10249]: Line 12:10 Unsupported SubQuery Expression 'd_week_seq': SubQuery cannot use the table alias: date_dim; this is also an alias in the Outer Query and SubQuery contains a unqualified column reference
-| query83 | query84.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10004]: Line 17:10 Invalid table alias or column reference 'c_customer_id': (possible column names are: customer_id, customername)
-| query84 | query85.tpl | FAILED | Error: Error while compiling statement: FAILED: SemanticException [Error 10004]: Line 17:10 Invalid table alias or column reference 'c_customer_id': (possible column names are: customer_id, customername) 
-| query85 | query86.tpl | FAILED |  ParseException line 5:12 cannot recognize input near 'grouping' '(' 'i_category' in expression specification | Look query04
-| query86 | query87.tpl | FAILED |  FAILED: ParseException line 8:6 mismatched input '(' expecting ) near 'except' in from source  | Hive does not support EXCEPT clause
-| query90 | query91.tpl | FAILED |  Line 28:13 Invalid table alias or column reference 'cr_net_loss': (possible column names are: call_center, call_center_name, manager, returns_loss)
-| query91 | query92.tpl | FAILED | ParseException line 15:9 cannot recognize input near 'SELECT' '1.3' '*' in expression specification | Look query00
-| query93 | query94.tpl | FAILED |  Line 22:8 Unsupported SubQuery Expression 'wr_order_number': Only 1 SubQuery expression is supported. 
-| query94 | query95.tpl | FAILED |  SemanticException [Error 10249]: Line 25:24 Unsupported SubQuery Expression 'ws_order_number': Only 1 SubQuery expression is supported.
-| query95 | query96.tpl | FAILED | SemanticException [Error 10128]: Line 12:9 Not yet supported place for UDAF 'count'
-| query98 | query99.tpl | FAILED | FAILED: SemanticException [Error 10004]: Line 29:16 Invalid table alias or column reference 'w_warehouse_name': 
-
 ###QALIFY Test Result
+
+(Cloudera CDP 7.1.5)
 
 | QUALIFY | RESULT
 | ---- | ----- |
