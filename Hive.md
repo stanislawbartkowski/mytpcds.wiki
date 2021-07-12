@@ -1,6 +1,6 @@
 ## Server installation
 
-Hive is the part of Hadoop stack. The test was conducted on HortonWorks 2.6.5 and 3.1.5.
+Hive is the part of Hadoop stack. The test was conducted on HortonWorks 2.6.5, 3.1.5 and CDP 7.1.5 (Cloudera)
 
 ## Client setup
 
