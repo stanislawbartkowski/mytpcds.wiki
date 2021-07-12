@@ -1,11 +1,11 @@
 ### Server configuration
 
-This implementation is based on **jsqsh** lightweight utility, not standard fat **db2** client. Does not require an additional dependency on DB2 client software.<br>
+This implementation is based on *jsqsh* lightweight utility, not standard fat *db2* client. Does not require an additional dependency on DB2 client software.<br>
 The test was executed with IBM BigSQL 6.0 and HDP 3.1
 
 ### Client installation
 
-After IBM BigSQL installation, the **jsqsh** command-line tool is available on IBM BigSQL Worker and Head nodes. If it is not, can be installed using IBM BigSQL repositories.
+After IBM BigSQL installation, the *jsqsh* command-line tool is available on IBM BigSQL Worker and Head nodes. If it is not, can be installed using IBM BigSQL repositories.
 <br>
 > yum install IBM-jsqsh_6_0_0_0.noarch<br>
 <br>
