@@ -164,7 +164,7 @@ Throughput test (4 streams)
 ## Run the test
 https://github.com/stanislawbartkowski/mytpcds#step-1-test-the-connection
 
-###QALIFY Test Result
+### QALIFY Test Result
 
 (Cloudera CDP 7.1.5)
 
