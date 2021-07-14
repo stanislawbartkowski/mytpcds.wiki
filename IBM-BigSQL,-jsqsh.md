@@ -133,5 +133,5 @@ https://github.com/stanislawbartkowski/mytpcds#throughput-test
 
 | QUALIFY | RESULT
 | ---- | ----- |
-| SQL coverage | 98 queries
-| Qualify test | MATCHES 67<br>DIFFER 32
+| SQL coverage | 99 queries
+| Qualify test | MATCHES 91<br>DIFFER 8
