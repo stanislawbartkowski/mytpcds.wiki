@@ -1,7 +1,7 @@
 ### Server configuration
 
 This implementation is based on *jsqsh* lightweight utility, not standard fat *db2* client. Does not require an additional dependency on DB2 client software.<br>
-The test was executed with IBM BigSQL 6.0 and HDP 3.1
+The test was executed with IBM BigSQL 6.0 HDP 3.1 and IBM BigSQL 7.1 and CDP (Cloudera) 7.1.5
 
 ### Client installation
 
