@@ -128,3 +128,10 @@ Generate queries.<br>
 
 Run the test.<br>
 https://github.com/stanislawbartkowski/mytpcds#throughput-test
+
+### QUALIFY
+
+| QUALIFY | RESULT
+| ---- | ----- |
+| SQL coverage | 98 queries
+| Qualify test | MATCHES 67<br>DIFFER 32
