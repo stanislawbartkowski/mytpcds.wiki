@@ -68,7 +68,7 @@ Copy env.templates/jsqsh.rc to env/jsqsh.rc and configure it<br>.
 | Parameter | Description | Examples
 | --- | --- | -- | 
 DBNAME | Connection parameter for jsqsh | bigsql
-SCHEMA | Schema corresponding to Hive database | perfbs (schema should be different then perfdb and perfte to avoid mixing with mytpcds test for Hive
+SCHEMA | Schema corresponding to Hive database | PERFDB (use capital letter)
 DTYPE | Identifier | jsqsh
 HDFSPATH | HDFS temporary directory used for data loading | /tmp/data
 STOREDAS | Data format | stored as parquet<br>stored as orc
