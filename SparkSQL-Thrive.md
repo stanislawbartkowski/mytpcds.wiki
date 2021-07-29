@@ -1,3 +1,5 @@
+Not supported on Cloudera
+
 ### Server installation
 
 SparkSQL is the part of Hadoop ecosystem although can be used as a standalone server. The test was performed on HortonWorks 2.6.5. Make sure that at least Spark 2.3 is installed.
