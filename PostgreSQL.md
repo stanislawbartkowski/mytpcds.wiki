@@ -39,6 +39,7 @@ DBTYPE | psql
 KILLINTERVAL | Time interval to kill threads owning out of time queries | "5 minutes"
 DBURL | JDBC Url | jdbc:postgresql://$DBHOST:$DBPORT/$DBNAME
 JAVADRIVER | Postgresql JDBC jar file | /usr/share/java/postgresql-jdbc.jar
+LOADBUFFER | Staging directory for data loading | /tmp/load
 
 ### Query generator for QUALIFY
 
