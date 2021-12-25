@@ -152,4 +152,8 @@ INDIR=/mnt/ausb1/repo/tpcdata/data100
 OUTDIR=/database/backup/scratch
 ....
 ```
+## Run
 
+There are several supporting procedures in *gopipe.sh* script file.
+* remove : removes all pipe entries in *OUTDIR* directory
+* createpipe: creates pipe entries in *OUTDIR* directory
