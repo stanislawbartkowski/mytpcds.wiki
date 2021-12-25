@@ -144,12 +144,12 @@ Copy *mytpc/proc/gopipe.sh* script file to *DB2u* host machine and configure.<br
 | Parameter | Description | Sample value
 | ---- | ---- | ---- |
 | INDIR | Access to TCP/DS CSV file | /mnt/ausb1/repo/tpcdata/data100
-| OUTDIR | External access to DB2u scratch directory | /database/backup/scratch
+| OUTDIR | External access to DB2u scratch directory | /var/db2ce/backup/scratch
 
 > vi gopipe.sh
 ```
 INDIR=/mnt/ausb1/repo/tpcdata/data100
-OUTDIR=/database/backup/scratch
+OUTDIR=/var/db2ce/backup/scratch
 ....
 ```
 ## Run
