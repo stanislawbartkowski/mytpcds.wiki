@@ -126,7 +126,7 @@ PASSED
 
 ## Introduction
 
-Linux pipes can be used when datastore is in short supply and there is no space in *db2u* container or host to keep TPC/DS CSV files to load
+Linux pipes can be used when disk space is in a short supply and there is no space in *db2u* container or host for TPC/DS CSV files.
 
 ## Topology
 
