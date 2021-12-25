@@ -152,8 +152,27 @@ INDIR=/mnt/ausb1/repo/tpcdata/data100
 OUTDIR=/var/db2ce/backup/scratch
 ....
 ```
+
+In *env/db2cli.rc* file, set additional setting. This parameter will cause loading from *LOADSERVERDIR* server DB2u directory.
+
+```
+LOADSERVERDIR=/database/backup/scratch
+```
 ## Run
 
 There are several supporting procedures in *gopipe.sh* script file.
 * remove : removes all pipe entries in *OUTDIR* directory
 * createpipe: creates pipe entries in *OUTDIR* directory
+* catpipetable : cat a single table as a test* 
+* catpipe : cat all CSV tables
+
+# Test
+
+> remove<br>
+> createpipe<br>
+> catpipetable customer<br>
+
+# Load all
+> remove<br>
+> createpipe<br>
+> catpipe<br>
