@@ -121,3 +121,16 @@ PASSED
 | SQL coverage | 99 queries
 | Qualify test | MATCHES 91<br>DIFFER 8
 
+
+# Load data into db2u (podman) using a pipe
+
+## Introduction
+
+Linux pipes can be used when datastore is in short supply and there is no space in *db2u* container or host to keep TPC/DS CSV files to load
+
+Assume the following topology<br>
+
+* NFS storage having TPC/DS text delimited CSV files
+* TPC/DS client desktop. Should have access to TPC/DS files to verify the number of records after the load. For instance: */mnt/usb1/repo/tpcdata/data100*
+* Host with *DB2u* podman/docker version installed. Identify local scratch directory accessible externally and internally by DB2u instance. For instance, external access: */var/db2ce/backup/scratch*, internal: * /database/backup/scratch/*
+* Access to TPC/DS data on NFS from the *DB2u* 
