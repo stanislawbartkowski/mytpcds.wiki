@@ -17,7 +17,7 @@ LOAD TIME IN SEC: 4707
 
 ## Power Test
 
-https://raw.githubusercontent.com/stanislawbartkowski/mytpcds/master/img/db2.result0.env1.power.100
+https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.power.100
 
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.svg)
