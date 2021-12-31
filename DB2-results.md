@@ -17,7 +17,7 @@ LOAD TIME IN SEC: 4707
 
 ## Power Test
 
-![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.png)
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.svg)
 | Query | Time in sec | Result
 | ---- | ---- | ---- |
 | query1  | 14400 | TIMEOUT |
