@@ -16,6 +16,8 @@ RAM: 32 GB
 LOAD TIME IN SEC: 4707
 
 ## Power Test
+
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_1.png)
 | Query | Time in sec | Result
 | ---- | ---- | ---- |
 | query1  | 14400 | TIMEOUT |
