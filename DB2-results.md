@@ -17,6 +17,10 @@ LOAD TIME IN SEC: 4707
 
 ## Power Test
 
+| aaa | adas  |
+| -- | ---- |
+| as | add |
+
 https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.power.100
 
 
