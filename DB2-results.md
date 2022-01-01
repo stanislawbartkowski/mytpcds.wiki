@@ -96,3 +96,5 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.
 | --- | ----- |
 | Environment1, X86 commodity  | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.power.100
 | Environment2, Z/LinuxOne | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.100.power
+
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.compare1.100.power.svg)
