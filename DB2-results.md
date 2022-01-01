@@ -36,6 +36,8 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.
 
 # Environment 2
 
+## Description
+
 Environment description
 
 | Parameter | Value
@@ -45,3 +47,12 @@ Environment description
 | Storage | Appropriate
 | RAM | 1.5 T
 | Cores | 66
+
+## Load Test, 100GB
+
+LOAD TIME IN SEC: 1620
+
+## Power Test, 100GB
+
+https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.100.power
+
