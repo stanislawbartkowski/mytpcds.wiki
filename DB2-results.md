@@ -57,3 +57,12 @@ LOAD TIME IN SEC: 1620
 https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.100.power
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.100.power.svg)
+
+## Throughput Test, 100 GB
+
+| Stream no | Result
+| --- | --- |
+| 0 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.through.100
+| 1 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result1.env2.through.100
+| 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env2.through.100
+| 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env2.through.100
