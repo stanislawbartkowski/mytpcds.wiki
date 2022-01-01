@@ -79,7 +79,7 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.1000.power.svg)
 
-## Thorghput Test, 1T
+## Throughput Test, 1T
 
 | Stream no | Result
 | --- | --- |
