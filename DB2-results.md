@@ -123,7 +123,7 @@ X/LinuxOne, environment 2 (as above)
 
 To compare, values for every stream are added. If any stream failed, the whole sum is failed as well.
 
-For instance, environment 1
-Stream: 
+For instance, environment 1<br>
+Streams: query96,83,56,90 = 263+49+452+2301=3065
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.compare1.100.through.svg)
