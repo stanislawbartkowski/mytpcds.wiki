@@ -90,7 +90,9 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.1000.through.svg)
 
-# Comparison, 100 GB Power Test, Z/LinuxOne - X86 commodity
+# Comparison
+
+## Comparison, 100 GB Power Test, Z/LinuxOne - X86 commodity
 
 | Environment | Table
 | --- | ----- |
@@ -98,3 +100,23 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.
 | Environment2, Z/LinuxOne | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.100.power
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.compare1.100.power.svg)
+
+## Comparison, 100 GB Throughput Test, Z/LinuxOne - X86 commodity
+
+x86 commodity hardware, environment 1 (as above)
+
+| Stream No | Values
+| --- | ---- |
+| 0 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.through.100
+| 1 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result1.env1.through.100
+| 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env1.through.100
+| 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env1.through.100
+
+X/LinuxOne, environment 2 (as above)
+
+| Stream No | Values
+| --- | ---- |
+| 0 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.through.100
+| 1 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result1.env2.through.100
+| 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env2.through.100
+| 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env2.through.100
