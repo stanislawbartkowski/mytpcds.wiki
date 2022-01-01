@@ -120,3 +120,5 @@ X/LinuxOne, environment 2 (as above)
 | 1 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result1.env2.through.100
 | 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env2.through.100
 | 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env2.through.100
+
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.compare1.100.through.svg)
