@@ -1,15 +1,17 @@
 # Introduction
 
-Results for running 100GB and 1T tests in a different environment.
+Results for running DB2 100GB and 1T tests in different environments.
 
 # Environment1, DB2, 100GB Test
 
 Environment description<br>
 
-DB2 version: 11.5.6
-Storage: SSD disk
-CPU: 8 cores
-RAM: 32 GB
+| Parameter | Value
+| ---- | ----- |
+| DB2 version | 11.5.6
+| Storage | SSD disk
+| CPU| 8 cores
+| RAM | 16 GB
 
 ## Load Test
 <br>
