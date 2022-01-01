@@ -33,3 +33,15 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.
 | 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env1.through.100
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/Figure_2.svg)
+
+# Environment 2
+
+Environment description
+
+| Parameter | Value
+| --- | --- |
+| DB2 version | 11.5.6
+| Architecture | LinuxOne - RedHat on Z machine. S390x
+| Storage | Appropriate
+| RAM | 1.5 T
+| Cores | 66
