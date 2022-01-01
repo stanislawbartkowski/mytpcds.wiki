@@ -88,3 +88,4 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.
 | 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env2.through.1000
 | 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env2.through.1000
 
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.1000.through.svg)
