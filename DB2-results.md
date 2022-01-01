@@ -23,3 +23,9 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.
 
 ## Throughput Test
 
+| Stream No | Values
+| --- | ---- |
+| 0 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env1.through.100
+| 1 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result1.env1.through.100
+| 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env1.through.100
+| 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env1.through.100
