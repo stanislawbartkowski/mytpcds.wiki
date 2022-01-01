@@ -68,3 +68,11 @@ https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.
 | 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env2.through.100
 
 ![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.100.through.svg)
+
+## Load Test, 1T
+
+LOAD TIME IN SEC: 8432
+
+## Power Test, 1T
+
+https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.power.1000
