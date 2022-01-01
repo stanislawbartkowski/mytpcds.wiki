@@ -76,3 +76,15 @@ LOAD TIME IN SEC: 8432
 ## Power Test, 1T
 
 https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.power.1000
+
+![](https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.evn2.1000.power.svg)
+
+## Thorghput Test, 1T
+
+| Stream no | Result
+| --- | --- |
+| 0 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result0.env2.through.1000
+| 1 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result1.env2.through.1000
+| 2 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result2.env2.through.1000
+| 3 | https://github.com/stanislawbartkowski/mytpcds/blob/master/img/db2.result3.env2.through.1000
+
